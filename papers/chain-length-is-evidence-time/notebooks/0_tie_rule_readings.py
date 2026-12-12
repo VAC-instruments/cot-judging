@@ -20,7 +20,8 @@
 # uniformly random order, drawn afresh 40 times for each population seed (`random`); ties funded in index order
 # (`stable`); and ties funded in the default order of the sort in numpy 2.1.3 on arm64, replayed (`arm64`). The
 # stages are online allocation (`D5`), populations that shift halfway through (`D7`) and the shape of the gap
-# population (`D9`). The run covered 20 population seeds: 15 primary seeds and the other five.
+# population (`D9`). The run covered 20 population seeds: 15 seeds chosen in advance (5 to 19) and the other five
+# (0 to 4).
 #
 # This notebook computes the readings of that run from its stored rows, at full precision. It reads
 # `../results/allocation/tie_rule_rerun_cells.jsonl`, which has one row per stage, configuration, population seed

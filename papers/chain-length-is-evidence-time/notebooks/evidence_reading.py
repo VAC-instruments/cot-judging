@@ -5,7 +5,7 @@ turns these scores into a recalibrated log-odds path, stops each chain when the 
 and puts problem-level bootstrap bounds on the error of the stopped verdicts.
 
 - Recalibration: logit pi_t = b0 + b1 * sum_{s<=t} logit p_s + b2 * t, an unpenalised (C = 1e8) logistic regression
-  of each chain's final-answer label on all steps of the labelled chains of one fold, applied to the other fold's
+  of each chain's final-answer label on all steps of the labeled chains of one fold, applied to the other fold's
   chains, and the reverse; the loader sets a chain's fold to its seed, and `problem_folds` assigns folds by problem.
   Scores are clipped to [P_CLIP, 1 - P_CLIP] before the logit.
 - Stop: at error level delta the band is (-A, A) with A = log((1 - delta) / delta). A chain stops at the first step

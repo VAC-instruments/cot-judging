@@ -281,16 +281,15 @@ OUT.write_text(json.dumps(numbers, indent=1) + "\n")
 print(f"records: {len(numbers)}")
 
 # %% [markdown]
-# ## The confidence targets of the metering figure and of the level-crossing comparison
+# ## The confidence targets of the metering study and of the level-crossing comparison
 #
-# Every panel of the metering figure reads the stop on raw scores at the target of the allocation studies. The stored
-# reading behind its first panel, on the cached panel's 350 problems, records that target and its evidence boundary in
-# every card, and both are checked against the configuration. The comparison of the level-crossing meter with the
-# mean-rate meter on the same 350 problems reads the stop on raw scores and through the held-out recalibration. Its
-# stored summary names each reading by its scores and its target, and each name is checked against the two targets of
-# the configuration. The raw-score target is written for the parts of the paper that report the metering study, and the
-# recalibrated target for the section of the comparison, where each prints right after the symbol of the target and an
-# equals sign.
+# The stored summary of the metering study, on the cached panel's 350 problems, records the raw-score target of the
+# allocation studies and its evidence boundary in every card, and both are checked against the configuration. The
+# comparison of the level-crossing meter with the mean-rate meter on the same 350 problems reads the stop on raw scores
+# and through the held-out recalibration. Its stored summary names each reading by its scores and its target, and each
+# name is checked against the two targets of the configuration. The raw-score target is written for the parts of the
+# paper that report the metering study, and the recalibrated target for the section of the comparison, where each
+# prints right after the symbol of the target and an equals sign.
 
 # %%
 probe_cards = json.loads((ROOT / "results" / "allocation" / "metering_reliability_demerged.json").read_text())[
@@ -308,12 +307,12 @@ for readings in level_crossing.values():
         scores, _, rest = name.partition("_delta_")
         reading_targets.setdefault(scores, set()).add(float(rest.split("_")[0]))
 assert reading_targets == {"raw": {raw_target}, "recalibrated": {recalibrated_target}}
-print(f"metering figure: {len(probe_cards)} cards at the target {raw_target!r}")
+print(f"metering study: {len(probe_cards)} cards at the target {raw_target!r}")
 print(f"level-crossing comparison: {sum(len(readings) for readings in level_crossing.values())} readings")
 for scores, targets_of_the_readings in reading_targets.items():
     print(f"  {scores} scores: target {sorted(targets_of_the_readings)}")
 
-numbers["confidence_target_of_the_metering_figure"] = {
+numbers["raw_score_target_of_the_metering_study"] = {
     "_in": ["sec:metering-reliability", "metering-reliability-and-attenuation-ceiling"],
     "at": "\\delta =",
     "value": raw_target,
@@ -325,7 +324,7 @@ numbers["recalibrated_target_of_the_level_crossing_comparison"] = {
 }
 
 # %% [markdown]
-# ## Writing the numbers, with the targets of the metering figure and of the level-crossing comparison
+# ## Writing the numbers, with the targets of the metering study and of the level-crossing comparison
 
 # %%
 OUT.write_text(json.dumps(numbers, indent=1) + "\n")

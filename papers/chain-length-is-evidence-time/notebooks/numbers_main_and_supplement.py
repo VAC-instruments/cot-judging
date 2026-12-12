@@ -19,8 +19,10 @@
 # the paper. The numbers are the statistic of the positive score increments behind the dashed curve of the
 # confidence-target figure, the share of the intrinsic time accrued in the first tenth of the reasoning steps, and the
 # mean emitted chain length of the scored panel. They also include the error level of the synthetic checks with its
-# implied error odds, and the margins between ordering problems by the metered rate and an unprobed random order at
-# the budgets that bind.
+# implied error odds.
+#
+# One section serves the main text's section on the allocator. It writes the margins between ordering problems by the
+# metered rate and an unprobed random order at the budgets that bind. The paper prints none of them.
 #
 # Four further sections serve the supplement and the main text's section on calibrating the scorer. The first reads the
 # second population-shape sweep of the two-phase allocation rule, which keeps the mean gap fixed across the laws, and
@@ -191,17 +193,33 @@ print(f"error level {error_level}, confidence target {confidence_target}, error 
 #
 # The summary gives the range of the first-tenth share over the three generation configurations, the smallest and the
 # largest of the three stored shares.
-#
-# It also writes the margins of the metered order over a random order that pays for no probe, on raw scores, at the
-# budgets per problem that bind for an unprobed arm and at which either probed arm solves anything; the summary prints
-# none of them. The stored budgeting summary sweeps the total budget per problem over the 350 problems with a three-step
-# probe; each margin is its stored estimate against the mean of the random order's permutations. The selection of
-# budgets follows the stored flags and is checked to give four, six and eight steps per problem.
 
 # %%
 shares = [generators[key]["frac_tau_per_decile"][0] for key in sorted(generators)]
 assert len(shares) == 3
 
+summary_numbers = {
+    "_in": "sec:eval-real-summary",
+    "first_tenth_share_of_intrinsic_time_over_generation_configurations": {
+        "at": ["intrinsic-time profile", "front-loaded"],
+        "smallest_and_largest": [min(shares), max(shares)],
+    },
+}
+print(f"first-tenth share over configurations: {min(shares):.4f} to {max(shares):.4f}")
+
+# %% [markdown]
+# ## The metered order and an unprobed random order at the budgets that bind
+#
+# Panel (c) of the paper's first figure draws the solved fraction of the order metered by a three-step probe and of a
+# random order that pays for no probe. The section on the allocator cites that panel. This section writes the margins
+# of the metered order over that random order, on raw scores. It takes them at the budgets per problem that bind for an
+# unprobed arm and at which either probed arm solves anything. The paper prints none of them.
+#
+# The stored budgeting summary sweeps the total budget per problem over the 350 problems with a three-step probe. Each
+# margin is its stored estimate against the mean of the random order's permutations. The selection of budgets follows
+# the stored flags and is checked to give four, six and eight steps per problem.
+
+# %%
 budgeting = read("allocation", "budgeting_value_under_shift_demerged.json")["cells"]
 whole_panel = budgeting["sweep_all"]["by_probe_depth"]["3"]
 headline = [
@@ -211,20 +229,14 @@ headline = [
 assert [r["budget_mult"] for r in headline] == [4, 6, 8]
 margin = {r["budget_mult"]: r["meter_minus_random_bca"] for r in headline}
 
-summary_numbers = {
-    "_in": "sec:eval-real-summary",
-    "first_tenth_share_of_intrinsic_time_over_generation_configurations": {
-        "at": ["intrinsic-time profile", "front-loaded"],
-        "smallest_and_largest": [min(shares), max(shares)],
-    },
+allocator_numbers = {
+    "_in": "sec:allocator",
     "metered_order_minus_unprobed_random_order_at_binding_budgets": {
-        "_in": "sec:allocator",
         "four_steps_per_problem": margin[4],
         "six_steps_per_problem": margin[6],
         "eight_steps_per_problem": margin[8],
     },
 }
-print(f"first-tenth share over configurations: {min(shares):.4f} to {max(shares):.4f}")
 print("metered minus unprobed random order: " + ", ".join(f"{m:+.4f} at {b:g}" for b, m in margin.items()))
 
 # %% [markdown]
@@ -556,6 +568,7 @@ numbers = {
     "restated_in_the_experiments_section": experiments_numbers,
     "error_level_in_the_setup_metrics": setup_numbers,
     "restated_in_the_summary_of_the_real_chain_findings": summary_numbers,
+    "unprobed_random_order_in_the_allocator_section": allocator_numbers,
     "second_population_shape_sweep_in_the_synthetic_outcomes": shape_sweep_numbers,
     "one_increment_probe_in_the_budget_allocation_stage": one_increment_probe_numbers,
     "worked_instance_in_the_calibration_subsection": calibration_instance_numbers,

@@ -42,9 +42,11 @@
     0.33897088479582976,
     0.526401058881601
    ]
-  },
+  }
+ },
+ "unprobed_random_order_in_the_allocator_section": {
+  "_in": "sec:allocator",
   "metered_order_minus_unprobed_random_order_at_binding_budgets": {
-   "_in": "sec:allocator",
    "four_steps_per_problem": -0.13428571428571429,
    "six_steps_per_problem": -0.07857142857142857,
    "eight_steps_per_problem": -0.09357142857142858

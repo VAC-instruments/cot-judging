@@ -175,10 +175,10 @@ out: dict[str, Any] = {
 #
 # A scorer's cumulative stop fires at the first step where the cumulative log-odds of its step scores reach the
 # boundary $\log(0.95/0.05)$ in absolute value, or at the chain's last scored step if they never do. The policy takes
-# the answer forced at the stop where one was generated, and the chain's own answer at a stop at step $n-1$ or later;
-# `correct_at` scores a stop at a step from 17 to $n-2$ as wrong. The policy's accuracy and mean length come with
-# intervals over problems. The natural accuracy and the mean natural length of the same chains are written beside
-# them.
+# the answer forced at the stop where one was generated, and the chain's own answer at a stop at step $n$, or at step
+# $n-1$ where no answer was forced; `correct_at` scores a stop at a step from 17 to $n-2$ as wrong. The policy's
+# accuracy and mean length come with intervals over problems. The natural accuracy and the mean natural length of the
+# same chains are written beside them.
 
 # %%
 policy: dict[str, Any] = {}

@@ -61,9 +61,9 @@ to a relative 1e-15.
 
 Five more stages run from their own functions, with their own settings. They are not in the stored file.
 
-  * D6 (`d6_run`): from `n` observations at `p_c = 0.65` and a Beta(2, 8) prior on `p_c`, the plug-in stopping step of
-    the posterior and the band `T_band`, an ad hoc inflation of the plug-in, against fresh chains, for `n` in (10, 50,
-    100, 500).
+  * D6 (`d6_run`): from `n` observations at `p_c = 0.65` and a Beta(2, 8) prior on `p_c`, the second-moment plug-in
+    stopping step of the posterior and the band `T_band`, an ad hoc inflation of the second-moment plug-in, against
+    fresh chains, for `n` in (10, 50, 100, 500).
   * D7 (`d7_run`): half the problems come from one gap population and half from another (benign: Beta(2, 8), then
     Beta(3, 5); harsh: Beta(2, 8), then Beta(2, 30)). One two-phase run over all problems with the whole budget is
     compared with two runs, one on each half with half the budget.

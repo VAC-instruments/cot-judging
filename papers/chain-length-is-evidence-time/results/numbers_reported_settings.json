@@ -124,7 +124,7 @@
    }
   }
  },
- "confidence_target_of_the_metering_figure": {
+ "raw_score_target_of_the_metering_study": {
   "_in": [
    "sec:metering-reliability",
    "metering-reliability-and-attenuation-ceiling"

@@ -2,9 +2,9 @@
   "schema": 1,
   "notebooks": {
     "notebooks/0_length_dial_analysis.py": {
-      "source_sha256": "658ec0e7b6d0a99e0b9bc7fd5f57b9837596807fbedb817111f259897d719f39",
+      "source_sha256": "2bae52c37f36365204c59164e721e8f93941a4d89353afa1a7d2c9979c18952d",
       "executed": "notebooks/0_length_dial_analysis.ipynb",
-      "executed_sha256": "0569da4d9240265d0cfb1e5c63863cdd52df7d991597966ffd7b9b0e869eb0f1",
+      "executed_sha256": "2cd2993d0d1dc77267adf7fd9ed7e7341e38feee88a4010d5778f8e9c0802b4d",
       "inputs": {
         "notebooks/chain_labels.py": "10484a5304c72b3da869a2c214520cba2d10e8044df25d84fc5227f029f81c81",
         "notebooks/length_dial_chains.py": "ef1c23f3195fa9d928a374039d83567ebbd108588e9b90a42beb58cdd912d59d",
@@ -31,7 +31,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -47,7 +47,7 @@
         "results/reanalysis/stop_rules_four_scorers_curves.json": "22ef465d52291b169537bb377bf176fc526598adc5aadc7962b44f297ecc43b0",
         "results/reanalysis/two_scorer_analysis.json": "213759123361343c2afb5f5acc47f1fe7cb9652f6c5489ac8d1429efdc4526e1",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/shared_chains/real_panel_chains.jsonl.gz": "2e3005150357fac8a9530e2cf7cd671b92135c2d21dce9d7fa0530e070d33b2a",
         "results/shared_chains/scorer_families_analysis.json": "0b20a60a220b5f1dcd69974791bda62ec40ccf39ab8ea1b40ecb0d57214ad456",
         "results/shared_chains/two_scale_chains.jsonl.gz": "e7c3f7b0d9bef2d422ba73e8e0e941a5d5e498633fa16d5ea8408f14ba297fbd",
@@ -69,7 +69,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -99,16 +99,16 @@
           "numpy": "2.4.4"
         }
       },
-      "ran": "20261212T150622Z-a54f",
-      "wall_s": 5.3
+      "ran": "20261212T214630Z-0f70",
+      "wall_s": 4.8
     },
     "notebooks/0_problem_fold_reading.py": {
       "source_sha256": "1057df7c337c58945070a66d4bdf60ddd32371e5dbb4845f2e7645ac44e65e01",
       "executed": "notebooks/0_problem_fold_reading.ipynb",
-      "executed_sha256": "36d1bc2ab07720bc991df721d5e9a9e1a765831a3c5734789a3d4d0c86f586d9",
+      "executed_sha256": "8ce734635968cafb6d6db6e6f514974f4dabaf2bf2116cc5ab64730926519067",
       "inputs": {
         "configs/evidence_reading.json": "478f1f4519b8c5d2b5875f82e1e331e79aaf96cba980d5f2f73cbf7ea8b4cfbb",
-        "notebooks/evidence_reading.py": "92348b1c56341b8f402643713d1ef3daf885981c55c47a25dddb6e80f5493a4d",
+        "notebooks/evidence_reading.py": "70b43f53242d3e0f7aa64b738b8f0df8c7eda7dbadb0e881ee516e05e0db62dd",
         "notebooks/problem_folds.py": "e250fc24b94e086ff3fe3fb1da6094c985318491e3b711f134b0e0886b656a18",
         "results/reanalysis/calibrate_then_stop.json": "7b1c0b5891ee64e11e693f635c9c9cfd6fb0a297f057a8809f5eec2a9f0d23a6",
         "results/reanalysis/scorer_families_analysis.json": "e97206896ecf673c5ce76b502ce4591bf527c134f4c6621bc70364b80c594cd0",
@@ -116,7 +116,7 @@
         "results/reanalysis/stop_rules_four_scorers_curves.json": "22ef465d52291b169537bb377bf176fc526598adc5aadc7962b44f297ecc43b0",
         "results/reanalysis/two_scorer_analysis.json": "213759123361343c2afb5f5acc47f1fe7cb9652f6c5489ac8d1429efdc4526e1",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b"
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f"
       },
       "unread": {
         "configs/allocation_meters.json": "2b62199379ccbffccf54635702322314cda27467836bb7d04bce2bd564c9d08d",
@@ -138,7 +138,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -171,7 +171,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -234,13 +234,13 @@
           "threadpoolctl": "3.7.0"
         }
       },
-      "ran": "20261212T150700Z-e2ae",
-      "wall_s": 110.7
+      "ran": "20261212T214720Z-b3e6",
+      "wall_s": 149.8
     },
     "notebooks/0_tie_rule_readings.py": {
-      "source_sha256": "e5ff09279bc75a682dd945cfffe5a9d2367121f4ba3764fb10a62912ca86b41c",
+      "source_sha256": "d576ef722df0b45059a27e3114a5c02b576e3f9b5bfe66a870a7a1bf8b22b65e",
       "executed": "notebooks/0_tie_rule_readings.ipynb",
-      "executed_sha256": "55c0500243bc11057f8936affe963aa04a8036b4888259560b1322bc3669f4b3",
+      "executed_sha256": "ef9a0aa6525f84ed2fbdf54a1ed0f9baabcb2d5a18e0230d89671c48d3285e88",
       "inputs": {
         "configs/tie_rule_readings.json": "56f209e057bc66f3a5fdaef2b48c1fc5aee0966a2c785988a8bb78bae740ff33",
         "results/allocation/tie_rule_rerun_cells.jsonl": "89b2d39d27fbc12a88056032fe055785cc098eef9724bcf10504812fad081ca4",
@@ -266,7 +266,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -288,7 +288,7 @@
         "results/reanalysis/stop_rules_four_scorers_curves.json": "22ef465d52291b169537bb377bf176fc526598adc5aadc7962b44f297ecc43b0",
         "results/reanalysis/two_scorer_analysis.json": "213759123361343c2afb5f5acc47f1fe7cb9652f6c5489ac8d1429efdc4526e1",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/shared_chains/real_panel_chains.jsonl.gz": "2e3005150357fac8a9530e2cf7cd671b92135c2d21dce9d7fa0530e070d33b2a",
         "results/shared_chains/scorer_families_analysis.json": "0b20a60a220b5f1dcd69974791bda62ec40ccf39ab8ea1b40ecb0d57214ad456",
         "results/shared_chains/two_scale_chains.jsonl.gz": "e7c3f7b0d9bef2d422ba73e8e0e941a5d5e498633fa16d5ea8408f14ba297fbd",
@@ -312,7 +312,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -338,8 +338,8 @@
           "numpy": "2.4.4"
         }
       },
-      "ran": "20261212T150925Z-0a72",
-      "wall_s": 7.1
+      "ran": "20261212T215046Z-4c1a",
+      "wall_s": 7.2
     },
     "notebooks/1_shared_chains.py": {
       "source_sha256": "14d4e14c10526d337cc672d79aad48e41a74c5433cb1500f32b29316f83ba170",
@@ -664,15 +664,15 @@
     "notebooks/3_dense_reward_training.py": {
       "source_sha256": "cb8c85f674e170f169d6ee1c2ec18b6cd030ab6ead6b995e1d18d8716c0a514b",
       "executed": "notebooks/3_dense_reward_training.ipynb",
-      "executed_sha256": "8b2e552e3277bb9d1a97983c12fbf75c7d9eee596cabdeacb5cf6dab6d169b5c",
+      "executed_sha256": "595967bce620ff98cabfda4914cb60d066f95aac99f8240d2f47463c0de0061f",
       "inputs": {
         "notebooks/fig_cross_family_scoring.py": "30ae2e2804e1083e94318a429a838e7df3bff6098eac92a8aec7005b14021477",
-        "notebooks/fig_dense_reward.py": "229f4d5b81c4b50610514380428d0ceada3bf441bd8d5ad40a2ce305f313e809",
+        "notebooks/fig_dense_reward.py": "c15a84c9ecf3d582a81c6f6c8f0964a8ecf9a8737a07291bc3c66f07703db814",
         "notebooks/fig_dense_reward_finetune.py": "07cf082c0e5fbbf0b3886a6069031f6d56226dfa81d8bb7d5fcc1a0bed8a0746",
         "notebooks/figure_style.py": "6207293e860adf9faa87d2daee158560fdc05108c511935775ab52df87840981",
         "results/training/cross_family_scoring.json": "56cfb7bf543b62118fc66c336e38f0942bb9ea6c3f09dddca60a9b9b7c83dc1a",
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4"
       },
       "unread": {
@@ -696,7 +696,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -721,7 +721,7 @@
         "results/reanalysis/stop_rules_four_scorers_curves.json": "22ef465d52291b169537bb377bf176fc526598adc5aadc7962b44f297ecc43b0",
         "results/reanalysis/two_scorer_analysis.json": "213759123361343c2afb5f5acc47f1fe7cb9652f6c5489ac8d1429efdc4526e1",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/shared_chains/real_panel_chains.jsonl.gz": "2e3005150357fac8a9530e2cf7cd671b92135c2d21dce9d7fa0530e070d33b2a",
         "results/shared_chains/scorer_families_analysis.json": "0b20a60a220b5f1dcd69974791bda62ec40ccf39ab8ea1b40ecb0d57214ad456",
         "results/shared_chains/two_scale_chains.jsonl.gz": "e7c3f7b0d9bef2d422ba73e8e0e941a5d5e498633fa16d5ea8408f14ba297fbd",
@@ -828,8 +828,8 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261212T151119Z-8a4c",
-      "wall_s": 6.6
+      "ran": "20261212T215125Z-2d67",
+      "wall_s": 8.7
     },
     "notebooks/4_allocation_and_metering.py": {
       "source_sha256": "c04542d9b3b9fd66f72e542b7169dbb8aab35617d10526d0a10bad094f6fdee1",
@@ -1212,17 +1212,17 @@
     "notebooks/6b_instruments_summary_v2.py": {
       "source_sha256": "a9380b15bec19ad6caafdbbd05b186107ee6d3d33d0a3ddebecdddc0eba665a2",
       "executed": "notebooks/6b_instruments_summary_v2.ipynb",
-      "executed_sha256": "3a22c387bffaf76728750bbb6ffaf7241985850ff8f54dc16f831af4dde4a7df",
+      "executed_sha256": "c41ffe87327c97aeac30004fc06a54ca0a967e73a7a621c02baa97b6762f8d84",
       "inputs": {
-        "notebooks/evidence_reading.py": "92348b1c56341b8f402643713d1ef3daf885981c55c47a25dddb6e80f5493a4d",
+        "notebooks/evidence_reading.py": "70b43f53242d3e0f7aa64b738b8f0df8c7eda7dbadb0e881ee516e05e0db62dd",
         "notebooks/fig_instruments_summary.py": "8c99e0b426de0ecf0eae9197ab9e6e8e3eca8e53e470a19016ac10b48d063051",
         "notebooks/figure_style.py": "6207293e860adf9faa87d2daee158560fdc05108c511935775ab52df87840981",
         "results/allocation/budgeting_value_under_shift_demerged.json": "23d15d6dc6a62bcc3d8a2b74ddb00fc87e814b1f39f15842b2fcf6c9f19b8b19",
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/stopping/length_dial_chains.jsonl.gz": "f08b3af9fb9af48fd1bf61f91a0c7f792e7fb755c833ca8852570edba0a16b60",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb"
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33"
       },
       "unread": {
         "configs/allocation_meters.json": "2b62199379ccbffccf54635702322314cda27467836bb7d04bce2bd564c9d08d",
@@ -1243,7 +1243,7 @@
         "results/allocation/metering_and_transfer_full_count.json": "eea4f1f7687aee3ef2c370168e531b2d4406bb17038aa2ca60bfe5844fef73cf",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -1381,19 +1381,19 @@
           "threadpoolctl": "3.7.0"
         }
       },
-      "ran": "20261212T151332Z-ae9a",
-      "wall_s": 7.6
+      "ran": "20261212T215216Z-9256",
+      "wall_s": 16.4
     },
     "notebooks/evidence_reading_selftest.py": {
       "source_sha256": "095fd044ea4c665f35040179f1b0ecfc8ad4b0fd010123ad67748d7fcf6e5ea7",
       "executed": "notebooks/evidence_reading_selftest.ipynb",
-      "executed_sha256": "ed20ca89a427492130a605a4ae89412204757cb4e8a15bebd6725103408e7ef1",
+      "executed_sha256": "71f7807fd47203599c65af9370c7c0edf526b7833b47fabffc42aabd9dd79454",
       "inputs": {
         "configs/evidence_reading.json": "478f1f4519b8c5d2b5875f82e1e331e79aaf96cba980d5f2f73cbf7ea8b4cfbb",
-        "notebooks/evidence_reading.py": "92348b1c56341b8f402643713d1ef3daf885981c55c47a25dddb6e80f5493a4d",
+        "notebooks/evidence_reading.py": "70b43f53242d3e0f7aa64b738b8f0df8c7eda7dbadb0e881ee516e05e0db62dd",
         "results/problem_folds/calibrate_then_stop.json": "04fa22ec0a8ab62fef79dbdb6a2d225287a99019e9e01fc2c913a6fef719dd45",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b"
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f"
       },
       "unread": {
         "configs/allocation_meters.json": "2b62199379ccbffccf54635702322314cda27467836bb7d04bce2bd564c9d08d",
@@ -1415,7 +1415,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -1461,7 +1461,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -1515,8 +1515,8 @@
           "threadpoolctl": "3.7.0"
         }
       },
-      "ran": "20261212T151407Z-0c19",
-      "wall_s": 6.1
+      "ran": "20261212T215318Z-1cdc",
+      "wall_s": 7.2
     },
     "notebooks/numbers_adversarial_and_exploration.py": {
       "source_sha256": "32bb03e18229945663d3826dc938dce94772615f81afac028c365251bb512a8a",
@@ -1732,7 +1732,7 @@
     "notebooks/numbers_allocation_meters.py": {
       "source_sha256": "9838aeb23a4ff517057ab47bd1ccc0a40f5b6ddd3d4ae6ef2f80ab1ec6523b59",
       "executed": "notebooks/numbers_allocation_meters.ipynb",
-      "executed_sha256": "db249aedc84afb176908d698252441b445e035b5194b52c372708051f7db7cf5",
+      "executed_sha256": "f957a79f955117de7f70dc70f1bd9515e658e417666a7437819a7045d793d2c0",
       "inputs": {
         "configs/allocation_meters.json": "2b62199379ccbffccf54635702322314cda27467836bb7d04bce2bd564c9d08d",
         "results/allocation/levelcross_meter_demerged.json": "f44a0158b8faf641253153b1e8b0c8f886092f3844086fcc385164f042a5bf3b",
@@ -1740,7 +1740,7 @@
         "results/allocation/metering_and_transfer_full_count.json": "eea4f1f7687aee3ef2c370168e531b2d4406bb17038aa2ca60bfe5844fef73cf",
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0"
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44"
       },
       "unread": {
         "configs/baselines_and_controllers.json": "7dcf9102f66cd94ec6005e4d3c49991eebc85997d3d94293fd7759d8064d4519",
@@ -1784,7 +1784,7 @@
         "results/reanalysis/two_scorer_analysis.json": "213759123361343c2afb5f5acc47f1fe7cb9652f6c5489ac8d1429efdc4526e1",
         "results/shared_chains/evidence_reading_selftest.json": "0a2b9e14aadb17663434114102c49fe25277520a0274e29c6adb20af9598e17e",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/shared_chains/real_panel_chains.jsonl.gz": "2e3005150357fac8a9530e2cf7cd671b92135c2d21dce9d7fa0530e070d33b2a",
         "results/shared_chains/scorer_families_analysis.json": "0b20a60a220b5f1dcd69974791bda62ec40ccf39ab8ea1b40ecb0d57214ad456",
         "results/shared_chains/two_scale_chains.jsonl.gz": "e7c3f7b0d9bef2d422ba73e8e0e941a5d5e498633fa16d5ea8408f14ba297fbd",
@@ -1808,7 +1808,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -1831,8 +1831,8 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261212T151521Z-429a",
-      "wall_s": 3.6
+      "ran": "20261212T215408Z-c2a5",
+      "wall_s": 2.9
     },
     "notebooks/numbers_baselines_and_controllers.py": {
       "source_sha256": "f689e8124e0581a1601511c623c1bb5bfdaba381bca59861a15a7b61774c8db4",
@@ -2267,11 +2267,11 @@
     "notebooks/numbers_controllers_and_channels.py": {
       "source_sha256": "9682fce5974a38a13bb1b3ce5549b192b3affe1a257097cddc0a5b4e6df68bce",
       "executed": "notebooks/numbers_controllers_and_channels.ipynb",
-      "executed_sha256": "b5b549a5145e5d583e585264c4e152f24e5ccd51a92db0f78ccc95008c5d0278",
+      "executed_sha256": "ba160fc7b0d89822c7b0d1077b889cd605e0f186650aeb30e0c7b7f99b7a8eb8",
       "inputs": {
         "results/allocation/information_saturation_stop_demerged.json": "29d37f1270e74fca15053e857de65f9c4a67a5cd238be2a1725d54e7a4ac7d1e",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/shared_chains/real_panel_chains.jsonl.gz": "2e3005150357fac8a9530e2cf7cd671b92135c2d21dce9d7fa0530e070d33b2a"
       },
       "unread": {
@@ -2325,7 +2325,7 @@
         "results/reanalysis/two_scorer_analysis.json": "213759123361343c2afb5f5acc47f1fe7cb9652f6c5489ac8d1429efdc4526e1",
         "results/shared_chains/evidence_reading_selftest.json": "0a2b9e14aadb17663434114102c49fe25277520a0274e29c6adb20af9598e17e",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/shared_chains/scorer_families_analysis.json": "0b20a60a220b5f1dcd69974791bda62ec40ccf39ab8ea1b40ecb0d57214ad456",
         "results/shared_chains/two_scale_chains.jsonl.gz": "e7c3f7b0d9bef2d422ba73e8e0e941a5d5e498633fa16d5ea8408f14ba297fbd",
         "results/shared_chains/two_scorer_analysis.json": "6e7483d1ee5445c575b9cdd09f5d13c14521d6aff8c568c7745571ecbcf45d63",
@@ -2348,7 +2348,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -2374,13 +2374,13 @@
           "numpy": "2.4.4"
         }
       },
-      "ran": "20261212T151836Z-9664",
-      "wall_s": 3.6
+      "ran": "20261212T215448Z-2aee",
+      "wall_s": 3.4
     },
     "notebooks/numbers_dense_reward_training.py": {
       "source_sha256": "4c7a13428113d326fba0a37d645773f6316ee2e00ca234420993a848778141bf",
       "executed": "notebooks/numbers_dense_reward_training.ipynb",
-      "executed_sha256": "2cf17bceaed8229eb831b3c0bdaf1047cea5a53279b8e6e290244034e55eb25e",
+      "executed_sha256": "0ab76224d914ef7b04c7ff93a1f266ed8194857b3f50bd110cdeb3e8f26c143a",
       "inputs": {
         "results/shared_chains/two_scorer_analysis.json": "6e7483d1ee5445c575b9cdd09f5d13c14521d6aff8c568c7745571ecbcf45d63",
         "results/shared_chains/two_scorer_chains.jsonl.gz": "065144c0d74807e0e8b3fb721bd884f21098b33054a71e9b331893fac7092c68",
@@ -2388,7 +2388,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4"
       },
       "unread": {
@@ -2412,7 +2412,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -2446,7 +2446,7 @@
         "results/reanalysis/two_scorer_analysis.json": "213759123361343c2afb5f5acc47f1fe7cb9652f6c5489ac8d1429efdc4526e1",
         "results/shared_chains/evidence_reading_selftest.json": "0a2b9e14aadb17663434114102c49fe25277520a0274e29c6adb20af9598e17e",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/shared_chains/real_panel_chains.jsonl.gz": "2e3005150357fac8a9530e2cf7cd671b92135c2d21dce9d7fa0530e070d33b2a",
         "results/shared_chains/scorer_families_analysis.json": "0b20a60a220b5f1dcd69974791bda62ec40ccf39ab8ea1b40ecb0d57214ad456",
         "results/shared_chains/two_scale_chains.jsonl.gz": "e7c3f7b0d9bef2d422ba73e8e0e941a5d5e498633fa16d5ea8408f14ba297fbd",
@@ -2485,16 +2485,16 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261212T151905Z-6dd7",
-      "wall_s": 4.2
+      "ran": "20261212T215527Z-adef",
+      "wall_s": 2.7
     },
     "notebooks/numbers_exit_and_length_rules.py": {
       "source_sha256": "36de2af5d433ae29fa71a009a9c78bb81f19adfea410e67ee0db4ef1aa3c8d72",
       "executed": "notebooks/numbers_exit_and_length_rules.ipynb",
-      "executed_sha256": "7a22a139a7ea71e54b056b00c2cf2e9af93528d9a84b4b87c09393c62159e47e",
+      "executed_sha256": "8eb9c895743d8449d0c3db8d3cefd252921e0563800089c394839fff5e80a79f",
       "inputs": {
         "results/reanalysis/stop_rules_four_scorers.json": "775315b88a58b468044a6166e575c76ca5d5826435de28b68f12072d8d0be8cf",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/stopping/length_dial_analysis.json": "1a65378e0bebd4c02daed9f7ffbafc4508af2a37091eab54f0117056b623e4ff"
       },
       "unread": {
@@ -2518,7 +2518,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -2574,7 +2574,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -2597,8 +2597,8 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261212T151941Z-43e6",
-      "wall_s": 2.6
+      "ran": "20261212T215613Z-77a7",
+      "wall_s": 2.3
     },
     "notebooks/numbers_heldout_ranking_within_groups.py": {
       "source_sha256": "f6e81637e817dd717f3bbc40887c09b57f32efb4fd227bb731b2745be8c8d438",
@@ -2829,9 +2829,9 @@
       "wall_s": 3.4
     },
     "notebooks/numbers_main_and_supplement.py": {
-      "source_sha256": "3f4b701f0aa52a3343ebb4098065dbc7522520791c15a7e2012c0063e3197d9b",
+      "source_sha256": "4f22bb8e635274bdeee787ead1ecff75d1755800aa4d47378c0707f2155b50ad",
       "executed": "notebooks/numbers_main_and_supplement.ipynb",
-      "executed_sha256": "06eeeb5188749d4c8161ce30e4c5c621013187bc3d7ae37aa8fa0ff78c730119",
+      "executed_sha256": "19306153dc9396060b7af3005574a0e9a6d5d8fcee46060f76359f8362b797a4",
       "inputs": {
         "results/allocation/budgeting_value_under_shift_demerged.json": "23d15d6dc6a62bcc3d8a2b74ddb00fc87e814b1f39f15842b2fcf6c9f19b8b19",
         "results/allocation/confidence_target_sweep.json": "6d51523071ca5381ac2a7258874d7c8a47be9c405d4c31f8bda87a4063d92c54",
@@ -2861,7 +2861,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -2897,7 +2897,7 @@
         "results/reanalysis/two_scorer_analysis.json": "213759123361343c2afb5f5acc47f1fe7cb9652f6c5489ac8d1429efdc4526e1",
         "results/shared_chains/evidence_reading_selftest.json": "0a2b9e14aadb17663434114102c49fe25277520a0274e29c6adb20af9598e17e",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/shared_chains/real_panel_chains.jsonl.gz": "2e3005150357fac8a9530e2cf7cd671b92135c2d21dce9d7fa0530e070d33b2a",
         "results/shared_chains/scorer_families_analysis.json": "0b20a60a220b5f1dcd69974791bda62ec40ccf39ab8ea1b40ecb0d57214ad456",
         "results/shared_chains/two_scale_chains.jsonl.gz": "e7c3f7b0d9bef2d422ba73e8e0e941a5d5e498633fa16d5ea8408f14ba297fbd",
@@ -2917,7 +2917,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -2937,7 +2937,7 @@
         ]
       },
       "outputs": {
-        "results/numbers_main_and_supplement.json": "a17011300547869ffe25772d890795938e8e82b086a7c943c08c0d7029eb34b9"
+        "results/numbers_main_and_supplement.json": "d83606e92601559ae753efa0af142b4ee5dce35d850ac2697c1a77c6fb88b2e0"
       },
       "figure_checks": {},
       "environment": {
@@ -2949,20 +2949,20 @@
           "scipy": "1.17.1"
         }
       },
-      "ran": "20261212T152041Z-1075",
-      "wall_s": 8.4
+      "ran": "20261212T215701Z-611d",
+      "wall_s": 10.4
     },
     "notebooks/numbers_pooled_scorers.py": {
       "source_sha256": "df0b5fb6ef5c9ec3f321d4452af992f6e5c9988d32ef5f3d5c5d442206ebb141",
       "executed": "notebooks/numbers_pooled_scorers.ipynb",
-      "executed_sha256": "a32f110cf680ab264c1e4d3e014bdb6bfb2893d7b0f8db971338eaf15b58b865",
+      "executed_sha256": "415e48934e78f70f1ac568472cff9424d3d7a9e804ca73ce78c9c238e274fdd6",
       "inputs": {
         "configs/evidence_reading.json": "478f1f4519b8c5d2b5875f82e1e331e79aaf96cba980d5f2f73cbf7ea8b4cfbb",
-        "notebooks/evidence_reading.py": "92348b1c56341b8f402643713d1ef3daf885981c55c47a25dddb6e80f5493a4d",
+        "notebooks/evidence_reading.py": "70b43f53242d3e0f7aa64b738b8f0df8c7eda7dbadb0e881ee516e05e0db62dd",
         "notebooks/problem_folds.py": "e250fc24b94e086ff3fe3fb1da6094c985318491e3b711f134b0e0886b656a18",
         "results/numbers_calibration_and_stop.json": "de8ae21fb3a2c0734fdad6ce0eed5a188b2b695c1c8d4d1c4f0970ae53fbf137",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b"
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f"
       },
       "unread": {
         "configs/allocation_meters.json": "2b62199379ccbffccf54635702322314cda27467836bb7d04bce2bd564c9d08d",
@@ -2984,7 +2984,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -3006,7 +3006,7 @@
         "results/numbers_exit_and_length_rules.json": "1439c89eb1ff98bfb0d23aea33385d8421e9765957b8ae2d718d0a0d264709c5",
         "results/numbers_heldout_ranking_within_groups.json": "8c3bd08647a79f502a1a676967630eced40f15874955d063fd8d86282fee8b9c",
         "results/numbers_internal_signals.json": "a967d9e4974ed4e9e0351a9caa1f3733b8cad6893f17e48880b81ee3081684e4",
-        "results/numbers_main_and_supplement.json": "a17011300547869ffe25772d890795938e8e82b086a7c943c08c0d7029eb34b9",
+        "results/numbers_main_and_supplement.json": "d83606e92601559ae753efa0af142b4ee5dce35d850ac2697c1a77c6fb88b2e0",
         "results/problem_folds/calibrate_then_stop.json": "04fa22ec0a8ab62fef79dbdb6a2d225287a99019e9e01fc2c913a6fef719dd45",
         "results/problem_folds/calibration_denominators.json": "daa5fde94a6d63d1b792469d9a40e85c8ba174f1a3832b37a8aa72f9f489f19b",
         "results/problem_folds/folds.json": "556347979694f90575fe6d89d50a3f67fd7b639a178527c2023d6f09276b28fe",
@@ -3044,7 +3044,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -3100,13 +3100,13 @@
           "threadpoolctl": "3.7.0"
         }
       },
-      "ran": "20261212T152118Z-671c",
-      "wall_s": 8.7
+      "ran": "20261212T215744Z-eb7b",
+      "wall_s": 6.4
     },
     "notebooks/numbers_reported_settings.py": {
-      "source_sha256": "5a08970b4bc0f3dfa7c358cdf2d400e7b0ebecab6fd09f1333293ab75b7a5469",
+      "source_sha256": "1f03ed491be0d028f8ec053b9ca81655818d6eae130baf46efcdf380a5606371",
       "executed": "notebooks/numbers_reported_settings.ipynb",
-      "executed_sha256": "783f6b3602af443117197f240e79a2a5783ff4a79d8b9718c7174c872097bbb8",
+      "executed_sha256": "d24f79d86d6f3a71fa7610ec4aba788b1b547ab8fe78df0e20d4a1bcdc3da35f",
       "inputs": {
         "configs/reported_settings.json": "b6a361a12b72ed683ceaa3280fe0a40551c8ea0bcc3787acca2a728b64f4facc",
         "results/allocation/confidence_target_sweep.json": "6d51523071ca5381ac2a7258874d7c8a47be9c405d4c31f8bda87a4063d92c54",
@@ -3131,7 +3131,7 @@
         "results/allocation/metering_and_transfer_full_count.json": "eea4f1f7687aee3ef2c370168e531b2d4406bb17038aa2ca60bfe5844fef73cf",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
         "results/allocation/repaired_panel_problem_tables.json": "3267ba653d2c438c6de584f5eb7fb9deb289e6d01c5d7046a1fac6424a058774",
@@ -3153,7 +3153,7 @@
         "results/numbers_exit_and_length_rules.json": "1439c89eb1ff98bfb0d23aea33385d8421e9765957b8ae2d718d0a0d264709c5",
         "results/numbers_heldout_ranking_within_groups.json": "8c3bd08647a79f502a1a676967630eced40f15874955d063fd8d86282fee8b9c",
         "results/numbers_internal_signals.json": "a967d9e4974ed4e9e0351a9caa1f3733b8cad6893f17e48880b81ee3081684e4",
-        "results/numbers_main_and_supplement.json": "a17011300547869ffe25772d890795938e8e82b086a7c943c08c0d7029eb34b9",
+        "results/numbers_main_and_supplement.json": "d83606e92601559ae753efa0af142b4ee5dce35d850ac2697c1a77c6fb88b2e0",
         "results/numbers_pooled_scorers.json": "19c84a3da2b6e8fa31e6f55404d8782047192948bb470b471c61da6d51f66da0",
         "results/problem_folds/calibrate_then_stop.json": "04fa22ec0a8ab62fef79dbdb6a2d225287a99019e9e01fc2c913a6fef719dd45",
         "results/problem_folds/calibration_denominators.json": "daa5fde94a6d63d1b792469d9a40e85c8ba174f1a3832b37a8aa72f9f489f19b",
@@ -3170,7 +3170,7 @@
         "results/reanalysis/two_scorer_analysis.json": "213759123361343c2afb5f5acc47f1fe7cb9652f6c5489ac8d1429efdc4526e1",
         "results/shared_chains/evidence_reading_selftest.json": "0a2b9e14aadb17663434114102c49fe25277520a0274e29c6adb20af9598e17e",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/shared_chains/real_panel_chains.jsonl.gz": "2e3005150357fac8a9530e2cf7cd671b92135c2d21dce9d7fa0530e070d33b2a",
         "results/shared_chains/scorer_families_analysis.json": "0b20a60a220b5f1dcd69974791bda62ec40ccf39ab8ea1b40ecb0d57214ad456",
         "results/shared_chains/two_scale_chains.jsonl.gz": "e7c3f7b0d9bef2d422ba73e8e0e941a5d5e498633fa16d5ea8408f14ba297fbd",
@@ -3194,7 +3194,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -3208,7 +3208,7 @@
         ]
       },
       "outputs": {
-        "results/numbers_reported_settings.json": "1e17a5e0cc6f7f1dda3bf8c57c317e19e647dee42de1adee6c10410c35d65111"
+        "results/numbers_reported_settings.json": "ebfb10017d615ca807db3d948feb80751bc0e7a65ecae127fa3adc6768b75d04"
       },
       "figure_checks": {},
       "environment": {
@@ -3217,8 +3217,8 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261212T152157Z-e1d8",
-      "wall_s": 3.6
+      "ran": "20261212T215828Z-59ea",
+      "wall_s": 2.5
     },
     "notebooks/numbers_scorer_families.py": {
       "source_sha256": "4c671126816b63105f7bda9f7d2415051f25a7b0f03be21dc655a8ead7a38df1",
@@ -3580,14 +3580,14 @@
     "notebooks/numbers_stop_rules.py": {
       "source_sha256": "ee0b7ae31af6785b332fd831e4b95e7c0f4c7bb189b6405da49f9add29c5d463",
       "executed": "notebooks/numbers_stop_rules.ipynb",
-      "executed_sha256": "a8f92588d4fbedf821075b39e9ffc018f02323c8885875c570c3863e15322c9f",
+      "executed_sha256": "f3ce0f51c443ff9d27d9a31e7e6459167d03d54f36b3657d3941d99afb89001e",
       "inputs": {
         "results/problem_folds/calibrate_then_stop.json": "04fa22ec0a8ab62fef79dbdb6a2d225287a99019e9e01fc2c913a6fef719dd45",
         "results/problem_folds/stop_rules_four_scorers.json": "bec44e445805e0be0ea053aeb798adb26ce1796684ff5abd2059e24f1ac5c622",
         "results/problem_folds/stop_rules_four_scorers_curves.json": "26c421b5089b6932f0b1ca9e052cdf9f634dc988da5169435c9146ae447f8933",
         "results/reanalysis/stop_rules_four_scorers.json": "775315b88a58b468044a6166e575c76ca5d5826435de28b68f12072d8d0be8cf",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b"
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f"
       },
       "unread": {
         "configs/allocation_meters.json": "2b62199379ccbffccf54635702322314cda27467836bb7d04bce2bd564c9d08d",
@@ -3610,7 +3610,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -3633,9 +3633,9 @@
         "results/numbers_exit_and_length_rules.json": "1439c89eb1ff98bfb0d23aea33385d8421e9765957b8ae2d718d0a0d264709c5",
         "results/numbers_heldout_ranking_within_groups.json": "8c3bd08647a79f502a1a676967630eced40f15874955d063fd8d86282fee8b9c",
         "results/numbers_internal_signals.json": "a967d9e4974ed4e9e0351a9caa1f3733b8cad6893f17e48880b81ee3081684e4",
-        "results/numbers_main_and_supplement.json": "a17011300547869ffe25772d890795938e8e82b086a7c943c08c0d7029eb34b9",
+        "results/numbers_main_and_supplement.json": "d83606e92601559ae753efa0af142b4ee5dce35d850ac2697c1a77c6fb88b2e0",
         "results/numbers_pooled_scorers.json": "19c84a3da2b6e8fa31e6f55404d8782047192948bb470b471c61da6d51f66da0",
-        "results/numbers_reported_settings.json": "1e17a5e0cc6f7f1dda3bf8c57c317e19e647dee42de1adee6c10410c35d65111",
+        "results/numbers_reported_settings.json": "ebfb10017d615ca807db3d948feb80751bc0e7a65ecae127fa3adc6768b75d04",
         "results/numbers_scorer_families.json": "d797cb47659d083c7bb4a51a25f51250d30a25c9f4b0ec2bc1bd3e538480e1d2",
         "results/numbers_scorer_families_chains.json": "f98e8bb1cec2244115bd50e087c70247a6063f517a361b03c5ce754ac9112647",
         "results/numbers_slope_identity.json": "afd5695fc4ea738b500f62eba7fbb86eda7851143f47a125ec1e39fb990ef262",
@@ -3672,7 +3672,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -3710,8 +3710,8 @@
           "scipy": "1.17.1"
         }
       },
-      "ran": "20261212T152410Z-b18f",
-      "wall_s": 8.3
+      "ran": "20261212T215908Z-5826",
+      "wall_s": 7.4
     },
     "notebooks/numbers_theory_and_synthetic.py": {
       "source_sha256": "746cd00cc912775942745db2694e836e87416d684462700a22cfda2bb1dd445b",
@@ -4004,11 +4004,11 @@
     "notebooks/numbers_worked_chain.py": {
       "source_sha256": "aa7ac795e0f692cc68acfece38c3367ca70d9471614caa41aaa157e14899db3f",
       "executed": "notebooks/numbers_worked_chain.ipynb",
-      "executed_sha256": "60bdf2fd0272e8ecc271130b14d36a14c631f5e23c9479867b192f76deadd327",
+      "executed_sha256": "124b25b9746b17d8eb0378d7b9f5c9742ac747c6c83bcd47d1dfb342c2759067",
       "inputs": {
-        "notebooks/evidence_reading.py": "92348b1c56341b8f402643713d1ef3daf885981c55c47a25dddb6e80f5493a4d",
+        "notebooks/evidence_reading.py": "70b43f53242d3e0f7aa64b738b8f0df8c7eda7dbadb0e881ee516e05e0db62dd",
         "results/shared_chains/four_scorer_chains.jsonl.gz": "4ead9e62f2c558cdbec43601b686962266a361ed2753fcc6551c16e7ffb21d76",
-        "results/shared_chains/four_scorer_labels.jsonl.gz": "d45049e01786d001b9083033a31d44a6309d07b542f925470ab28aa1debade0b",
+        "results/shared_chains/four_scorer_labels.jsonl.gz": "c3d052f9e4ba33b94907f43633e2a1d8a2c198f1c830e94cfd61c82169a96e7f",
         "results/stopping/length_dial_chains.jsonl.gz": "f08b3af9fb9af48fd1bf61f91a0c7f792e7fb755c833ca8852570edba0a16b60"
       },
       "unread": {
@@ -4032,7 +4032,7 @@
         "results/allocation/metering_reliability_demerged.json": "5057ab2c3ed2f62d8482bb6d6a6c2e45b4b587495011dff1e8e35a84db49de56",
         "results/allocation/rate_to_cost_demerged.json": "c62de5e397f766a4f219d54ab4e15e31188bf2b1229c04789fef75617368194b",
         "results/allocation/reanalysis_full_chain_charge_demerged.json.gz": "71334e9353d05e99e2ef3a18d858658c639d56c5248694522e1875c19c8f3c2f",
-        "results/allocation/reanalysis_independent_port.json": "3735f832f335b9d9299856e528ab5145c20b8a3bcd95aaa77a1f60db64d17cd0",
+        "results/allocation/reanalysis_independent_port.json": "3d1920acc685279cef16fd57d97f3439eada6085fde46e097ed68ddf91889d44",
         "results/allocation/recalibrated_stop_censoring.json": "1025c831314e0b62762fc237d0dce975c583d19819a204368d88a314c088da6b",
         "results/allocation/repaired_panel_allocation_cells.jsonl": "54b3a57ea60dd01376580c834b7ecbc135bd81ff8c36edd7f11e8c94c1139635",
         "results/allocation/repaired_panel_allocation_summary.json": "25ff9b36fe2b858e427e0581f224c2d1c9621d46cbd262dcacfa89ee4213ed93",
@@ -4055,9 +4055,9 @@
         "results/numbers_exit_and_length_rules.json": "1439c89eb1ff98bfb0d23aea33385d8421e9765957b8ae2d718d0a0d264709c5",
         "results/numbers_heldout_ranking_within_groups.json": "8c3bd08647a79f502a1a676967630eced40f15874955d063fd8d86282fee8b9c",
         "results/numbers_internal_signals.json": "a967d9e4974ed4e9e0351a9caa1f3733b8cad6893f17e48880b81ee3081684e4",
-        "results/numbers_main_and_supplement.json": "a17011300547869ffe25772d890795938e8e82b086a7c943c08c0d7029eb34b9",
+        "results/numbers_main_and_supplement.json": "d83606e92601559ae753efa0af142b4ee5dce35d850ac2697c1a77c6fb88b2e0",
         "results/numbers_pooled_scorers.json": "19c84a3da2b6e8fa31e6f55404d8782047192948bb470b471c61da6d51f66da0",
-        "results/numbers_reported_settings.json": "1e17a5e0cc6f7f1dda3bf8c57c317e19e647dee42de1adee6c10410c35d65111",
+        "results/numbers_reported_settings.json": "ebfb10017d615ca807db3d948feb80751bc0e7a65ecae127fa3adc6768b75d04",
         "results/numbers_scorer_families.json": "d797cb47659d083c7bb4a51a25f51250d30a25c9f4b0ec2bc1bd3e538480e1d2",
         "results/numbers_scorer_families_chains.json": "f98e8bb1cec2244115bd50e087c70247a6063f517a361b03c5ce754ac9112647",
         "results/numbers_slope_identity.json": "afd5695fc4ea738b500f62eba7fbb86eda7851143f47a125ec1e39fb990ef262",
@@ -4100,7 +4100,7 @@
         "results/training/dense_reward_four_arm_analysis.json": "e3adedebc4105426e608051b8ea3775aeec3f5800fd0d6a510700cccd691a58d",
         "results/training/dense_reward_prefix_rate_power_and_plants.json": "d526b17ab8284a9d940bc337576577fbbdba4899e9c4c9bb625576536a417144",
         "results/training/dense_reward_prefix_rate_uniform_plant.json": "9168204fe39330186fef28f58957e782528675ce067e9a13232564bfed68e4d4",
-        "results/training/dense_reward_reanalysis.json": "8e72dd883ff890f1461433caab25932da4da87b45ccca3c4f5b77b29b42f1acb",
+        "results/training/dense_reward_reanalysis.json": "ad5f3acc303923e51432cd3c060959504960dbe4a978ba4bccb3349827bcaf33",
         "results/training/dense_reward_reanalysis_independent_port.json": "dc233c5f6065c304bc28c02831387db1ca1491ca515fb827a21d67b9dbe5aae4",
         "results/two_prm/yardstick_on_synthetic_identity_worlds.json": "0df115ae47d6227eff9924ddd1d6735dc66dff0ccba1ed9965ee5c8f15b60c2a"
       },
@@ -4154,8 +4154,8 @@
           "threadpoolctl": "3.7.0"
         }
       },
-      "ran": "20261212T152919Z-9f50",
-      "wall_s": 5.3
+      "ran": "20261212T215949Z-d3c3",
+      "wall_s": 4.1
     }
   },
   "images": {

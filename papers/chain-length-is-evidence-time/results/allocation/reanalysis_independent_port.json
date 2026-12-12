@@ -8,7 +8,6 @@
  "configs": [
   {
    "name": "D0",
-   "grouping": "demerged",
    "reading": "R3",
    "delta": 0.05,
    "labels": "panel",
@@ -16,7 +15,6 @@
   },
   {
    "name": "DFlo",
-   "grouping": "demerged",
    "reading": "R3",
    "delta": 0.05,
    "labels": "v2lo",
@@ -24,7 +22,6 @@
   },
   {
    "name": "DFhi",
-   "grouping": "demerged",
    "reading": "R3",
    "delta": 0.05,
    "labels": "v2hi",
@@ -32,7 +29,6 @@
   },
   {
    "name": "R20lo",
-   "grouping": "demerged",
    "reading": "R2LR",
    "delta": 0.2,
    "labels": "v2lo",
@@ -40,7 +36,6 @@
   },
   {
    "name": "R20hi",
-   "grouping": "demerged",
    "reading": "R2LR",
    "delta": 0.2,
    "labels": "v2hi",
@@ -48,7 +43,6 @@
   },
   {
    "name": "R10lo",
-   "grouping": "demerged",
    "reading": "R2LR",
    "delta": 0.1,
    "labels": "v2lo",
@@ -56,7 +50,6 @@
   },
   {
    "name": "R10hi",
-   "grouping": "demerged",
    "reading": "R2LR",
    "delta": 0.1,
    "labels": "v2hi",
@@ -64,7 +57,6 @@
   },
   {
    "name": "R05lo",
-   "grouping": "demerged",
    "reading": "R2LR",
    "delta": 0.05,
    "labels": "v2lo",
@@ -72,7 +64,6 @@
   },
   {
    "name": "R05hi",
-   "grouping": "demerged",
    "reading": "R2LR",
    "delta": 0.05,
    "labels": "v2hi",
