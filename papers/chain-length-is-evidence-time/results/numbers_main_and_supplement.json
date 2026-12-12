@@ -1,0 +1,119 @@
+{
+ "positive_step_statistic_in_the_confidence_target_figure": {
+  "_in": "fig:delta-sweep",
+  "positive_step_statistic": {
+   "at": "$c =",
+   "value": 0.6948940525831411
+  }
+ },
+ "restated_in_the_experiments_section": {
+  "_in": "sec:experiments",
+  "first_tenth_share_of_intrinsic_time": {
+   "at": [
+    "tenth of reasoning steps",
+    "cumulative intrinsic time"
+   ],
+   "grade_school": 0.35014021173196186,
+   "competition": 0.526401058881601
+  },
+  "mean_emitted_chain_length_on_grade_school_problems_by_generator": {
+   "at": "GSM8K chain length",
+   "larger_generator": 21.85,
+   "smaller_generator": 11.41
+  }
+ },
+ "error_level_in_the_setup_metrics": {
+  "_in": "sec:eval-baselines",
+  "error_level_of_the_synthetic_checks": {
+   "at": "\\delta/(1-\\delta)",
+   "error_level": 0.05,
+   "confidence_target": 0.95,
+   "error_odds": 0.052631578947368425
+  }
+ },
+ "restated_in_the_summary_of_the_real_chain_findings": {
+  "_in": "sec:eval-real-summary",
+  "first_tenth_share_of_intrinsic_time_over_generation_configurations": {
+   "at": [
+    "intrinsic-time profile",
+    "front-loaded"
+   ],
+   "smallest_and_largest": [
+    0.33897088479582976,
+    0.526401058881601
+   ]
+  },
+  "metered_order_minus_unprobed_random_order_at_binding_budgets": {
+   "at": "binding budget",
+   "four_steps_per_problem": -0.13428571428571429,
+   "six_steps_per_problem": -0.07857142857142857,
+   "eight_steps_per_problem": -0.09357142857142858
+  }
+ },
+ "second_population_shape_sweep_in_the_synthetic_outcomes": {
+  "_in": [
+   "sec:synthetic-negatives",
+   "sec:synthetic-summary"
+  ],
+  "gap_mean_of_the_fixed_mean_sweep": {
+   "at": "gap mean",
+   "smallest_and_largest_over_the_beta_shapes": [
+    0.10057707293715636,
+    0.10198242803365416
+   ]
+  },
+  "regret_of_the_two_phase_rule_over_the_laws_of_the_fixed_mean_sweep": {
+   "at": "moment",
+   "at_the_smallest_moment": -3.3333333333333335,
+   "at_the_largest_moment": 37.05666666666666
+  },
+  "largest_absolute_regret_over_the_laws_with_positive_mean_slack": {
+   "at": "regret",
+   "max_abs_regret_rounded_up_1dp": 3.4
+  }
+ },
+ "one_increment_probe_in_the_budget_allocation_stage": {
+  "_in": "sec:exp-d5",
+  "margin_over_fixed_uniform_with_a_one_increment_probe_at_the_tightest_budget": {
+   "at": "exploration charge",
+   "smallest_and_largest_over_the_nine_configurations": [
+    6.133333333333334,
+    261.1333333333333
+   ]
+  }
+ },
+ "worked_instance_in_the_calibration_subsection": {
+  "_in": [
+   "sec:exp-calibration",
+   "sec:supp-calibration-readings"
+  ],
+  "worked_instance_of_calibration_at_a_stop": {
+   "stated_inputs": {
+    "at": "p_c",
+    "positive_label_probability_on_a_correct_chain": 0.65,
+    "error_level": 0.05,
+    "prior_probability_of_a_correct_chain": 0.5
+   },
+   "probability_that_a_verdict_for_a_correct_chain_is_wrong": {
+    "at": "probability",
+    "stop_on_the_score_calibrated_at_each_step": 0.08252660484439557,
+    "stop_on_the_posterior_on_the_label_history": 0.04459303225067594
+   }
+  }
+ },
+ "continued_chains_in_the_budget_allocation_stage": {
+  "_in": "sec:exp-d5",
+  "label_count_probe_margin_over_fixed_uniform": {
+   "at": "loss",
+   "smallest_loss_at_a_population_of_50_with_the_longest_exploration_length": -2.301666666666667,
+   "seeds_at_which_the_rule_trails_in_that_configuration": 11,
+   "seeds": 15,
+   "at_a_population_of_1000_with_the_shortest_exploration_length": -189.92666666666668,
+   "at_a_population_of_1000_with_the_longest_exploration_length": -45.84499999999999
+  },
+  "increment_mean_rule_largest_margin_over_fixed_uniform": {
+   "at": "fixed-uniform",
+   "value": 118.02000000000001
+  }
+ }
+}

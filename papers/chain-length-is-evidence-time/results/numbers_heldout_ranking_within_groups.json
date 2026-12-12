@@ -1,0 +1,38 @@
+{
+ "pooled_rate_over_all_chains": {
+  "_in": [
+   "sec:metering-reliability",
+   "sec:supp-meter-readings"
+  ],
+  "at": "problem's chains",
+  "undecided_counted_wrong": 0.049455432104741855,
+  "undecided_counted_right": 0.038048940107610243
+ },
+ "rate_over_all_chains_within_fit_groups": {
+  "_in": [
+   "sec:metering-reliability",
+   "sec:supp-meter-readings"
+  ],
+  "at": "correlation with cost",
+  "undecided_counted_wrong": -0.2866330492404058,
+  "undecided_counted_right": -0.258258766404294
+ },
+ "probe_10_steps_within_fit_groups": {
+  "_in": [
+   "sec:metering-reliability",
+   "sec:supp-meter-readings"
+  ],
+  "at": "step probe",
+  "undecided_counted_wrong": -0.19094059276758077,
+  "undecided_counted_right": -0.1827211982774399
+ },
+ "probe_10_steps_within_fit_groups_without_7b_gsm8k_odd_half": {
+  "_in": [
+   "sec:metering-reliability",
+   "sec:supp-meter-readings"
+  ],
+  "at": "the probe",
+  "undecided_counted_wrong": -0.10657480975602084,
+  "undecided_counted_right": -0.10742940430240519
+ }
+}

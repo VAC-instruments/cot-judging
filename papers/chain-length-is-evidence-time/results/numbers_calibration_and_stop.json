@@ -1,0 +1,1214 @@
+{
+ "calibrated_stop": {
+  "_in": "calibrated-stop",
+  "slopes_smaller_first_family_scorer": {
+   "at": "summed log-odds are",
+   "fit_fold_0": 0.15712938936761478,
+   "fit_fold_1": 0.13579042980310954
+  },
+  "slopes_larger_first_family_scorer": {
+   "at": "smaller first-family scorer",
+   "fit_fold_0": 0.18046516607585159,
+   "fit_fold_1": 0.1566109262601329
+  },
+  "slopes_saturated_scorers": {
+   "qwen": [
+    0.07666033868906458,
+    0.0688616162473686
+   ],
+   "math_shepherd": [
+    0.09496619760231154,
+    0.08304125767734911
+   ]
+  },
+  "first_family_accuracy_change": {
+   "at": [
+    "smaller scorer's verdict accuracy",
+    "the larger's"
+   ],
+   "smaller": -0.0046244618083240985,
+   "larger": 0.12773082442991546
+  },
+  "qwen_mean_stopping_step": {
+   "at": "qwen scorer's stopping time",
+   "raw": 1.42,
+   "recalibrated": 10.49171875
+  },
+  "qwen_after_recalibration": {
+   "at": "verdict accuracy reaches",
+   "verdict_accuracy": 0.8327220538988998,
+   "censored_share": 0.83734375
+  },
+  "math_shepherd_mean_stopping_step": {
+   "at": "math-shepherd's stopping time",
+   "raw": 2.34890625,
+   "recalibrated": 10.93234375
+  },
+  "math_shepherd_after_recalibration": {
+   "at": "its accuracy reaches",
+   "verdict_accuracy": 0.7576144155637059,
+   "censored_share": 0.90265625
+  },
+  "gap_below_best_rejection_rule": {
+   "qwen": 0.030457662254823714,
+   "math_shepherd": 0.03284962525912938
+  },
+  "censored_share_after_recalibration_range": {
+   "at": "after the recalibration",
+   "value": [
+    0.83734375,
+    0.9140625
+   ]
+  },
+  "censored_share_raw_saturated_scorers": {
+   "at": "chains are censored",
+   "qwen": 0.05671875,
+   "math_shepherd": 0.11109375
+  },
+  "table_confidence_level": {
+   "_in": "tab:calibrated-stop",
+   "at": "\\delta =",
+   "value": 0.05
+  }
+ },
+ "calibration_hypothesis_main_text": {
+  "_in": [
+   "sec:exp-calibration",
+   "sec:supp-calibration-readings"
+  ],
+  "raw_stop_above_majority_class": {
+   "at": "one to two steps,",
+   "qwen": 0.08164567054696215,
+   "math_shepherd": 0.09950566097911018
+  },
+  "raw_censored_share": {
+   "at": "of their chains,",
+   "qwen": 0.05671875,
+   "math_shepherd": 0.11109375
+  },
+  "confidence_level_of_the_recalibrated_stop": {
+   "at": "two families at $\\delta =",
+   "value": 0.05
+  },
+  "recalibrated_verdict_accuracy": {
+   "at": "they reach",
+   "qwen": 0.8327220538988998,
+   "math_shepherd": 0.7576144155637059
+  },
+  "recalibrated_mean_step_and_censored_share": {
+   "at": "of verdict accuracy at",
+   "mean_stopping_step": {
+    "qwen": 10.49171875,
+    "math_shepherd": 10.93234375
+   },
+   "censored_share": {
+    "qwen": 0.83734375,
+    "math_shepherd": 0.90265625
+   }
+  },
+  "confidence_level_stated": {
+   "at": "stated confidence",
+   "value": 0.05
+  },
+  "verdict_accuracy_range_raw": {
+   "at": "stop's verdict accuracy is",
+   "value": [
+    0.6643278583957901,
+    0.7470897783447616
+   ]
+  },
+  "verdict_accuracy_range_recalibrated": {
+   "at": "on raw scores and",
+   "value": [
+    0.7424653165364375,
+    0.8327220538988998
+   ]
+  }
+ },
+ "scores_certify_figure": {
+  "_in": "fig:scorers-certify",
+  "confidence_level": {
+   "at": "\\delta =",
+   "value": 0.05
+  }
+ },
+ "real_chain_findings_summary": {
+  "_in": "sec:eval-real-summary",
+  "raw_stop_above_majority_class": {
+   "at": "one to two steps,",
+   "qwen": 0.08164567054696215,
+   "math_shepherd": 0.09950566097911018
+  },
+  "raw_censored_share": {
+   "at": "above the majority class, with",
+   "qwen": 0.05671875,
+   "math_shepherd": 0.11109375
+  }
+ },
+ "calibrated_stop_accuracy_change_bound": {
+  "_in": "calibrated-stop",
+  "smaller_first_family_scorer_accuracy_change_bound": {
+   "at": "smaller scorer's verdict accuracy",
+   "value": 0.005
+  }
+ },
+ "recalibrated_stop_wrong_boundary_share": {
+  "_in": [
+   "sec:exp-calibration",
+   "sec:supp-calibration-readings"
+  ],
+  "wrong_boundary_share_first_family": {
+   "at": [
+    "skywork scorers,",
+    "the share is"
+   ],
+   "smaller": 0.08982035928143713,
+   "larger": 0.06666666666666667
+  },
+  "wrong_boundary_share_further_families": {
+   "at": "further families the shares",
+   "qwen": 0.05894519131334023,
+   "math_shepherd": 0.06143344709897611
+  }
+ },
+ "recalibrated_stop_wrong_boundary_share_against_delta": {
+  "_in": "sec:exp-calibration",
+  "at": "share contains $\\delta$",
+  "by_confidence_target": {
+   "0.05": {
+    "benchmark": 0.05,
+    "smaller_first_family": {
+     "value": 0.08982035928143713,
+     "ci": [
+      0.0633147113594041,
+      0.12759114575464384
+     ],
+     "interval_against_delta": "wholly above"
+    },
+    "larger_first_family": {
+     "value": 0.06666666666666667,
+     "ci": [
+      0.04988399071925754,
+      0.0901325072844909
+     ],
+     "interval_against_delta": "containing"
+    },
+    "qwen": {
+     "value": 0.05894519131334023,
+     "ci": [
+      0.04355309125624964,
+      0.0816563729927731
+     ],
+     "interval_against_delta": "containing"
+    },
+    "math_shepherd": {
+     "value": 0.06143344709897611,
+     "ci": [
+      0.04100946372239748,
+      0.08957952468007313
+     ],
+     "interval_against_delta": "containing"
+    }
+   },
+   "0.1": {
+    "benchmark": 0.1,
+    "smaller_first_family": {
+     "value": 0.09650735294117647,
+     "ci": [
+      0.07603464870067372,
+      0.12651419667638658
+     ],
+     "interval_against_delta": "containing"
+    },
+    "larger_first_family": {
+     "value": 0.08428093645484949,
+     "ci": [
+      0.06846652598414468,
+      0.10480655701914975
+     ],
+     "interval_against_delta": "containing"
+    },
+    "qwen": {
+     "value": 0.07654723127035831,
+     "ci": [
+      0.06290673493399596,
+      0.09369609842147064
+     ],
+     "interval_against_delta": "wholly below"
+    },
+    "math_shepherd": {
+     "value": 0.08087091757387248,
+     "ci": [
+      0.0623480296787034,
+      0.105277887213753
+     ],
+     "interval_against_delta": "containing"
+    }
+   },
+   "0.2": {
+    "benchmark": 0.2,
+    "smaller_first_family": {
+     "value": 0.1357234314980794,
+     "ci": [
+      0.1164964057562049,
+      0.16019535315749442
+     ],
+     "interval_against_delta": "wholly below"
+    },
+    "larger_first_family": {
+     "value": 0.11190476190476191,
+     "ci": [
+      0.09689545490584811,
+      0.13045539356431377
+     ],
+     "interval_against_delta": "wholly below"
+    },
+    "qwen": {
+     "value": 0.12262470308788599,
+     "ci": [
+      0.10749930774259171,
+      0.14089873034195535
+     ],
+     "interval_against_delta": "wholly below"
+    },
+    "math_shepherd": {
+     "value": 0.12081060015588464,
+     "ci": [
+      0.10108135737364862,
+      0.14498652858688751
+     ],
+     "interval_against_delta": "wholly below"
+    }
+   }
+  },
+  "scorers_meeting_the_stated_confidence_by_the_share": {
+   "0.2": 4,
+   "0.1": 4
+  },
+  "scorers_with_the_interval_wholly_below_delta": {
+   "0.2": 4,
+   "0.1": 1
+  },
+  "scorers_with_the_interval_containing_delta": {
+   "0.05": 3,
+   "0.1": 3,
+   "0.2": 0
+  },
+  "scorers_with_the_interval_wholly_above_delta": {
+   "0.05": 1,
+   "0.1": 0,
+   "0.2": 0
+  }
+ },
+ "recalibrated_stop_against_the_matched_guarantees": {
+  "_in": "sec:exp-calibration",
+  "by_confidence_target": {
+   "at": "per label and per boundary",
+   "0.05": {
+    "class_conditional_bound": 0.052631578947368425,
+    "history_posterior_bound": 0.05,
+    "smaller_first_family": {
+     "lower_crossing_given_correct": {
+      "value": 0.005747126436781609,
+      "ci": [
+       0.003363050013427608,
+       0.010354731819142576
+      ],
+      "num": 21,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.009170806266717615,
+      "ci": [
+       0.005483744614179397,
+       0.014992583569875264
+      ],
+      "num": 24,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.07741935483870968,
+      "ci": [
+       0.04744525547445255,
+       0.12414705289322375
+      ],
+      "num": 24,
+      "den": 310,
+      "interval_against_delta": "containing"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.1099476439790576,
+      "ci": [
+       0.06469229254074241,
+       0.18232297739098413
+      ],
+      "num": 21,
+      "den": 191,
+      "interval_against_delta": "wholly above"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.07989156434380482,
+      "ci": [
+       0.06989910730932662,
+       0.09140355710093621
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.08401751505199781,
+      "ci": [
+       0.07068564976902825,
+       0.10029812664777227
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.07413068398930073,
+      "ci": [
+       0.06131819405889114,
+       0.09066409985549963
+      ]
+     },
+     "censored_chains": 5850,
+     "censored_at_the_generation_cap": 100,
+     "censored_at_their_natural_end": 5750,
+     "share_of_censored_chains_cut_at_the_cap": 0.017094017094017096
+    },
+    "larger_first_family": {
+     "lower_crossing_given_correct": {
+      "value": 0.0090311986863711,
+      "ci": [
+       0.005936646292029107,
+       0.014527186706435158
+      ],
+      "num": 33,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.009170806266717615,
+      "ci": [
+       0.00577094925633817,
+       0.01391462750153176
+      ],
+      "num": 24,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.05853658536585366,
+      "ci": [
+       0.03759398496240601,
+       0.08747044917257683
+      ],
+      "num": 24,
+      "den": 410,
+      "interval_against_delta": "containing"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.07415730337078652,
+      "ci": [
+       0.04976303317535545,
+       0.11466779135400054
+      ],
+      "num": 33,
+      "den": 445,
+      "interval_against_delta": "containing"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.1363418912454154,
+      "ci": [
+       0.12339598537803514,
+       0.15067813754341516
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.11466885604816639,
+      "ci": [
+       0.10142933608858845,
+       0.12994795886350394
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.16660298051203667,
+      "ci": [
+       0.14513677811550152,
+       0.19198689454042211
+      ]
+     },
+     "censored_chains": 5489,
+     "censored_at_the_generation_cap": 92,
+     "censored_at_their_natural_end": 5397,
+     "share_of_censored_chains_cut_at_the_cap": 0.016760794315904538
+    },
+    "qwen": {
+     "lower_crossing_given_correct": {
+      "value": 0.008210180623973728,
+      "ci": [
+       0.005432154465944636,
+       0.012081514622953232
+      ],
+      "num": 30,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.010317157050057318,
+      "ci": [
+       0.006314587890393889,
+       0.018132716049382717
+      ],
+      "num": 27,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.05242718446601942,
+      "ci": [
+       0.032520325203252036,
+       0.09163834656860889
+      ],
+      "num": 27,
+      "den": 515,
+      "interval_against_delta": "containing"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.06637168141592921,
+      "ci": [
+       0.044444444444444446,
+       0.09476083252331167
+      ],
+      "num": 30,
+      "den": 452,
+      "interval_against_delta": "containing"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.15420188167756338,
+      "ci": [
+       0.1402779393542364,
+       0.17012329061006548
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.1417624521072797,
+      "ci": [
+       0.12474433747812602,
+       0.16172254182510173
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.17157050057317538,
+      "ci": [
+       0.15042347677216725,
+       0.19649210340448375
+      ]
+     },
+     "censored_chains": 5359,
+     "censored_at_the_generation_cap": 75,
+     "censored_at_their_natural_end": 5284,
+     "share_of_censored_chains_cut_at_the_cap": 0.013995148348572494
+    },
+    "math_shepherd": {
+     "lower_crossing_given_correct": {
+      "value": 0.002736726874657909,
+      "ci": [
+       0.0013368391968123386,
+       0.005286753614838741
+      ],
+      "num": 10,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.009935040122277417,
+      "ci": [
+       0.005932517612161661,
+       0.016099431728355294
+      ],
+      "num": 26,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.05790645879732739,
+      "ci": [
+       0.03482587064676617,
+       0.09238434998474714
+      ],
+      "num": 26,
+      "den": 449,
+      "interval_against_delta": "containing"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.072992700729927,
+      "ci": [
+       0.03355704697986577,
+       0.13740458015267176
+      ],
+      "num": 10,
+      "den": 137,
+      "interval_against_delta": "containing"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.09344602136820283,
+      "ci": [
+       0.08039989267942528,
+       0.1082529222683812
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.11850027367268746,
+      "ci": [
+       0.09953270642936898,
+       0.14122020912330727
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.058463889950324796,
+      "ci": [
+       0.04650010674326211,
+       0.07434881867699832
+      ]
+     },
+     "censored_chains": 5777,
+     "censored_at_the_generation_cap": 114,
+     "censored_at_their_natural_end": 5663,
+     "share_of_censored_chains_cut_at_the_cap": 0.01973342565345335
+    }
+   },
+   "0.1": {
+    "class_conditional_bound": 0.11111111111111112,
+    "history_posterior_bound": 0.1,
+    "smaller_first_family": {
+     "lower_crossing_given_correct": {
+      "value": 0.012862616310892173,
+      "ci": [
+       0.009176825632361843,
+       0.01867107424966819
+      ],
+      "num": 47,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.02216278181123424,
+      "ci": [
+       0.015401953418482344,
+       0.03456700780165407
+      ],
+      "num": 58,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.08134642356241234,
+      "ci": [
+       0.057441253263707574,
+       0.1253230610740851
+      ],
+      "num": 58,
+      "den": 713,
+      "interval_against_delta": "containing"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.12533333333333332,
+      "ci": [
+       0.09113924050632911,
+       0.17214581631656045
+      ],
+      "num": 47,
+      "den": 375,
+      "interval_against_delta": "containing"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.1734970499122947,
+      "ci": [
+       0.1584719514492353,
+       0.1899800090362131
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.1921182266009852,
+      "ci": [
+       0.17173268543274134,
+       0.21494628075381975
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.14749713412304166,
+      "ci": [
+       0.1287428824273304,
+       0.1694223672638589
+      ]
+     },
+     "censored_chains": 5247,
+     "censored_at_the_generation_cap": 80,
+     "censored_at_their_natural_end": 5167,
+     "share_of_censored_chains_cut_at_the_cap": 0.015246807699637889
+    },
+    "larger_first_family": {
+     "lower_crossing_given_correct": {
+      "value": 0.01833607006020799,
+      "ci": [
+       0.013480768628019424,
+       0.026146183568992284
+      ],
+      "num": 67,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.02254489873901414,
+      "ci": [
+       0.015967430835234848,
+       0.03199106612062556
+      ],
+      "num": 59,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.07160194174757281,
+      "ci": [
+       0.0512778216221857,
+       0.10085449758843186
+      ],
+      "num": 59,
+      "den": 824,
+      "interval_against_delta": "containing"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.09985096870342772,
+      "ci": [
+       0.07516300889849256,
+       0.13633535131781693
+      ],
+      "num": 67,
+      "den": 671,
+      "interval_against_delta": "containing"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.23839897942911817,
+      "ci": [
+       0.22144343878426814,
+       0.25692359265059933
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.22769567597153803,
+      "ci": [
+       0.2074951777349132,
+       0.25021545532892847
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.2533435231180741,
+      "ci": [
+       0.2279611650485437,
+       0.2827605456211393
+      ]
+     },
+     "censored_chains": 4837,
+     "censored_at_the_generation_cap": 75,
+     "censored_at_their_natural_end": 4762,
+     "share_of_censored_chains_cut_at_the_cap": 0.015505478602439528
+    },
+    "qwen": {
+     "lower_crossing_given_correct": {
+      "value": 0.016694033935413247,
+      "ci": [
+       0.012269089300527905,
+       0.02259230634064146
+      ],
+      "num": 61,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.030569354222392053,
+      "ci": [
+       0.022988505747126436,
+       0.041279318915475226
+      ],
+      "num": 80,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.07366482504604052,
+      "ci": [
+       0.05581395348837209,
+       0.0993736847114868
+      ],
+      "num": 80,
+      "den": 1086,
+      "interval_against_delta": "wholly below"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.08068783068783068,
+      "ci": [
+       0.06075242303861224,
+       0.10562687776193057
+      ],
+      "num": 61,
+      "den": 756,
+      "interval_against_delta": "containing"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.2937330569287195,
+      "ci": [
+       0.2753126978212796,
+       0.31352602330861695
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.2920087575259989,
+      "ci": [
+       0.26853660074373775,
+       0.31733366774861194
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.296140619029423,
+      "ci": [
+       0.2701102762802501,
+       0.32420951704935036
+      ]
+     },
+     "censored_chains": 4469,
+     "censored_at_the_generation_cap": 54,
+     "censored_at_their_natural_end": 4415,
+     "share_of_censored_chains_cut_at_the_cap": 0.01208324009845603
+    },
+    "math_shepherd": {
+     "lower_crossing_given_correct": {
+      "value": 0.009578544061302681,
+      "ci": [
+       0.006400559508016802,
+       0.013877080727316346
+      ],
+      "num": 35,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.026366068016813144,
+      "ci": [
+       0.018405751384620674,
+       0.03835796360126072
+      ],
+      "num": 69,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.06811451135241856,
+      "ci": [
+       0.048048029161914585,
+       0.09694835685709835
+      ],
+      "num": 69,
+      "den": 1013,
+      "interval_against_delta": "wholly below"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.1282051282051282,
+      "ci": [
+       0.0865145837977766,
+       0.18101178664768225
+      ],
+      "num": 35,
+      "den": 273,
+      "interval_against_delta": "containing"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.20507096156912774,
+      "ci": [
+       0.18480666651142094,
+       0.22745348259352427
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.26792556102900933,
+      "ci": [
+       0.23919396894295264,
+       0.30004971260034646
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.1173098968284295,
+      "ci": [
+       0.09904368057716703,
+       0.13867588483211593
+      ]
+     },
+     "censored_chains": 5058,
+     "censored_at_the_generation_cap": 89,
+     "censored_at_their_natural_end": 4969,
+     "share_of_censored_chains_cut_at_the_cap": 0.01759588770264927
+    }
+   },
+   "0.2": {
+    "class_conditional_bound": 0.25,
+    "history_posterior_bound": 0.2,
+    "smaller_first_family": {
+     "lower_crossing_given_correct": {
+      "value": 0.0331143951833607,
+      "ci": [
+       0.026595851529670436,
+       0.042008422040115165
+      ],
+      "num": 121,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.07527703477264043,
+      "ci": [
+       0.059931927247242604,
+       0.095469688663274
+      ],
+      "num": 197,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.12056303549571604,
+      "ci": [
+       0.09632327828299442,
+       0.1536618842246396
+      ],
+      "num": 197,
+      "den": 1634,
+      "interval_against_delta": "wholly below"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.17066290550070523,
+      "ci": [
+       0.1396957123098202,
+       0.20917968009317714
+      ],
+      "num": 121,
+      "den": 709,
+      "interval_against_delta": "containing"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.3736246212725243,
+      "ci": [
+       0.3530704632098892,
+       0.39482471391753327
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.42638204707170224,
+      "ci": [
+       0.3983177296842249,
+       0.45506501191547416
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.29996178830722203,
+      "ci": [
+       0.27411150689316677,
+       0.3283737036625618
+      ]
+     },
+     "censored_chains": 3963,
+     "censored_at_the_generation_cap": 48,
+     "censored_at_their_natural_end": 3915,
+     "share_of_censored_chains_cut_at_the_cap": 0.012112036336109008
+    },
+    "larger_first_family": {
+     "lower_crossing_given_correct": {
+      "value": 0.032567049808429116,
+      "ci": [
+       0.02571152783448197,
+       0.04180790960451977
+      ],
+      "num": 119,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.08024455483377914,
+      "ci": [
+       0.06596570709252902,
+       0.09864270905845336
+      ],
+      "num": 210,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.1088646967340591,
+      "ci": [
+       0.08894601542416453,
+       0.13477675896497165
+      ],
+      "num": 210,
+      "den": 1929,
+      "interval_against_delta": "wholly below"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.11770524233432245,
+      "ci": [
+       0.09462365591397849,
+       0.14677989787572338
+      ],
+      "num": 119,
+      "den": 1011,
+      "interval_against_delta": "wholly below"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.46882474884388453,
+      "ci": [
+       0.4487404701930675,
+       0.48896072089780424
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.5030103995621237,
+      "ci": [
+       0.4759036144578313,
+       0.5293023392695984
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.4210928544134505,
+      "ci": [
+       0.3924541131740863,
+       0.45099171796394144
+      ]
+     },
+     "censored_chains": 3369,
+     "censored_at_the_generation_cap": 46,
+     "censored_at_their_natural_end": 3323,
+     "share_of_censored_chains_cut_at_the_cap": 0.01365390323538142
+    },
+    "qwen": {
+     "lower_crossing_given_correct": {
+      "value": 0.037219485495347565,
+      "ci": [
+       0.029625718860650577,
+       0.04689526788580957
+      ],
+      "num": 136,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.10584638899503249,
+      "ci": [
+       0.08908152115942623,
+       0.12621234061189482
+      ],
+      "num": 277,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.1294997662459093,
+      "ci": [
+       0.1079662998423519,
+       0.15615945119000463
+      ],
+      "num": 277,
+      "den": 2139,
+      "interval_against_delta": "wholly below"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.11065907241659886,
+      "ci": [
+       0.0906491568802719,
+       0.13424866029653487
+      ],
+      "num": 136,
+      "den": 1229,
+      "interval_against_delta": "wholly below"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.5370754265667358,
+      "ci": [
+       0.5171894667443591,
+       0.5571322872123378
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.5467980295566502,
+      "ci": [
+       0.5209334025996665,
+       0.5716850437082858
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.5235001910584639,
+      "ci": [
+       0.4948943713801896,
+       0.5528909111736197
+      ]
+     },
+     "censored_chains": 2924,
+     "censored_at_the_generation_cap": 27,
+     "censored_at_their_natural_end": 2897,
+     "share_of_censored_chains_cut_at_the_cap": 0.009233926128590971
+    },
+    "math_shepherd": {
+     "lower_crossing_given_correct": {
+      "value": 0.02736726874657909,
+      "ci": [
+       0.020794900038124283,
+       0.03556975934863494
+      ],
+      "num": 100,
+      "den": 3654,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "upper_crossing_given_wrong": {
+      "value": 0.08024455483377914,
+      "ci": [
+       0.06328631819259632,
+       0.10272566171115875
+      ],
+      "num": 210,
+      "den": 2617,
+      "interval_against_the_class_conditional_bound": "wholly below"
+     },
+     "wrong_share_of_upper_crossings": {
+      "value": 0.10813594232749743,
+      "ci": [
+       0.08524959776897491,
+       0.1383589156508941
+      ],
+      "num": 210,
+      "den": 1942,
+      "interval_against_delta": "wholly below"
+     },
+     "wrong_share_of_lower_crossings": {
+      "value": 0.16025641025641027,
+      "ci": [
+       0.12477779738214502,
+       0.2026359143327842
+      ],
+      "num": 100,
+      "den": 624,
+      "interval_against_delta": "containing"
+     },
+     "crossing_share_of_decided": {
+      "value": 0.40918513793653327,
+      "ci": [
+       0.3849998101414339,
+       0.4346495977774897
+      ]
+     },
+     "crossing_share_of_correct": {
+      "value": 0.5013683634373289,
+      "ci": [
+       0.4694254996281941,
+       0.5334488717532505
+      ]
+     },
+     "crossing_share_of_wrong": {
+      "value": 0.2804738249904471,
+      "ci": [
+       0.25282163055435547,
+       0.31086080288422185
+      ]
+     },
+     "censored_chains": 3753,
+     "censored_at_the_generation_cap": 57,
+     "censored_at_their_natural_end": 3696,
+     "share_of_censored_chains_cut_at_the_cap": 0.015187849720223821
+    }
+   }
+  },
+  "class_conditional_wrong_boundary_probability_range": {
+   "at": [
+    "other label's boundary is"
+   ],
+   "value": [
+    0.002736726874657909,
+    0.010317157050057318
+   ]
+  },
+  "class_conditional_bound": {
+   "at": [
+    "bound $\\delta/(1-\\delta) \\approx"
+   ],
+   "value": 0.052631578947368425
+  },
+  "crossing_share_of_decided_chains_range": {
+   "at": [
+    "a boundary on only"
+   ],
+   "value": [
+    0.07989156434380482,
+    0.15420188167756338
+   ]
+  },
+  "share_of_censored_chains_cut_at_the_cap_range": {
+   "at": [
+    "without crossing,"
+   ],
+   "value": [
+    0.013995148348572494,
+    0.01973342565345335
+   ]
+  }
+ },
+ "recalibrated_stop_against_the_matched_guarantees_in_the_supplement": {
+  "_in": [
+   "sec:supp-calibration-readings",
+   "sec:exp-calibration"
+  ],
+  "class_conditional_wrong_boundary_probability_range": {
+   "at": [
+    "boundary with probability"
+   ],
+   "value": [
+    0.002736726874657909,
+    0.010317157050057318
+   ]
+  },
+  "class_conditional_bound": {
+   "at": [
+    "bound $\\delta/(1-\\delta) \\approx"
+   ],
+   "value": 0.052631578947368425
+  },
+  "crossing_share_of_decided_chains_range": {
+   "at": [
+    "crosses a boundary on"
+   ],
+   "value": [
+    0.07989156434380482,
+    0.15420188167756338
+   ]
+  },
+  "share_of_censored_chains_cut_at_the_cap_range": {
+   "at": [
+    "without crossing,"
+   ],
+   "value": [
+    0.013995148348572494,
+    0.01973342565345335
+   ]
+  }
+ },
+ "recalibrated_stop_crossings_and_censoring_in_the_appendix": {
+  "_in": "calibrated-stop",
+  "crossing_share_of_decided_chains_range": {
+   "at": "crosses a boundary on",
+   "value": [
+    0.07989156434380482,
+    0.15420188167756338
+   ]
+  },
+  "share_of_censored_chains_cut_at_the_cap_range": {
+   "at": "without crossing,",
+   "value": [
+    0.013995148348572494,
+    0.01973342565345335
+   ]
+  }
+ }
+}

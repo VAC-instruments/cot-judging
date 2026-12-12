@@ -1,0 +1,14 @@
+{
+ "random_order_null_percentile_levels": {
+  "value": [2.5, 97.5],
+  "about": "The lower and upper percentiles, in percent, of the solved fraction over 200 random priority orders. The band of the random-order null in the allocation comparison that sweeps the total budget is taken at these levels."
+ },
+ "sampling_temperature": {
+  "value": 0.8,
+  "about": "The sampling temperature with which the eight reasoning chains per problem of the scored panel were generated."
+ },
+ "sampling_top_p": {
+  "value": 0.95,
+  "about": "The nucleus sampling threshold with which the eight reasoning chains per problem of the scored panel were generated."
+ }
+}

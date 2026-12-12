@@ -1,0 +1,11 @@
+{
+  "title": "cot-judging: reproduction code for the paper \"Judging chains of thought before they end\"",
+  "upload_type": "software",
+  "description": "Reproduction code for the paper \"Judging chains of thought before they end\" (arXiv:2612.06454), which reads a reasoning chain's length as the stopping time of a sequential test on a process reward model's step grades. The repository contains a PDF of the paper, a later version of the paper's manuscript than arXiv's version 1. Its notebooks regenerate the computed figures and results tables of that PDF on a CPU, reading only stored results and settings. The code is under the MIT license. That license does not cover the PDF under papers/chain-length-is-evidence-time/paper/: it stays the author's copyright.",
+  "creators": [{"name": "Balsubramani, Akshay"}],
+  "license": "MIT",
+  "keywords": ["large language models", "chain of thought", "process reward models", "test-time compute", "sequential testing", "optimal stopping"],
+  "related_identifiers": [
+    {"identifier": "10.48550/arXiv.2612.06454", "relation": "isSupplementTo", "resource_type": "publication-preprint", "scheme": "doi"}
+  ]
+}

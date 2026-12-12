@@ -1,0 +1,9 @@
+{
+ "allocation_at_twelve_steps_per_problem": {
+  "_in": "ledgeralloc-ttc-allocation",
+  "margin_over_probed_random_order_at_twelve_steps_difference_of_unrounded_arm_means": {
+   "at": "bca estimate",
+   "value": 0.004930059523809538
+  }
+ }
+}

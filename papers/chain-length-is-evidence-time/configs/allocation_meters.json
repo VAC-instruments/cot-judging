@@ -1,0 +1,6 @@
+{
+ "resampled_subset_fraction": {
+  "value": 0.8,
+  "about": "The share of the problems drawn without replacement into each resampled subset of the whole-panel allocation comparison."
+ }
+}

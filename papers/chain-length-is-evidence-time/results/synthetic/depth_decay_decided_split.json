@@ -1,0 +1,65 @@
+{
+ "provenance": "Per-alpha aggregates of the depth-decay stage (synthetic_stages.json, stage d3; 200 chains, seeds 31..230, step cap 1e5), split by whether the chain's test decided before the cap. Recomputed by re-running the stage simulation per chain; the all-chain aggregates equal the stored d3 values exactly.",
+ "rows": [
+  {
+   "alpha": 0.0,
+   "n_chains": 200,
+   "n_undecided_at_step_cap": 0,
+   "T_mean_all": 37.285,
+   "wald_pred_all": 35.784345816069916,
+   "ratio_all": 1.0419360519162033,
+   "T_mean_decided": 37.285,
+   "wald_pred_decided": 35.784345816069916,
+   "ratio_decided": 1.0419360519162033,
+   "reproduces_stored_d3_exactly": true
+  },
+  {
+   "alpha": 0.0001,
+   "n_chains": 200,
+   "n_undecided_at_step_cap": 0,
+   "T_mean_all": 38.16,
+   "wald_pred_all": 36.474946202438154,
+   "ratio_all": 1.0461975677279876,
+   "T_mean_decided": 38.16,
+   "wald_pred_decided": 36.474946202438154,
+   "ratio_decided": 1.0461975677279876,
+   "reproduces_stored_d3_exactly": true
+  },
+  {
+   "alpha": 0.0002,
+   "n_chains": 200,
+   "n_undecided_at_step_cap": 0,
+   "T_mean_all": 38.475,
+   "wald_pred_all": 37.18915241190555,
+   "ratio_all": 1.0345758777681313,
+   "T_mean_decided": 38.475,
+   "wald_pred_decided": 37.18915241190555,
+   "ratio_decided": 1.0345758777681313,
+   "reproduces_stored_d3_exactly": true
+  },
+  {
+   "alpha": 0.0005,
+   "n_chains": 200,
+   "n_undecided_at_step_cap": 1,
+   "T_mean_all": 541.07,
+   "wald_pred_all": 39.86792677991142,
+   "ratio_all": 13.57156099405283,
+   "T_mean_decided": 41.27638190954774,
+   "wald_pred_decided": 39.66888487362549,
+   "ratio_decided": 1.0405228692725623,
+   "reproduces_stored_d3_exactly": true
+  },
+  {
+   "alpha": 0.001,
+   "n_chains": 200,
+   "n_undecided_at_step_cap": 21,
+   "T_mean_all": 10537.355,
+   "wald_pred_all": 49.11563734178705,
+   "ratio_all": 214.54175432301543,
+   "T_mean_decided": 41.737430167597765,
+   "wald_pred_decided": 43.962856458672945,
+   "ratio_decided": 0.9493793972835414,
+   "reproduces_stored_d3_exactly": true
+  }
+ ]
+}

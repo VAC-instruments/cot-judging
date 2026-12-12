@@ -1,0 +1,31 @@
+{
+ "predicted_slope_on_synthetic_gaps": {
+  "_in": "sec:exp-d1",
+  "gap_grid_ends": {
+   "at": "six-point grid",
+   "value": [
+    0.05,
+    0.4
+   ]
+  },
+  "closed_form_slope_on_the_grid": {
+   "at": [
+    "six-point grid",
+    "closed form"
+   ],
+   "value": -2.0588238054819827
+  },
+  "exact_mean_stopping_time_slope": {
+   "at": "exact mean stopping times",
+   "value": -1.9842806737571588
+  },
+  "simulated_slope_against_the_gap": {
+   "at": "\\hat s_\\Delta",
+   "value": -1.987379952931001
+  },
+  "simulated_slope_against_the_rate": {
+   "at": "\\hat s_K",
+   "value": -0.9651472606041922
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "rule": "fold 0: the GSM8K test rows drawn by seed 0 only; fold 1: the rows drawn by seed 1 only; a row drawn by both seeds: fold 0 when its row index is even, fold 1 when it is odd, with every chain of both seeds",
+ "folds_of_problems": {
+  "rows_drawn_by_both_seeds": [
+   32,
+   84,
+   97,
+   100,
+   107,
+   346,
+   502,
+   518,
+   540,
+   573,
+   579,
+   588,
+   624,
+   634,
+   680,
+   714,
+   770,
+   800,
+   832,
+   871,
+   919,
+   968,
+   970,
+   981,
+   1011,
+   1068,
+   1084,
+   1127,
+   1270
+  ],
+  "folds": {
+   "0": {
+    "problems": 191,
+    "chains": 3376,
+    "rows_drawn_by_both_seeds": 20,
+    "chains_of_seed_0": 3056,
+    "chains_of_seed_1": 320
+   },
+   "1": {
+    "problems": 180,
+    "chains": 3024,
+    "rows_drawn_by_both_seeds": 9,
+    "chains_of_seed_0": 144,
+    "chains_of_seed_1": 2880
+   }
+  },
+  "problems_split_across_folds": 0
+ },
+ "seed_folds": {
+  "rows_drawn_by_both_seeds": [
+   32,
+   84,
+   97,
+   100,
+   107,
+   346,
+   502,
+   518,
+   540,
+   573,
+   579,
+   588,
+   624,
+   634,
+   680,
+   714,
+   770,
+   800,
+   832,
+   871,
+   919,
+   968,
+   970,
+   981,
+   1011,
+   1068,
+   1084,
+   1127,
+   1270
+  ],
+  "folds": {
+   "0": {
+    "problems": 200,
+    "chains": 3200,
+    "rows_drawn_by_both_seeds": 29,
+    "chains_of_seed_0": 3200,
+    "chains_of_seed_1": 0
+   },
+   "1": {
+    "problems": 200,
+    "chains": 3200,
+    "rows_drawn_by_both_seeds": 29,
+    "chains_of_seed_0": 0,
+    "chains_of_seed_1": 3200
+   }
+  },
+  "problems_split_across_folds": 29
+ }
+}

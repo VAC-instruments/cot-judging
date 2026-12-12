@@ -1,0 +1,27 @@
+# Spelling check (typos). Generated files are skipped: the executed notebooks, the
+# record of each run, the stored results and the written tables. The words below are
+# variable names and a color name in the code and are correct there.
+[files]
+extend-exclude = [
+  "*.ipynb",
+  "*.pdf",
+  "*.png",
+  "*.gz",
+  "OUTPUTS.json",
+  "papers/*/results/**/*.json",
+  "papers/*/results/**/*.jsonl",
+  "papers/*/tables/",
+]
+
+[default.extend-words]
+# lik, in log_lik, a log-likelihood
+lik = "lik"
+# nd, the number of decided labels
+nd = "nd"
+# recal, a prefix for the recalibrated grades and their slopes
+recal = "recal"
+# thr and thrs, a threshold and a list of thresholds
+thr = "thr"
+thrs = "thrs"
+# the Okabe-Ito palette's name for one of its colors
+vermillion = "vermillion"

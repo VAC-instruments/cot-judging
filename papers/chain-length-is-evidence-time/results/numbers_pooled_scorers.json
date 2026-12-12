@@ -1,0 +1,75 @@
+{
+ "calibration_section_sentence": {
+  "_in": "sec:exp-calibration",
+  "separation_ratio_to_best_single": {
+   "at": "gives the recalibrated walk",
+   "value": 1.1075615632516547
+  },
+  "accuracy_gains": {
+   "at": "verdict accuracy by",
+   "at_delta_0_05": 0.013713921224685057,
+   "at_delta_0_2": 0.018497847233296123
+  },
+  "levels": {
+   "at": "$\\delta =",
+   "low": 0.05,
+   "high": 0.2
+  }
+ },
+ "scorer_families_paragraph": {
+  "_in": "scorer-families-same-chains",
+  "pooled_separation": {
+   "at": "pooled walk's per-step separation is",
+   "value": 0.28301472992625554
+  },
+  "best_single_separation": {
+   "at": "the Qwen scorer, reaches",
+   "value": 0.2555295699277985
+  },
+  "separation_ratio": {
+   "at": "multiplies the separation by",
+   "value": 1.1075615632516547,
+   "ci": [
+    1.089149866663614,
+    1.1261469430834488
+   ]
+  },
+  "accuracies_at_0_05": {
+   "at": "pooled stop's verdict accuracy is",
+   "pooled": 0.8464359751235847,
+   "best_single": 0.8327220538988998
+  },
+  "gains_and_steps": {
+   "at": "a gain of",
+   "gain_at_0_05": 0.013713921224685057,
+   "gain_at_0_05_ci": [
+    0.006801616876177113,
+    0.020353078216863153
+   ],
+   "fewer_steps_at_0_05": 0.14192313825546166,
+   "gain_at_0_2": 0.018497847233296123,
+   "gain_at_0_2_ci": [
+    0.011433080277847769,
+    0.025419771935653025
+   ]
+  },
+  "accuracies_at_0_2": {
+   "at": "the two accuracies are",
+   "pooled": 0.834476160102057,
+   "best_single": 0.815978312868761
+  },
+  "first_family_pooled": {
+   "at": "their per-step separation is",
+   "value": 1.0143270878435615,
+   "ci": [
+    0.9998051591183112,
+    1.0287564444072748
+   ]
+  },
+  "levels": {
+   "at": "$\\delta =",
+   "low": 0.05,
+   "high": 0.2
+  }
+ }
+}

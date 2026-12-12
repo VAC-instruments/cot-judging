@@ -1,0 +1,293 @@
+{
+ "value_of_ordering_under_a_budget": {
+  "_in": "sec:allocator",
+  "probe_steps_per_problem": {
+   "at": "the probe deployed here costs",
+   "value": 3.065714285714286
+  },
+  "largest_reachable_solved_fraction": {
+   "at": "permutations, and",
+   "value": 0.5428571428571428
+  },
+  "ordering_saving_over_random_order_range_and_probe_total": {
+   "at": [
+    "advantage over a random order is between",
+    "against a probe of"
+   ],
+   "smallest_and_largest_saving": [
+    266.83000000000004,
+    656.06
+   ],
+   "probe_total": 1073
+  }
+ },
+ "zero_slack_in_the_main_text": {
+  "_in": "sec:allocator",
+  "zero_slack_budgets_per_problem": {
+   "at": [
+    "slack reaches zero at",
+    "unprobed orders and at"
+   ],
+   "unprobed_orders": 8.968571428571428,
+   "orders_paying_for_the_probe": 12.034285714285714
+  },
+  "solved_fraction_above_zero_slack": {
+   "at": "difficulty oracle's",
+   "value": 0.5428571428571428
+  }
+ },
+ "value_of_ordering_on_the_repaired_panel": {
+  "_in": [
+   "sec:allocator",
+   "sec:supp-allocator-readings"
+  ],
+  "budget_per_problem_funding_every_solvable_problem": {
+   "at": [
+    "two thresholds sit at",
+    "lies a band",
+    "panel's thresholds,",
+    "thresholds of this reading,"
+   ],
+   "undecided_read_wrong": {
+    "without_the_probe": 17.514285714285716,
+    "with_the_probe": 20.58
+   },
+   "undecided_read_right": {
+    "without_the_probe": 21.9,
+    "with_the_probe": 24.965714285714284
+   }
+  },
+  "margin_over_probed_random_order": {
+   "at": [
+    "beats a random one by",
+    "solved fraction at"
+   ],
+   "undecided_read_wrong": [
+    0.005906857142857144,
+    0.01729571428571429,
+    0.017234571428571432
+   ],
+   "undecided_read_right": [
+    0.007684285714285716,
+    0.034297999999999995,
+    0.018128857142857127
+   ]
+  },
+  "margin_over_unprobed_random_order": {
+   "at": [
+    "spend loses by",
+    "the same budgets ("
+   ],
+   "undecided_read_wrong": [
+    -0.07306599999999999,
+    -0.061660571428571426,
+    -0.061734571428571444
+   ],
+   "undecided_read_right": [
+    -0.06537942857142859,
+    -0.03881971428571429,
+    -0.05509257142857146
+   ]
+  },
+  "probe_share_of_bill": {
+   "at": [
+    "steps against a bill of",
+    "workload costs to solve ("
+   ],
+   "undecided_read_wrong": 0.17504078303425774,
+   "undecided_read_right": 0.1399869536855838
+  },
+  "solvable_share": {
+   "at": "every unprobed order scores",
+   "undecided_read_wrong": 0.4542857142857143,
+   "undecided_read_right": 0.5257142857142857
+  },
+  "break_even_steps_per_problem_range": {
+   "at": "that cost runs between",
+   "undecided_read_wrong": [
+    0.4342857142857143,
+    1.2742857142857142
+   ],
+   "undecided_read_right": [
+    0.29714285714285715,
+    1.2857142857142858
+   ]
+  },
+  "break_even_steps_per_problem_upper_bound": {
+   "at": [
+    "would have to cost under",
+    "most favorable budget"
+   ],
+   "at_four_steps_per_problem": 1.3,
+   "at_every_other_budget": 0.9
+  },
+  "probe_steps_per_problem": {
+   "at": [
+    "the probe costs",
+    "three-step probe deployed here costs"
+   ],
+   "value": 3.065714285714286
+  },
+  "two_step_probe_steps_per_problem": {
+   "at": "the two-step probe, at",
+   "value": 2.0542857142857143
+  },
+  "solved_fraction_targets": {
+   "at": [
+    "solved fractions of",
+    "solve targets of"
+   ],
+   "value": [
+    0.1,
+    0.2,
+    0.3,
+    0.4
+   ]
+  },
+  "solved_fractions_at_twelve_steps_per_problem": {
+   "at": [
+    "there the metered arm scores",
+    "the same probe",
+    "the unprobed random order ("
+   ],
+   "undecided_read_wrong": {
+    "metered_order": 0.24,
+    "probed_random_order": 0.23721771428571434,
+    "unprobed_random_order": 0.31604114285714285
+   },
+   "undecided_read_right": {
+    "metered_order": 0.23714285714285716,
+    "probed_random_order": 0.22017314285714287,
+    "unprobed_random_order": 0.29322714285714285
+   }
+  },
+  "margins_at_twelve_steps_per_problem": {
+   "at": [
+    "uniform allocation at that budget is",
+    "unprobed random order reproduces"
+   ],
+   "undecided_read_wrong": {
+    "over_uniform": 0.15428571428571428,
+    "unprobed_random_order_over_metered": 0.07604114285714286
+   },
+   "undecided_read_right": {
+    "over_uniform": 0.15142857142857144,
+    "unprobed_random_order_over_metered": 0.0560842857142857
+   }
+  }
+ },
+ "repaired_panel_in_the_summary_of_real_chain_findings": {
+  "_in": "sec:eval-real-summary",
+  "margin_over_probed_random_order": {
+   "at": [
+    "the order's mean over",
+    "permutations, is"
+   ],
+   "undecided_read_wrong": [
+    0.005906857142857144,
+    0.01729571428571429,
+    0.017234571428571432
+   ],
+   "undecided_read_right": [
+    0.007684285714285716,
+    0.034297999999999995,
+    0.018128857142857127
+   ]
+  },
+  "margin_over_probed_random_order_at_twelve_steps_per_problem": {
+   "at": "the lead is",
+   "undecided_read_wrong": 0.002782285714285654,
+   "undecided_read_right": 0.016969714285714282
+  },
+  "oracle_where_no_budget_binds": {
+   "at": "reaches the oracle's",
+   "undecided_read_wrong": 0.4542857142857143,
+   "undecided_read_right": 0.5257142857142857
+  },
+  "uniform_allocation_where_no_budget_binds": {
+   "at": "uniform allocation reaches",
+   "undecided_read_wrong": 0.24,
+   "undecided_read_right": 0.3628571428571429
+  },
+  "margin_over_unprobed_random_order": {
+   "at": [
+    "on this panel: by",
+    "at those three ("
+   ],
+   "undecided_read_wrong": [
+    -0.07306599999999999,
+    -0.061660571428571426,
+    -0.061734571428571444
+   ],
+   "undecided_read_right": [
+    -0.06537942857142859,
+    -0.03881971428571429,
+    -0.05509257142857146
+   ]
+  },
+  "margin_over_unprobed_random_order_at_sixteen_and_twenty_four_steps_per_problem": {
+   "at": [
+    "loses by",
+    "read right, by"
+   ],
+   "undecided_read_wrong": -0.06931228571428566,
+   "undecided_read_right": [
+    -0.06549142857142859,
+    -0.008571428571428674
+   ]
+  },
+  "probe_over_ordering_saving_lower_bound": {
+   "_in": [
+    "sec:eval-real-summary",
+    "sec:allocator"
+   ],
+   "at": [
+    "at solved fractions of",
+    "probe costs at least",
+    "reaching that fraction ("
+   ],
+   "solved_fractions": [
+    0.1,
+    0.2,
+    0.3,
+    0.4
+   ],
+   "undecided_read_wrong": 3.9,
+   "undecided_read_right": 3.3
+  }
+ },
+ "repaired_panel_in_the_ledger_allocation_fragment": {
+  "_in": "ledgeralloc-ttc-allocation",
+  "margin_over_probed_random_order": {
+   "at": [
+    "the random-order null by",
+    "$b/n = 4$, $6$ and $8$ ("
+   ],
+   "undecided_read_wrong": [
+    0.005906857142857144,
+    0.01729571428571429,
+    0.017234571428571432
+   ],
+   "undecided_read_right": [
+    0.007684285714285716,
+    0.034297999999999995,
+    0.018128857142857127
+   ]
+  },
+  "budget_per_problem_where_no_arm_binds": {
+   "at": "bind for any arm",
+   "undecided_read_wrong": 20.58,
+   "undecided_read_right": 24.965714285714284
+  },
+  "solvable_share": {
+   "at": "solvable problem and scores",
+   "undecided_read_wrong": 0.4542857142857143,
+   "undecided_read_right": 0.5257142857142857
+  },
+  "oracle_over_uniform_where_no_budget_binds": {
+   "at": "the first such budget tested,",
+   "undecided_read_wrong": 0.2142857142857143,
+   "undecided_read_right": 0.1628571428571428
+  }
+ }
+}

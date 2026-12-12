@@ -1,0 +1,134 @@
+{
+ "adversarial_reward_model_in_a_wasserstein_ball": {
+  "_in": "adversarial-prm-wasserstein-ball",
+  "nominal_correct_emission_probability": 0.65,
+  "nominal_wrong_emission_probability": 0.5,
+  "nominal_drift": 0.04570054152531286,
+  "lipschitz_constant": 4.395604395604396,
+  "critical_radius": 0.005198436598504337,
+  "radius_grid": {
+   "at": "\\varepsilon \\in \\{",
+   "value": [
+    0.0,
+    0.001,
+    0.002,
+    0.003,
+    0.004,
+    0.005
+   ]
+  },
+  "radius_over_critical_radius": {
+   "at": "/(2l)) \\in \\{",
+   "value": [
+    0.0,
+    0.19236552779882204,
+    0.3847310555976441,
+    0.5770965833964662,
+    0.7694621111952882,
+    0.9618276389941103
+   ]
+  },
+  "error_target": 0.050000000000000044,
+  "step_cap": 50000,
+  "runtime_seconds": 0.5760741233825684,
+  "mean_stopping_step_range": [
+   62.276,
+   64.788
+  ],
+  "fitted_slope_of_inverse_mean": -0.07667306032852994,
+  "fitted_slope_standard_error": 0.12017851778563636,
+  "leading_term_slope": -2.985699093583374,
+  "twice_lipschitz_constant": 8.791208791208792,
+  "log_likelihood_ratio_span": 0.6190392084062235,
+  "sensitivity_gap": 14.201376377826877,
+  "boundary": 2.9444389791664394,
+  "mean_stopping_step_at_zero_radius": 62.752,
+  "standard_error_at_zero_radius": 1.871868792825798,
+  "leading_term_at_zero_radius": 64.42897350648586,
+  "standard_errors_below_leading_term_at_zero_radius": 0.8958819725576367,
+  "one_sided_slope_share_of_twice_lipschitz": 0.07041570995620791,
+  "lipschitz_constant_over_ratio_span": 7.100688188913439,
+  "two_sided_first_order_slope": 1.2190392084062236,
+  "two_sided_slope_share_of_twice_lipschitz": 0.13866570995620792,
+  "wrong_decision_rate_range": [
+   0.032,
+   0.06
+  ],
+  "exact_mean_stopping_step_at_zero_radius": 61.29030197405806,
+  "exact_slope_of_inverse_mean": {
+   "at": "exact slope of",
+   "value": -0.15337257166161003
+  },
+  "leading_term_slope_over_exact_slope": 19.466968971289084,
+  "slope_ratio_over_sensitivity_gap": 1.3707804408087914,
+  "exact_mean_log_likelihood_ratio_at_stop_first_and_last_radius": [
+   2.8009999904644167,
+   2.7400771012715133
+  ]
+ },
+ "adversarial_two_sided_translation": {
+  "_in": "adversarial-prm-wasserstein-ball",
+  "first_order_slope_share_of_twice_the_ratio_span": {
+   "at": "of $2l$",
+   "value": 0.9846219688933422
+  },
+  "exact_mean_stopping_step_at_largest_radius": {
+   "at": "exact mean length",
+   "value": 69.9582857969223
+  },
+  "exact_mean_over_leading_term_range": {
+   "at": "exact sensitivity",
+   "value": [
+    0.9387398910445812,
+    0.9512847813396896
+   ]
+  },
+  "inverse_mean_slope_over_leading_term_slope": {
+   "at": "slope of its inverse",
+   "value": 0.9752551841653242
+  },
+  "wrong_stop_probability_range": {
+   "at": "wrong stop",
+   "value": [
+    0.04325740549071345,
+    0.043741087323128265
+   ]
+  },
+  "exact_mean_over_leading_term_past_the_sweep": {
+   "at": "the exact mean,",
+   "value": 0.4832342169962168
+  }
+ },
+ "adversarial_two_sided_translation_in_the_synthetic_supplement": {
+  "_in": "sec:synthetic-negatives",
+  "exact_mean_over_leading_term_range": {
+   "at": "exact mean chain length",
+   "value": [
+    0.9387398910445812,
+    0.9512847813396896
+   ]
+  },
+  "exact_sensitivity": {
+   "at": "$l =",
+   "value": 0.6190392084062235
+  },
+  "radius_where_leading_term_diverges": {
+   "at": "leading term diverges",
+   "value": 0.0369124773558151
+  },
+  "radius_where_drift_vanishes": {
+   "at": "drift vanishes",
+   "value": 0.07500000000000001
+  }
+ },
+ "adversarial_two_sided_translation_printed_range": {
+  "_in": "adversarial-prm-wasserstein-ball",
+  "wrong_stop_probability_range_rounded_outward": {
+   "at": "wrong stop",
+   "value": [
+    0.0432,
+    0.0438
+   ]
+  }
+ }
+}

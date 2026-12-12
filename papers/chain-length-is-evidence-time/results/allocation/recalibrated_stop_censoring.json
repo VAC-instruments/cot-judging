@@ -1,0 +1,55 @@
+{
+  "c1_qwen7b_gsm8k": {
+    "n": 1200,
+    "up": 948,
+    "down": 11,
+    "censored": 241,
+    "censored_share": 0.20083333333333334,
+    "up_share": 0.79,
+    "down_share": 0.009166666666666667,
+    "mean_steps_to_cross": 3.386861313868613
+  },
+  "c2_qwen7b_math": {
+    "n": 800,
+    "up": 93,
+    "down": 152,
+    "censored": 555,
+    "censored_share": 0.69375,
+    "up_share": 0.11625,
+    "down_share": 0.19,
+    "mean_steps_to_cross": 25.714285714285715
+  },
+  "c3_qwen1p5b_gsm8k": {
+    "n": 800,
+    "up": 98,
+    "down": 138,
+    "censored": 564,
+    "censored_share": 0.705,
+    "up_share": 0.1225,
+    "down_share": 0.1725,
+    "mean_steps_to_cross": 11.563559322033898
+  },
+  "all": {
+    "n": 2800,
+    "up": 1139,
+    "down": 301,
+    "censored": 1360,
+    "censored_share": 0.4857142857142857
+  },
+  "problems_without_up_crossing": {
+    "note": "problems keyed by their first chain's cell (merged GSM8K keys hold two cells)",
+    "c1_qwen7b_gsm8k": {
+      "n": 150,
+      "share_without_up": 0.046666666666666634
+    },
+    "c2_qwen7b_math": {
+      "n": 100,
+      "share_without_up": 0.74
+    },
+    "c3_qwen1p5b_gsm8k": {
+      "n": 100,
+      "share_without_up": 0.51
+    }
+  },
+  "boundary_A": 1.3862943611198906
+}

@@ -1,0 +1,36 @@
+{
+ "metering_reliability_full_count": {
+  "recalibrated_delta_0.2_undecided_right": {
+   "R3": 0.6041840591280235,
+   "disatt_same": 0.046852512329888345,
+   "disatt_same_interval": [
+    0.0,
+    0.23183313250721413
+   ],
+   "n_all": 350,
+   "n_solv_all_chain": 184,
+   "same_chain_rho": [
+    -0.03641811935659199,
+    -0.1802022190616742,
+    0.1056065389045884
+   ],
+   "sqrtR3": 0.7772927756823831
+  },
+  "recalibrated_delta_0.2_undecided_wrong": {
+   "R3": 0.6041840591280235,
+   "disatt_same": 0.09916883057499032,
+   "disatt_same_interval": [
+    0.0,
+    0.2884479219969841
+   ],
+   "n_all": 350,
+   "n_solv_all_chain": 159,
+   "same_chain_rho": [
+    -0.0770832155788102,
+    -0.2242084859288513,
+    0.08010121099035854
+   ],
+   "sqrtR3": 0.7772927756823831
+  }
+ }
+}

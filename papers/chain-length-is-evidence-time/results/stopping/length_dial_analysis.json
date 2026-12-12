@@ -1,0 +1,36 @@
+{
+ "n_chains": 6400,
+ "n_problems": 400,
+ "natural_accuracy": 0.48671875,
+ "natural_accuracy_persisted_labels": 0.3834375,
+ "policy": {
+  "prm_a": {
+   "accuracy_bca": [
+    0.15328125,
+    0.14120946740724014,
+    0.16562103422912117
+   ],
+   "mean_len_bca": [
+    5.153125,
+    4.998967104232964,
+    5.380194751569397
+   ],
+   "natural_accuracy": 0.48671875,
+   "natural_mean_len": 11.29203125
+  },
+  "prm_b": {
+   "accuracy_bca": [
+    0.248125,
+    0.23215348958855733,
+    0.2667960292340175
+   ],
+   "mean_len_bca": [
+    5.88296875,
+    5.720832425165884,
+    6.049972379968362
+   ],
+   "natural_accuracy": 0.48671875,
+   "natural_mean_len": 11.29203125
+  }
+ }
+}

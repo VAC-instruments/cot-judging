@@ -1,0 +1,141 @@
+{
+ "tie_order_reading_interval_level": {
+  "_in": "fig:drift-split-dial",
+  "value": 0.95
+ },
+ "saturation_stop_interval_level": {
+  "_in": "infosat-controller-vs-fixed-length",
+  "at": "percentile bootstrap",
+  "value": 0.95
+ },
+ "two_scorer_interval_level": {
+  "_in": "two-prm-paired-sufficiency",
+  "at": "transport slope is",
+  "value": 0.95
+ },
+ "two_scale_sampling": {
+  "_in": [
+   "sec:ledger",
+   "intrinsic-time-ledger-real-reasoning-at-scale"
+  ],
+  "temperature": {
+   "at": "temperature",
+   "value": 0.8
+  },
+  "top_p": {
+   "at": "top-$p$",
+   "value": 0.95
+  }
+ },
+ "two_scale_larger_generator_repetition_penalty": {
+  "_in": "intrinsic-time-ledger-real-reasoning-at-scale",
+  "at": "repetition penalty",
+  "value": 1.05
+ },
+ "confidence_targets_on_real_chains": {
+  "at": "\\delta =",
+  "all_three": {
+   "_in": [
+    "changepoint-allocation-real-workload",
+    "dense-reward-finetune",
+    "sec:supp-allocator-readings"
+   ],
+   "value": [
+    0.2,
+    0.1,
+    0.05
+   ]
+  },
+  "loosest_and_tightest": {
+   "_in": [
+    "sec:exp-calibration",
+    "sec:eval-real-summary",
+    "sec:supp-calibration-readings"
+   ],
+   "at": [
+    "raw scores at $\\delta =",
+    "recalibrated scores at $\\delta =",
+    ". at $\\delta =",
+    "$0.0228$ at $\\delta ="
+   ],
+   "value": [
+    0.2,
+    0.05
+   ]
+  },
+  "start_of_the_sweep": {
+   "_in": "fig:delta-sweep",
+   "at": "\\delta$ from",
+   "value": 0.05
+  }
+ },
+ "confidence_target_of_the_four_scorer_raw_stop": {
+  "_in": "sec:exp-rate",
+  "at": "\\delta =",
+  "value": 0.05
+ },
+ "confidence_target_sweep_on_real_chains": {
+  "loosest_end": {
+   "_in": [
+    "confidence-target-sweep-real-chains",
+    "sec:supp-stop-readings"
+   ],
+   "at": "\\delta$",
+   "value": 0.05
+  },
+  "loosest_end_in_the_synthetic_checks": {
+   "_in": "sec:exp-d1",
+   "at": "confidence target",
+   "value": 0.05
+  }
+ },
+ "confidence_targets_of_the_allocation_studies": {
+  "at": "\\delta =",
+  "raw_scores": {
+   "_in": [
+    "ledgeralloc-ttc-allocation",
+    "levelcross-vs-meanrate-meter",
+    "metering-reliability-and-attenuation-ceiling",
+    "sec:metering-reliability",
+    "sec:allocator",
+    "sec:supp-meter-readings",
+    "sec:metering-limits",
+    "sec:supp-allocator-readings"
+   ],
+   "value": 0.05
+  },
+  "held_out_recalibration": {
+   "_in": [
+    "sec:metering-reliability",
+    "sec:allocator",
+    "sec:supp-meter-readings",
+    "sec:supp-allocator-readings"
+   ],
+   "value": 0.2
+  },
+  "opening_of_the_experiments": {
+   "_in": "sec:experiments",
+   "raw_scores": {
+    "at": "raw scores at $\\delta =",
+    "value": 0.05
+   },
+   "held_out_recalibration": {
+    "at": "calibration} at $\\delta =",
+    "value": 0.2
+   }
+  }
+ },
+ "confidence_target_of_the_metering_figure": {
+  "_in": [
+   "sec:metering-reliability",
+   "metering-reliability-and-attenuation-ceiling"
+  ],
+  "at": "\\delta =",
+  "value": 0.05
+ },
+ "recalibrated_target_of_the_level_crossing_comparison": {
+  "_in": "levelcross-vs-meanrate-meter",
+  "at": "\\delta =",
+  "value": 0.2
+ }
+}

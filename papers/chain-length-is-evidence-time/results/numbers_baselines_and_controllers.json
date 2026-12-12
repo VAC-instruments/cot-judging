@@ -1,0 +1,268 @@
+{
+ "allocation_by_the_information_rate": {
+  "_in": "ledgeralloc-ttc-allocation",
+  "estimated_against_true_difficulty": {
+   "at": "difficulty correlation is",
+   "value": 0.6705115107856653
+  },
+  "rate_against_solve_cost_on_held_out_chains": {
+   "at": "solve cost at Spearman",
+   "value": -0.4122943965861916
+  },
+  "rate_against_solve_cost_on_the_same_chain": {
+   "at": "the same-chain value,",
+   "value": -0.6986121042281201
+  },
+  "random_order_band_percentile_levels": {
+   "at": [
+    "permutations with",
+    "random-order column"
+   ],
+   "value": [
+    2.5,
+    97.5
+   ]
+  },
+  "grade_school_problems_at_twelve_steps": {
+   "at": [
+    "there LedgerAlloc reaches",
+    "for the random order and",
+    "with an oracle of"
+   ],
+   "allocator": 0.5408333333333333,
+   "random_order": 0.49542499999999995,
+   "uniform": 0.3433333333333333,
+   "oracle": 0.6145833333333334
+  },
+  "competition_problems_at_twelve_steps": {
+   "at": [
+    "the random order and the oracle",
+    "against uniform's"
+   ],
+   "allocator": 0.3979166666666667,
+   "random_order": 0.3979166666666667,
+   "oracle": 0.3979166666666667,
+   "uniform": 0.3770833333333332
+  },
+  "margin_over_probed_random_order_at_twelve_steps": {
+   "at": "margin over the random order is",
+   "value": 0.0019047619047619646,
+   "ci": [
+    0.0,
+    0.057874044964575246
+   ]
+  }
+ },
+ "re_probing_at_a_real_change_of_workload": {
+  "_in": "changepoint-allocation-real-workload",
+  "tie_at_ten_steps_grade_school_to_competition": {
+   "at": "The ties fall at",
+   "full_reprobe": 0.4714285714285715,
+   "no_reprobe": 0.4714285714285715
+  },
+  "full_minus_no_reprobe_competition_to_grade_school_at_eight_steps": {
+   "at": [
+    "full re-probing loses",
+    "by the BCa estimate,",
+    "problem-level interval of"
+   ],
+   "estimate": -0.055702285714285725,
+   "difference_of_arm_means": -0.05904761904761896,
+   "ci": [
+    -0.09778567873499627,
+    -0.0202715983367146
+   ]
+  },
+  "full_minus_no_reprobe_grade_school_to_competition_at_eight_steps": {
+   "_in": [
+    "changepoint-allocation-real-workload",
+    "sec:supp-allocator-readings"
+   ],
+   "at": [
+    "the difference is",
+    "with an interval of"
+   ],
+   "estimate": -0.005714285714285714,
+   "ci": [
+    -0.022857142857142857,
+    0.0
+   ]
+  },
+  "oracle_once_no_arm_is_bound": {
+   "at": "meet at the oracle's",
+   "value": 0.5428571428571428
+  }
+ },
+ "live_generate_score_stop_loop": {
+  "_in": "ledger-controllers-live-loop",
+  "tokens_per_problem": {
+   "at": "policy spends",
+   "ledger_adaptive": 203.76666666666668,
+   "fixed_length": 658.1833333333333
+  },
+  "token_saving_against_fixed_length": {
+   "at": "for fixed-length generation,",
+   "value": 0.6904104732723911
+  },
+  "mean_stop_step": {
+   "at": [
+    "mean InfoSat stop at step",
+    "the live stop at step"
+   ],
+   "value": 3.316666666666667
+  }
+ },
+ "real_panel_profile_and_chain_lengths": {
+  "_in": "intrinsic-time-ledger-real-reasoning-at-scale",
+  "sampling_settings": {
+   "_in": [
+    "intrinsic-time-ledger-real-reasoning-at-scale",
+    "sec:ledger"
+   ],
+   "at": "temperature",
+   "temperature": 0.8,
+   "top_p": 0.95
+  },
+  "first_tenth_share_of_intrinsic_time": {
+   "at": [
+    "steps accounts for",
+    "intrinsic time on GSM8K and"
+   ],
+   "grade_school": 0.35014021173196186,
+   "competition": 0.526401058881601
+  },
+  "mean_emitted_chain_length": {
+   "at": "grows with problem difficulty,",
+   "grade_school": 17.674,
+   "competition": 33.79125
+  },
+  "mean_emitted_chain_length_by_generator_on_grade_school_problems": {
+   "at": [
+    "mean emitted chain length is",
+    "chains) and"
+   ],
+   "larger_generator": 21.85,
+   "smaller_generator": 11.41
+  }
+ },
+ "overshoot_across_confidence_targets": {
+  "_in": "confidence-target-sweep-real-chains",
+  "implied_overshoot_chains_uncensored_at_every_target": {
+   "at": [
+    "seed and target gives",
+    "nats on the lower block"
+   ],
+   "mean": 0.6900799887493579,
+   "sd": 0.0704735225372247
+  },
+  "implied_overshoot_all_uncensored_chains": {
+   "at": "the average is",
+   "mean": 0.6495959871126669,
+   "sd": 0.04243248063895876
+  },
+  "censored_share_smaller_rung_first_seed": {
+   "_in": [
+    "confidence-target-sweep-real-chains",
+    "sec:exp-rate",
+    "sec:supp-stop-readings"
+   ],
+   "at": "The censored share rises from",
+   "largest_target": 0.19071428571428573,
+   "smallest_target": 0.5117857142857143
+  },
+  "implied_overshoot_both_sets_of_chains": {
+   "at": "the implied constant moves from",
+   "all_uncensored_chains": 0.6495959871126669,
+   "chains_uncensored_at_every_target": 0.6900799887493579
+  },
+  "positive_step_statistic": {
+   "at": "The statistic is",
+   "mean": 0.6948940525831411,
+   "sd": 0.032013821933169304
+  },
+  "log_two": {
+   "at": "Its proximity to",
+   "value": 0.6931471805599453
+  }
+ },
+ "chains_and_increments_the_confidence_sweep_sets_aside": {
+  "_in": "confidence-target-sweep-real-chains",
+  "percent_of_uncensored_chains_set_aside_for_nonpositive_drift": {
+   "at": [
+    "nonpositive",
+    "1.5b rung"
+   ],
+   "smaller_rung_lowest": 50.59576345984114,
+   "smaller_rung_highest": 61.601489757914344,
+   "larger_rung_lowest": 12.599499658858315,
+   "larger_rung_highest": 16.982886904761905
+  },
+  "percent_of_score_increments_set_aside_as_nonpositive": {
+   "at": [
+    "restriction",
+    "overall mean drift"
+   ],
+   "smaller_rung_lowest": 55.6514054317861,
+   "smaller_rung_highest": 57.179215544416316,
+   "larger_rung_lowest": 21.706234671916448,
+   "larger_rung_highest": 23.324077421050905
+  },
+  "ratio_with_the_coin_flip_field_in_place_of_the_drift": {
+   "at": "ratio near",
+   "value": 0.173160773667632
+  }
+ },
+ "restated_in_the_appendix": {
+  "cached_panel_share_saved_in_the_live_loop_appendix": {
+   "_in": "ledger-controllers-live-loop",
+   "at": [
+    "vs-fixed-length}",
+    "pooled"
+   ],
+   "pooled_extra_share_charged_to_the_stop": 0.01476301476301467,
+   "competition_problems_share_saved": 0.15399999999999991
+  }
+ },
+ "restated_in_the_summary_of_the_real_chain_findings": {
+  "_in": "sec:eval-real-summary",
+  "live_loop_share_of_tokens_saved": {
+   "at": "generate-score-stop loop",
+   "value": 0.6904104732723911
+  }
+ },
+ "restated_in_the_live_loop_and_compute_frontier": {
+  "_in": "sec:exp-realm",
+  "live_loop_tokens": {
+   "_in": [
+    "sec:exp-realm",
+    "sec:controller"
+   ],
+   "at": [
+    "policy spends",
+    "smaller open model"
+   ],
+   "share_saved_against_fixed_length": 0.6904104732723911,
+   "ledger_adaptive_per_problem": 203.76666666666668,
+   "fixed_length_per_problem": 658.1833333333333
+  },
+  "cached_panel_share_saved": {
+   "at": [
+    "on the cached panel",
+    "pooled"
+   ],
+   "pooled_extra_share_charged_to_the_stop": 0.01476301476301467,
+   "competition_problems_share_saved": 0.15399999999999991
+  }
+ },
+ "restated_chain_lengths": {
+  "_in": "sec:experiments",
+  "mean_emitted_chain_length": {
+   "at": [
+    "grows with difficulty",
+    "generator configurations"
+   ],
+   "grade_school_pooled_over_generators": 17.674,
+   "competition": 33.79125
+  }
+ }
+}

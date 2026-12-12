@@ -1,0 +1,69 @@
+{
+ "information_saturation_stop": {
+  "_in": "infosat-controller-vs-fixed-length",
+  "evaluation_problems": {
+   "all": 175,
+   "grade_school": 125,
+   "competition": 50
+  },
+  "solved_fraction_at_a_matched_budget": {
+   "stop": 0.5885714285714285,
+   "fixed_length": 0.5428571428571428
+  },
+  "stop_minus_fixed_length_at_a_matched_budget": {
+   "value": 0.04571428571428571,
+   "ci": [
+    0.017142857142857126,
+    0.07999999999999996
+   ]
+  },
+  "steps_charged_at_a_matched_budget": {
+   "stop": 7.462857142857143,
+   "fixed_length": 7.354285714285714,
+   "share_saved_by_the_stop": -0.01476301476301467
+  },
+  "extra_share_charged_to_the_stop": 0.01476301476301467,
+  "share_saved_on_competition_problems": 0.15399999999999991,
+  "at_the_smallest_feasible_best_of_n_budget": {
+   "budget": 28.0,
+   "stop_solved": 0.6285714285714286,
+   "best_of_n_solved": 0.5428571428571428,
+   "difference": 0.08571428571428574,
+   "ci": [
+    0.039999999999999925,
+    0.13142857142857145
+   ],
+   "best_of_n_steps_one_full_chain_per_problem": 23.251428571428573
+  },
+  "at_the_largest_budget": {
+   "budget": 100.0,
+   "best_of_n_solved": 0.6971428571428572,
+   "stop_solved": 0.6285714285714286,
+   "best_of_n_steps": 86.90857142857143
+  }
+ },
+ "information_saturation_stop_in_the_main_text": {
+  "_in": "infosat-controller-vs-fixed-length",
+  "solved_fraction_at_a_matched_budget_restated": {
+   "at": "fixed-length accuracy",
+   "stop": 0.5885714285714285,
+   "fixed_length": 0.5428571428571428
+  }
+ },
+ "information_saturation_stop_charged_for_full_chains": {
+  "_in": "infosat-controller-vs-fixed-length",
+  "steps_charged_for_full_chains_at_a_matched_budget": {
+   "stop": 24.10857142857143,
+   "fixed_length": 23.251428571428573,
+   "extra_share_charged_to_the_stop": 0.03686409437208171
+  },
+  "stop_steps_charged_for_full_chains_at_the_smallest_feasible_best_of_n_budget": 28.04
+ },
+ "information_saturation_stop_charged_for_full_chains_in_the_main_text": {
+  "_in": "infosat-controller-vs-fixed-length",
+  "extra_share_of_steps_charged_to_the_stop_for_full_chains": {
+   "at": "full chains whose answers",
+   "value": 0.03686409437208171
+  }
+ }
+}

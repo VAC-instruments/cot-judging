@@ -1,0 +1,15 @@
+{
+ "calibration_coverage_minimum": {
+  "value": 0.9,
+  "about": "The minimum coverage drawn as a reference line in the calibration panel of the synthetic-summary figure, below the coverage target.",
+  "set_in": "notebooks/fig_synthetic_summary.py"
+ },
+ "emission_floor_offset_above_wrong_emission": {
+  "value": 0.001,
+  "about": "The offset of the floor of the correct-step emission probability above the wrong-step emission probability, in the level-crossing check. The correct-step probability falls linearly with depth until it reaches this floor."
+ },
+ "posterior_exit_band": {
+  "value": [0.05, 0.95],
+  "about": "The band on the posterior probability of a correct chain in the level-crossing check. Each chain ends at the first step where that posterior leaves the band, or at the length cap, at every error level of the grid."
+ }
+}

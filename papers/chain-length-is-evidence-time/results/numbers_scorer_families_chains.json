@@ -1,0 +1,78 @@
+{
+ "rate_that_sets_the_stop": {
+  "_in": "sec:exp-rate",
+  "kendall_concordance_of_stopping_time_with_prefix_rate_on_raw_scores": {
+   "at": [
+    "kendall concordance",
+    "kendall concordance of"
+   ],
+   "value": 0.7895833333333334,
+   "ci": [
+    0.7620833333333333,
+    0.8154166666666666
+   ]
+  }
+ },
+ "four_scorer_families_on_the_same_chains": {
+  "_in": [
+   "scorer-families-same-chains",
+   "app:related-work"
+  ],
+  "raw_stop_accuracy_above_majority_class_at_the_strictest_target": {
+   "at": "two steps",
+   "smallest": 0.08164567054696215,
+   "largest": 0.09950566097911018
+  },
+  "running_minimum_peak_accuracy_on_math_shepherd_raw_scores": {
+   "at": [
+    "rejection rule",
+    "confident negative"
+   ],
+   "value": 0.7904640408228353
+  }
+ },
+ "figure_of_the_four_scorers": {
+  "_in": "fig:scorer-families",
+  "stated_confidence_at_the_strictest_target": {
+   "at": [
+    "stated confidence",
+    "stated confidence $1 - \\delta ="
+   ],
+   "value": 0.95
+  },
+  "share_of_decided_chains_ending_before_the_boundary": {
+   "at": "scorer's decided chains",
+   "smallest": 0.8457981183224366,
+   "largest": 0.9201084356561952
+  }
+ },
+ "calibration_hypothesis_in_the_main_text": {
+  "_in": [
+   "sec:exp-calibration",
+   "sec:supp-calibration-readings"
+  ],
+  "raw_mean_stopping_step_at_the_strictest_target": {
+   "at": "their chains",
+   "qwen": 1.42,
+   "math_shepherd": 2.34890625
+  },
+  "raw_stop_accuracy_above_majority_class_at_the_strictest_target": {
+   "at": "verdict accuracy",
+   "qwen": 0.08164567054696215,
+   "math_shepherd": 0.09950566097911018
+  }
+ },
+ "summary_of_the_real_chain_findings": {
+  "_in": "sec:eval-real-summary",
+  "raw_mean_stopping_step_at_the_strictest_target": {
+   "at": "two further families",
+   "qwen": 1.42,
+   "math_shepherd": 2.34890625
+  },
+  "raw_stop_accuracy_above_majority_class_at_the_strictest_target": {
+   "at": "steps on average",
+   "qwen": 0.08164567054696215,
+   "math_shepherd": 0.09950566097911018
+  }
+ }
+}

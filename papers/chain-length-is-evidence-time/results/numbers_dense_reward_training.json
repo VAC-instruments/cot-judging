@@ -1,0 +1,768 @@
+{
+ "dense_reward_fine_tuning": {
+  "_in": "dense-reward-finetune",
+  "reward_unit": {
+   "at": "a = \\log(",
+   "boundary_confidence_level": 0.95,
+   "boundary_error_level": 0.05
+  },
+  "held_out_sampling_settings": {
+   "at": [
+    "temperature",
+    "top-$p$"
+   ],
+   "temperature": 0.8,
+   "top_p": 0.95
+  },
+  "held_out_greedy_accuracy": {
+   "at": [
+    "greedy accuracy",
+    "dense reward",
+    "progress bonus",
+    "seed ranges"
+   ],
+   "first_checkpoint": 0.515,
+   "last_checkpoint_seed_mean": {
+    "dense": 0.7633333333333333,
+    "progress": 0.7399999999999999,
+    "outcome": 0.7566666666666667
+   },
+   "last_checkpoint_seed_range": {
+    "dense": [
+     0.745,
+     0.78
+    ],
+    "progress": [
+     0.73,
+     0.75
+    ],
+    "outcome": [
+     0.745,
+     0.77
+    ]
+   }
+  },
+  "dense_accuracy_margin_over_outcome_first_two_seeds": {
+   "at": "margin",
+   "seed_0": {
+    "point": 0.025,
+    "ci": [
+     -0.045,
+     0.085
+    ]
+   },
+   "seed_1": {
+    "point": 0.0,
+    "ci": [
+     -0.07,
+     0.075
+    ]
+   }
+  },
+  "progress_accuracy_margin_over_outcome_seed_mean": {
+   "at": "progress arm",
+   "value": -0.016666666666666666
+  },
+  "chain_length": {
+   "at": "tokens",
+   "first_checkpoint_tokens": 227.19500000000002,
+   "first_checkpoint_steps": 11.245,
+   "last_checkpoint_tokens": {
+    "dense": 278.20166666666665,
+    "progress": 268.2616666666667,
+    "outcome": 183.92833333333337,
+    "terminal": 274.50666666666666
+   },
+   "last_checkpoint_steps": {
+    "dense": 18.86,
+    "progress": 16.326666666666668,
+    "outcome": 8.459999999999999,
+    "terminal": 21.118333333333336
+   },
+   "base_policy_sampled_chains": {
+    "tokens_correct": 225.4344232194942,
+    "tokens_incorrect": 172.1636170169229,
+    "steps_correct": 11.568295012168178,
+    "steps_incorrect": 8.253905910894884
+   }
+  },
+  "incorrect_minus_correct_tokens_within_a_problem": {
+   "at": "incorrect chain",
+   "seed_0": {
+    "point": -83.20987654320989,
+    "ci": [
+     -100.60609068153819,
+     -67.258423673116
+    ]
+   },
+   "seed_1": {
+    "point": -77.05555555555556,
+    "ci": [
+     -96.24401203640278,
+     -58.86428433340466
+    ]
+   },
+   "seed_2": {
+    "point": -76.25279642058166,
+    "ci": [
+     -93.71875200535347,
+     -56.202183805695284
+    ]
+   }
+  },
+  "dense_token_excess_over_outcome": {
+   "at": "token excess",
+   "seed_0": {
+    "point": 89.475,
+    "ci": [
+     80.7186587792221,
+     98.1639001412464
+    ]
+   },
+   "seed_1": {
+    "point": 107.285,
+    "ci": [
+     97.46654439929091,
+     116.21353044747332
+    ]
+   },
+   "seed_2": {
+    "point": 86.06,
+    "ci": [
+     77.82435831754478,
+     94.96737593835657
+    ]
+   }
+  },
+  "accuracy_per_hundred_tokens": {
+   "at": [
+    "hundred tokens",
+    "outcome reward"
+   ],
+   "first_checkpoint": 0.2266775237131099,
+   "last_checkpoint": {
+    "dense": 0.274789531917694,
+    "progress": 0.2758984591942157,
+    "outcome": 0.41184858408927943
+   }
+  },
+  "training_scorer_terminal_score": {
+   "at": [
+    "training scorer",
+    "two shaped arms"
+   ],
+   "first_checkpoint": 0.35008991666666667,
+   "last_checkpoint": {
+    "dense": 0.6652695333333333,
+    "progress": 0.6327870833333334,
+    "outcome": 0.4558433166666666
+   }
+  },
+  "held_out_scorer_terminal_score": {
+   "at": "7b scorer",
+   "first_checkpoint": 0.2706432334906567,
+   "last_checkpoint": {
+    "dense": 0.6050026168478418,
+    "progress": 0.5802662260473835,
+    "outcome": 0.39990628743131573
+   }
+  },
+  "prefix_evidence_rate": {
+   "at": [
+    "shaped rewards",
+    "prefix evidence rate"
+   ],
+   "first_checkpoint": 0.7117572689056396,
+   "last_checkpoint": {
+    "dense": 0.9675666920344034,
+    "progress": 0.9512020778656006,
+    "outcome": 0.8793115107218425
+   }
+  },
+  "dense_prefix_rate_margin_over_outcome_first_two_seeds": {
+   "at": "margin",
+   "seed_0": {
+    "point": 0.1284836228688558,
+    "ci": [
+     0.057708956749478464,
+     0.19378368370222038
+    ]
+   },
+   "seed_1": {
+    "point": 0.12134536743164062,
+    "ci": [
+     0.0495213451502978,
+     0.19450710348781058
+    ]
+   }
+  },
+  "cumulative_stop_and_verdict": {
+   "at": [
+    "cumulative stop",
+    "dense arm's chains",
+    "verdict"
+   ],
+   "share_of_chains_the_stop_fires_on": {
+    "dense": 0.975,
+    "outcome": 0.8433333333333333
+   },
+   "dense_mean_stop_step": 5.235,
+   "verdict_accuracy": {
+    "dense": 0.8533333333333332,
+    "outcome": 0.8116666666666666
+   }
+  },
+  "outcome_mean_stop_step": {
+   "at": [
+    "outcome arm's",
+    "dense arm's chains"
+   ],
+   "value": 4.558333333333334
+  },
+  "terminal_arm_greedy_accuracy": {
+   "at": "greedy accuracy",
+   "seed_mean": 0.7600000000000001,
+   "seed_range": [
+    0.74,
+    0.79
+   ]
+  },
+  "terminal_arm_terminal_scores": {
+   "at": [
+    "terminal score",
+    "training scorer"
+   ],
+   "training_scorer": 0.6806101999999999,
+   "held_out_scorer": 0.5957188773322013
+  },
+  "terminal_arm_prefix_evidence_rate": {
+   "at": "prefix evidence rate",
+   "value": 1.0782900667190551
+  },
+  "terminal_minus_dense_tokens": {
+   "at": "token count",
+   "seed_0": {
+    "point": -2.99,
+    "ci": [
+     -11.081407794522535,
+     4.515
+    ]
+   },
+   "seed_1": {
+    "point": -8.765,
+    "ci": [
+     -15.749833151526422,
+     -1.979233522393972
+    ]
+   },
+   "seed_2": {
+    "point": 0.67,
+    "ci": [
+     -6.422712195141929,
+     7.779167452195808
+    ]
+   }
+  },
+  "terminal_minus_dense_largest_terminal_score_difference": {
+   "at": "terminal score",
+   "value": 0.030661950000000004
+  },
+  "terminal_minus_dense_prefix_rate": {
+   "at": "prefix rate",
+   "seed_0": {
+    "point": 0.08740668296813965,
+    "ci": [
+     0.04095698596774542,
+     0.1363583046592065
+    ]
+   },
+   "seed_1": {
+    "point": 0.1525547075271606,
+    "ci": [
+     0.09317848185604265,
+     0.20428271850715563
+    ]
+   },
+   "seed_2_point": 0.09220873355865479
+  },
+  "terminal_minus_outcome_accuracy_and_tokens": {
+   "at": "accuracy within",
+   "largest_accuracy_difference": 0.02,
+   "token_difference_range": [
+    86.485,
+    98.52
+   ]
+  },
+  "terminal_minus_outcome_training_scorer_range": {
+   "at": "terminal score",
+   "value": [
+    0.21420209999999998,
+    0.23303719999999997
+   ]
+  },
+  "terminal_minus_outcome_held_out_scorer_range": {
+   "at": [
+    "training scorer",
+    "terminal score"
+   ],
+   "value": [
+    0.17187016262788352,
+    0.2269974572907901
+   ]
+  },
+  "qwen_terminal_score": {
+   "at": "held-out chains",
+   "first_checkpoint": 0.7993025545376987,
+   "last_checkpoint": {
+    "dense": 0.9431527891328907,
+    "progress": 0.9352069644644653
+   }
+  },
+  "qwen_terminal_score_outcome_arm": {
+   "at": [
+    "shaped rewards",
+    "held-out chains"
+   ],
+   "value": 0.8953815728139375
+  },
+  "qwen_terminal_score_margin_first_two_seeds": {
+   "at": "margin",
+   "seed_0": {
+    "point": 0.05152586559002847,
+    "ci": [
+     0.015033471664408772,
+     0.08977582640565936
+    ]
+   },
+   "seed_1": {
+    "point": 0.05006648576103152,
+    "ci": [
+     0.010240367106485022,
+     0.09114762993944095
+    ]
+   }
+  },
+  "qwen_log_odds_margin_range": {
+   "at": [
+    "across seeds",
+    "log-odds"
+   ],
+   "value": [
+    1.8011070040668415,
+    2.7363726916616624
+   ]
+  },
+  "shepherd_terminal_score": {
+   "at": "shepherd",
+   "first_checkpoint": 0.650494119822979,
+   "last_checkpoint": {
+    "dense": 0.7626693735644222,
+    "progress": 0.7540035219490528,
+    "outcome": 0.7137893912071983
+   }
+  },
+  "shepherd_terminal_score_margin": {
+   "at": "margins",
+   "seed_0": {
+    "point": 0.052024780660867694,
+    "ci": [
+     0.015111005870728306,
+     0.09220110633915675
+    ]
+   },
+   "seed_1": {
+    "point": 0.08152614677324892,
+    "ci": [
+     0.04116799365458512,
+     0.12205905458261586
+    ]
+   },
+   "seed_2_point": 0.013089019637554884
+  },
+  "skywork_scorers_dense_margin_seed_mean": {
+   "at": "skywork scorers",
+   "training_scorer": 0.2094262166666667,
+   "held_out_scorer": 0.20509632941652609
+  },
+  "other_families_dense_margin_seed_mean": {
+   "at": "other families",
+   "qwen": 0.04777121631895317,
+   "shepherd": 0.04887998235722383
+  },
+  "qwen_prefix_rate_margin": {
+   "at": [
+    "outcome arm's",
+    "qwen scorer"
+   ],
+   "seed_0": {
+    "point": 0.36402231701850946,
+    "ci": [
+     0.11038419912798005,
+     0.6194384866390289
+    ]
+   },
+   "seed_1": {
+    "point": 0.8638433020004045,
+    "ci": [
+     0.5960698265929519,
+     1.1387257830692987
+    ]
+   },
+   "seed_2_point": 0.9288666808710707,
+   "seed_2_lower_end": 0.6734864310086234
+  },
+  "shepherd_prefix_rate_margin": {
+   "at": "shepherd",
+   "seed_0": {
+    "point": -0.1456622956105272,
+    "ci": [
+     -0.2627877604557428,
+     -0.030494067124773986
+    ]
+   },
+   "seed_1": {
+    "point": -0.16728617385634187,
+    "ci": [
+     -0.3200911599116571,
+     -0.01471463239844825
+    ]
+   },
+   "seed_2_point": -0.43508019019941585
+  },
+  "training_curve_tokens_per_seed": {
+   "at": "shaped arms' chains",
+   "first_ten_updates": {
+    "dense": [
+     166.7265625,
+     168.4953125,
+     173.4
+    ],
+    "progress": [
+     167.065625,
+     167.7328125,
+     176.4703125
+    ],
+    "outcome": [
+     168.85,
+     167.5375,
+     173.475
+    ]
+   },
+   "last_ten_updates": {
+    "dense": [
+     252.9546875,
+     262.646875,
+     250.5359375
+    ],
+    "progress": [
+     249.340625,
+     242.434375,
+     250.8203125
+    ],
+    "outcome": [
+     180.2515625,
+     164.46875,
+     178.5578125
+    ]
+   }
+  },
+  "relative_entropy_last_ten_updates": {
+   "at": "relative entropy",
+   "all_runs": 0.039734478190075605,
+   "by_arm": {
+    "dense": 0.03957679510543433,
+    "progress": 0.034182588503851245,
+    "outcome": 0.0403227401994324,
+    "terminal": 0.04485578895158445
+   }
+  },
+  "interval_ends_far_from_a_name": {
+   "dense_accuracy_margin_over_outcome_seed_2": {
+    "point": -0.005,
+    "ci": [
+     -0.065,
+     0.055
+    ]
+   },
+   "dense_prefix_rate_margin_over_outcome_seed_2": {
+    "point": 0.01493655363718668,
+    "ci": [
+     -0.05399297360734143,
+     0.08322383439981083
+    ]
+   },
+   "qwen_terminal_score_margin_seed_2": {
+    "point": 0.04172129760579952,
+    "ci": [
+     0.00814796855439034,
+     0.08059172484216906
+    ]
+   },
+   "shepherd_terminal_score_margin_seed_2_interval": [
+    -0.02117933862137645,
+    0.05050943592072006
+   ],
+   "terminal_minus_dense_prefix_rate_seed_2_interval": [
+    0.04383825253098179,
+    0.14137359727418383
+   ],
+   "qwen_prefix_rate_margin_seed_2_upper_end": 1.2202065880000605,
+   "shepherd_prefix_rate_margin_seed_2_interval": [
+    -0.5915844798979144,
+    -0.2864605867302632
+   ]
+  }
+ },
+ "training_summary_in_the_main_text": {
+  "_in": [
+   "sec:exp-training",
+   "sec:supp-training-readings"
+  ],
+  "greedy_accuracy": {
+   "first_checkpoint": 0.515,
+   "last_checkpoint": {
+    "dense": 0.7633333333333333,
+    "outcome": 0.7566666666666667
+   }
+  },
+  "training_scorer_terminal_score_last_checkpoint": {
+   "dense": 0.6652695333333333,
+   "progress": 0.6327870833333334,
+   "outcome": 0.4558433166666666
+  }
+ },
+ "dense_reward_fine_tuning_with_undecided_set_aside": {
+  "_in": "dense-reward-finetune",
+  "greedy_accuracy_with_undecided_set_aside": {
+   "at": "greedy accuracy",
+   "first_checkpoint": 0.6593406593406593,
+   "dense_last_checkpoint": 0.7907865319757996
+  },
+  "greedy_accuracy_with_undecided_set_aside_progress": {
+   "at": "dense reward",
+   "last_checkpoint": 0.7771458571974036
+  },
+  "greedy_accuracy_with_undecided_set_aside_outcome": {
+   "at": "progress bonus",
+   "last_checkpoint": 0.7658626465661641
+  },
+  "accuracy_margin_with_undecided_set_aside": {
+   "at": "margin",
+   "dense_over_outcome_by_seed": [
+    0.030612244897959183,
+    0.020512820512820513,
+    0.0
+   ],
+   "progress_over_outcome_seed_mean": 0.008348957812771727
+  },
+  "base_policy_sampled_steps_with_undecided_set_aside": {
+   "at": "tokens",
+   "steps_correct": 11.279348422764388,
+   "steps_incorrect": 10.345678676346486
+  },
+  "accuracy_per_hundred_tokens_with_undecided_set_aside": {
+   "at": [
+    "hundred tokens",
+    "shaped ones"
+   ],
+   "first_checkpoint": 0.29020914163632977,
+   "last_checkpoint": {
+    "dense": 0.28466069384336096,
+    "progress": 0.28973922219141096,
+    "outcome": 0.41680463260769285
+   }
+  },
+  "prefix_rate_margin_on_first_four_steps_recalibration": {
+   "at": "margin",
+   "dense_over_outcome_by_seed": [
+    0.0010087100170629827,
+    -0.00738284057207652,
+    -0.02950375680547757
+   ]
+  },
+  "cumulative_stop_dense_arm_and_stop_steps": {
+   "at": "the stop",
+   "dense_share_fired_loosest_level": 0.8133333333333335,
+   "dense_share_fired_strictest_level": 0.33,
+   "mean_stop_step_where_it_fires_loosest_level": {
+    "dense": 7.1981607437299315,
+    "outcome": 4.205120630994027
+   }
+  },
+  "cumulative_stop_outcome_arm": {
+   "at": "dense arm's chains",
+   "share_fired_loosest_level": 0.7000000000000001,
+   "share_fired_strictest_level": 0.19166666666666665,
+   "verdict_accuracy_smallest_and_largest_over_levels": [
+    0.8260887772194305,
+    0.8361222780569514
+   ]
+  },
+  "cumulative_stop_dense_arm_verdict": {
+   "at": "verdict",
+   "verdict_accuracy_smallest_and_largest_over_levels": [
+    0.889497353021646,
+    0.9047690324340071
+   ]
+  },
+  "terminal_arm_greedy_accuracy_with_undecided_set_aside": {
+   "at": "greedy accuracy",
+   "seed_mean": 0.7768855218855218,
+   "seed_range": [
+    0.7575757575757576,
+    0.8080808080808081
+   ]
+  },
+  "terminal_minus_outcome_largest_accuracy_difference_with_undecided_set_aside": {
+   "at": "accuracy within",
+   "value": 0.025252525252525252
+  },
+  "other_families_verdict_accuracy_over_arm_accuracy": {
+   "at": "arm's accuracy",
+   "smallest_and_largest": [
+    0.041850921273031805,
+    0.15859713978270673
+   ]
+  },
+  "sampled_chains_shaped_arms_margin_seed_mean_with_undecided_set_aside": {
+   "at": [
+    "shaped arms",
+    "of accuracy at"
+   ],
+   "accuracy": {
+    "dense": 0.030138888888888892,
+    "progress": 0.04666666666666667
+   },
+   "tokens": {
+    "dense": 91.22874999999999,
+    "progress": 84.4375
+   }
+  },
+  "sampled_chains_seeds_whose_accuracy_interval_excludes_zero": {
+   "at": [
+    "intervals of these leads",
+    "exclude zero"
+   ],
+   "dense_arm": 1,
+   "progress_arm": 2,
+   "terminal_bonus_arm": 3,
+   "seeds_per_arm": 3
+  },
+  "sampled_chains_terminal_arm_margin_range_with_undecided_set_aside": {
+   "at": [
+    "terminal-bonus arm",
+    "intervals excluding zero"
+   ],
+   "accuracy": [
+    0.0475,
+    0.06666666666666667
+   ],
+   "tokens": [
+    81.50125,
+    97.865
+   ]
+  }
+ },
+ "training_summary_in_the_main_text_with_undecided_set_aside": {
+  "_in": [
+   "sec:exp-training",
+   "sec:supp-training-readings"
+  ],
+  "at": [
+   "greedy accuracy",
+   "dense reward"
+  ],
+  "first_checkpoint": 0.6593406593406593,
+  "last_checkpoint": {
+   "dense": 0.7907865319757996,
+   "outcome": 0.7658626465661641
+  }
+ },
+ "dense_reward_prefix_rate_power_and_shared_maps": {
+  "_in": "dense-reward-finetune",
+  "prefix_rate_reading_smallest_margin_detected": {
+   "at": [
+    "probability",
+    "three seeds"
+   ],
+   "power_level": 0.8,
+   "by_seed": [
+    0.11189379240507931,
+    0.12935039558474257,
+    0.15850855948978723
+   ],
+   "pooled_over_seeds": 0.10201681152920451
+  },
+  "uniform_log_odds_rise_on_the_first_four_step_scores": {
+   "at": "rise of",
+   "value": 0.6974
+  },
+  "uniform_rise_read_by_the_base_policy_map_per_step": {
+   "at": "base policy's map",
+   "seed_mean": 0.1028127579210939
+  },
+  "prefix_rate_margin_under_the_base_policy_map_by_seed": {
+   "at": "margin is",
+   "value": [
+    0.02053294110042726,
+    0.017117534993784427,
+    0.0017881042206903575
+   ]
+  },
+  "prefix_rate_margin_under_the_base_policy_map_pooled": {
+   "at": "base policy's calibration",
+   "point": 0.013146193438300677,
+   "ci": [
+    0.00326995691095416,
+    0.022991437940053885
+   ]
+  },
+  "prefix_rate_margin_under_the_last_checkpoint_map_by_seed": {
+   "at": "pooled",
+   "value": [
+    0.013540881102631271,
+    0.004924490746252475,
+    -0.004145776027513286
+   ]
+  },
+  "prefix_rate_margin_under_the_last_checkpoint_map_pooled": {
+   "at": "last checkpoint",
+   "point": 0.004773198607123488,
+   "ci": [
+    -0.004027189584947657,
+    0.013547702946555587
+   ]
+  }
+ },
+ "training_summary_in_the_main_text_prefix_rate_power_and_shared_maps": {
+  "_in": [
+   "sec:exp-training",
+   "sec:supp-training-readings"
+  ],
+  "prefix_rate_reading_smallest_margin_detected": {
+   "at": "probability",
+   "power_level": 0.8,
+   "pooled_over_seeds": 0.10201681152920451
+  },
+  "prefix_rate_margin_under_one_shared_map_pooled": {
+   "at": [
+    "margin over the outcome arm",
+    "base policy's map"
+   ],
+   "base_policy_map": {
+    "point": 0.013146193438300677,
+    "ci": [
+     0.00326995691095416,
+     0.022991437940053885
+    ]
+   },
+   "last_checkpoint_map": {
+    "point": 0.004773198607123488,
+    "ci": [
+     -0.004027189584947657,
+     0.013547702946555587
+    ]
+   }
+  }
+ }
+}

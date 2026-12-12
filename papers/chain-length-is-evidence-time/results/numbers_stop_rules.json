@@ -1,0 +1,333 @@
+{
+ "stop_rules_on_shared_chains": {
+  "_in": "stop-rules-same-chains",
+  "confidence_targets": {
+   "at": "\\delta =",
+   "value": [
+    0.2,
+    0.1,
+    0.05
+   ]
+  },
+  "majority_class": {
+   "at": "majority class",
+   "value": 0.582682187848828
+  },
+  "figure_caption": {
+   "_in": "fig:stop-rules",
+   "confidence_targets": [
+    0.2,
+    0.1,
+    0.05
+   ],
+   "majority_class": 0.582682187848828
+  },
+  "smaller_scorer_stop": {
+   "at": [
+    "smaller scorer",
+    "decided correctness label"
+   ],
+   "accuracy": 0.7424653165364375,
+   "mean_steps": 10.627332163929198,
+   "censored_share": 0.9201084356561952,
+   "mean_steps_at_loosest_target": 8.73528942752352
+  },
+  "larger_scorer_stop": {
+   "at": [
+    "larger scorer"
+   ],
+   "accuracy": 0.8193270610747887,
+   "mean_steps": 10.37218944346994,
+   "censored_share": 0.8636581087545846,
+   "mean_steps_at_loosest_target": 8.302184659543933
+  },
+  "smaller_scorer_raw_score_peaks": {
+   "at": [
+    "last-step rule",
+    "fixed length",
+    "product rule"
+   ],
+   "last_step": 0.7019614096635305,
+   "fixed_length": 0.7246053261042896,
+   "running_product": 0.6845798118322437
+  },
+  "larger_scorer_raw_score_peaks": {
+   "at": [
+    "last-step rule",
+    "fixed length",
+    "product rule"
+   ],
+   "last_step": 0.6482219741667996,
+   "fixed_length": 0.6756498166161696,
+   "running_product": 0.7061074788709935
+  },
+  "running_minimum_minus_stop_at_matched_steps": {
+   "at": [
+    "running minimum",
+    "per-fold matching"
+   ],
+   "value": [
+    0.018178918832722046,
+    0.014192313825546199
+   ]
+  },
+  "fixed_length_half_threshold_trails_stop_at_equal_mean_steps": {
+   "at": "equal mean steps by",
+   "value": [
+    0.0012448816467314217,
+    0.002683256402262524
+   ]
+  },
+  "fixed_length_half_threshold_peak": {
+   "at": "its accuracy peaks",
+   "value": [
+    0.7427842449370117,
+    0.8196459894753628
+   ]
+  },
+  "running_minimum_minus_stop_at_matched_steps_on_threshold_sweep": {
+   "smaller_scorer": {
+    "at": "running minimum",
+    "value": 0.018179026386575415,
+    "ci": [
+     0.004307588071018793,
+     0.032053636925251684
+    ]
+   },
+   "larger_scorer": {
+    "at": "per-fold matching",
+    "value": 0.01451365835036704,
+    "ci": [
+     0.0012829788885270945,
+     0.028057159606567073
+    ]
+   }
+  },
+  "fixed_length_fitted_threshold_leads_stop_at_equal_mean_steps": {
+   "at": "equal mean steps by",
+   "value": [
+    0.03335884981555537,
+    0.02313233952405158
+   ]
+  },
+  "fixed_length_fitted_threshold_peak": {
+   "at": "with the threshold $1/2$",
+   "value": [
+    0.7767501195981502,
+    0.8456386541221496
+   ]
+  },
+  "stop_margin_over_fixed_length_all_scorers_and_targets": {
+   "at": "margin is",
+   "value": [
+    0.0007973210014351473,
+    0.022219105274168705
+   ]
+  },
+  "stop_margin_over_fixed_length_intervals_at_the_tightest_target": {
+   "at": "margins include zero",
+   "prm_a": {
+    "value": 0.0012448816467314217,
+    "ci": [
+     -0.0003526754222284126,
+     0.003244296111148027
+    ]
+   },
+   "prm_b": {
+    "value": 0.002683256402262524,
+    "ci": [
+     0.0007111863121584792,
+     0.004866346022934542
+    ]
+   },
+   "qwen_prm": {
+    "value": 0.005377976213018054,
+    "ci": [
+     0.0031231134004883186,
+     0.008011704724090166
+    ]
+   },
+   "shepherd": {
+    "value": 0.0007973210014351473,
+    "ci": [
+     -0.0001540395603187943,
+     0.0019088604591960367
+    ]
+   },
+   "scorers_whose_interval_includes_zero": [
+    "prm_a",
+    "shepherd"
+   ]
+  },
+  "saturated_families_raw_score_stop": {
+   "at": "a mean of",
+   "mean_steps": [
+    1.4109392441396906,
+    2.3205230425769416
+   ],
+   "share_fired_by_step_two": [
+    0.8367086589060756,
+    0.6751714240153086
+   ]
+  },
+  "saturated_families_raw_score_stop_accuracy": {
+   "at": "verdict accuracies are",
+   "accuracy": [
+    0.6643278583957901,
+    0.6821878488279381
+   ],
+   "censored_share": [
+    0.05517461329931428,
+    0.11034922659862856
+   ]
+  },
+  "saturated_families_recalibration_slopes": {
+   "at": "slopes",
+   "value": [
+    0.06886161624964321,
+    0.0949661992386306
+   ]
+  },
+  "saturated_families_recalibrated_stop": {
+   "at": "recalibrated walk",
+   "accuracy": [
+    0.8327220538988998,
+    0.7576144155637059
+   ],
+   "mean_steps": [
+    10.351140169032051,
+    10.733375857120077
+   ]
+  },
+  "saturated_families_recalibrated_censored_share": {
+   "at": "that walk",
+   "value": [
+    0.8457981183224366,
+    0.9065539786317972
+   ]
+  },
+  "saturated_families_raw_score_peaks": {
+   "at": [
+    "running-minimum rule",
+    "running product"
+   ],
+   "running_minimum": [
+    0.8446818689204274,
+    0.7904640408228353
+   ],
+   "running_product": [
+    0.8631797161537235,
+    0.7255621113060118
+   ]
+  }
+ },
+ "calibration_hypothesis_summary": {
+  "_in": [
+   "sec:exp-calibration",
+   "sec:supp-calibration-readings"
+  ],
+  "raw_score_stop_above_majority_class": {
+   "at": "one to two steps",
+   "value": [
+    0.08164567054696215,
+    0.10030298198054532
+   ]
+  },
+  "raw_score_stop_censored_share_all_chains": {
+   "at": "of their chains,",
+   "value": [
+    0.05671875,
+    0.11109375
+   ]
+  },
+  "fixed_length_half_threshold_trails_stop": {
+   "at": "the stop by",
+   "value": [
+    0.0012448816467314217,
+    0.002683256402262524
+   ]
+  },
+  "fixed_length_comparison_confidence_target": {
+   "at": "calibrated-stop}). at $\\delta =",
+   "value": 0.05
+  },
+  "fixed_length_fitted_threshold_leads_stop": {
+   "at": "the stop by",
+   "value": [
+    0.03335884981555537,
+    0.02313233952405158
+   ],
+   "running_minimum_comparison_confidence_target": 0.2
+  },
+  "running_minimum_minus_stop_at_matched_steps": {
+   "smaller_scorer": {
+    "at": [
+     "the stop by",
+     "running minimum"
+    ],
+    "value": 0.018179026386575415,
+    "ci": [
+     0.004307588071018793,
+     0.032053636925251684
+    ]
+   },
+   "larger_scorer": {
+    "at": "per-fold matching",
+    "value": 0.01451365835036704,
+    "ci": [
+     0.0012829788885270945,
+     0.028057159606567073
+    ]
+   }
+  }
+ },
+ "fixed_length_on_the_recalibrated_walk": {
+  "_in": "calibrated-stop",
+  "qwen_scorer_fixed_length_half_threshold_trails_stop": {
+   "at": "trails the stop by",
+   "value": 0.005377976213018054,
+   "ci": [
+    0.0031231134004883186,
+    0.008011704724090166
+   ]
+  },
+  "qwen_scorer_fixed_length_fitted_threshold_leads_stop": {
+   "at": "leads the stop by",
+   "value": 0.011022886080945149,
+   "ci": [
+    0.003903779832273035,
+    0.01825960035896645
+   ]
+  }
+ },
+ "running_product_peak_on_the_qwen_scorer": {
+  "_in": "stop-rules-same-chains",
+  "qwen_scorer_running_product_peak_over_stop": {
+   "at": "its peak,",
+   "value": 0.8631797161537235,
+   "margin_over_stop": 0.030457662254823714
+  },
+  "qwen_scorer_margin_from_chains_the_stop_censors": {
+   "at": [
+    "the stop at $\\delta =",
+    "that margin"
+   ],
+   "value": 0.028225163450805293,
+   "censored_share": 0.8457981183224366
+  }
+ },
+ "recalibrated_stop_against_its_stated_confidence": {
+  "_in": "stop-rules-same-chains",
+  "correct_boundary_share_of_stopped_decided_chains": {
+   "at": "a boundary",
+   "value": [
+    0.9101796407185628,
+    0.9333333333333333
+   ]
+  },
+  "stated_confidence_at_the_tightest_target": {
+   "at": "the stated",
+   "value": 0.95
+  }
+ }
+}

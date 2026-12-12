@@ -1,0 +1,171 @@
+{
+ "change_of_workload_on_recalibrated_scores": {
+  "_in": [
+   "changepoint-allocation-real-workload",
+   "sec:supp-allocator-readings"
+  ],
+  "segments_with_undecided_labels_counted_wrong": {
+   "at": [
+    "undecided labels counted wrong,",
+    "solved at some budget",
+    "conditional cost of",
+    "steps per solved problem"
+   ],
+   "grade_school_share_solved_at_some_budget": 0.58,
+   "competition_share_solved_at_some_budget": 0.14,
+   "grade_school_cost_per_solved_problem": 31.220689655172414,
+   "competition_cost_per_solved_problem": 114.5
+  },
+  "segments_with_undecided_labels_counted_right": {
+   "at": "counted right the shares are",
+   "grade_school_share_solved_at_some_budget": 0.64,
+   "competition_share_solved_at_some_budget": 0.24,
+   "grade_school_cost_per_solved_problem": 33.1875,
+   "competition_cost_per_solved_problem": 98.125
+  },
+  "solves_per_funded_step_with_undecided_labels_counted_wrong": {
+   "at": "Solves per funded step,",
+   "grade_school": 0.032030041970399825,
+   "competition": 0.008733624454148471
+  },
+  "solved_fraction_once_the_budget_stops_binding": {
+   "at": "meet the oracle at",
+   "undecided_labels_counted_wrong": 0.4542857142857143,
+   "undecided_labels_counted_right": 0.5257142857142857
+  }
+ },
+ "stop_against_fixed_length_on_all_problems": {
+  "stop_against_fixed_length_undecided_labels_counted_wrong": {
+   "_in": [
+    "infosat-controller-vs-fixed-length",
+    "sec:controller"
+   ],
+   "at": [
+    "the stop solves",
+    "fixed length's",
+    "the difference is",
+    "with interval"
+   ],
+   "stop": 0.58,
+   "fixed_length": 0.5542857142857143,
+   "difference": 0.02571428571428569,
+   "ci": [
+    0.005714285714285672,
+    0.04571428571428571
+   ]
+  },
+  "stop_against_fixed_length_undecided_labels_counted_wrong_in_the_main_text": {
+   "_in": "sec:controller",
+   "at": [
+    "$\\delta = 0.2$ it solves",
+    "$350$ problems against",
+    "the difference is",
+    "with interval"
+   ],
+   "stop": 0.58,
+   "fixed_length": 0.5542857142857143,
+   "difference": 0.02571428571428569,
+   "ci": [
+    0.005714285714285672,
+    0.04571428571428571
+   ]
+  },
+  "stop_against_fixed_length_undecided_labels_counted_right": {
+   "_in": "infosat-controller-vs-fixed-length",
+   "at": [
+    "the stop solves",
+    "the difference is",
+    "with interval"
+   ],
+   "stop": 0.74,
+   "fixed_length": 0.7285714285714285,
+   "difference": 0.011428571428571455,
+   "ci": [
+    -0.008571428571428563,
+    0.03142857142857136
+   ]
+  },
+  "censored_share_at_a_target_of_0_2": {
+   "_in": [
+    "changepoint-allocation-real-workload",
+    "infosat-controller-vs-fixed-length",
+    "sec:supp-allocator-readings"
+   ],
+   "at": [
+    "at this $\\delta$,",
+    "censored share is"
+   ],
+   "value": 0.4857142857142857
+  },
+  "median_extra_steps_charged_over_100_splits": {
+   "_in": [
+    "infosat-controller-vs-fixed-length",
+    "sec:controller"
+   ],
+   "at": [
+    "takes a median of",
+    "median increase is"
+   ],
+   "recalibrated_scores": 0.05709210941335896,
+   "raw_scores": 0.08808849982190958
+  },
+  "median_extra_steps_charged_on_raw_scores_in_the_main_text": {
+   "_in": "infosat-controller-vs-fixed-length",
+   "at": "recalibrated scores at $\\delta = 0.2$",
+   "value": 0.08808849982190958
+  }
+ },
+ "raw_scores_over_the_problems": {
+  "censored_share_on_raw_scores": {
+   "_in": [
+    "infosat-controller-vs-fixed-length",
+    "tab:changepoint-alloc",
+    "fig:drift-split-dial"
+   ],
+   "value": 0.26571428571428574
+  },
+  "paired_comparison_at_28_steps": {
+   "_in": "infosat-controller-vs-fixed-length",
+   "at": [
+    "problems gained and",
+    "exact McNemar"
+   ],
+   "gained": 17,
+   "lost": 2,
+   "two_sided_p": 0.000728607177734375
+  },
+  "budgets_whose_interval_excludes_zero": {
+   "_in": "infosat-controller-vs-fixed-length",
+   "at": "the interval excludes zero at",
+   "value": [
+    4,
+    6,
+    8,
+    10,
+    12,
+    16,
+    20,
+    28,
+    40,
+    60,
+    100
+   ]
+  },
+  "evaluation_half_by_dataset": {
+   "_in": "infosat-controller-vs-fixed-length",
+   "at": "evaluation problems,",
+   "grade_school": 127,
+   "competition": 48
+  },
+  "charges_against_the_budget": {
+   "_in": "infosat-controller-vs-fixed-length",
+   "at": [
+    "within the budget on",
+    "more than the budget on"
+   ],
+   "stop_charged_in_full_within_100_steps": 172,
+   "best_of_n_over_28_steps": 52,
+   "best_of_n_over_100_steps": 60
+  }
+ }
+}

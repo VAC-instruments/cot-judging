@@ -1,0 +1,517 @@
+{
+  "real": {
+    "delta": 0.05,
+    "a_delta": 2.9444389791664403,
+    "n_chains_paired": 6400,
+    "n_problems_paired": 400,
+    "prm_a_mean_T": 5.153125,
+    "prm_a_median_T": 4.0,
+    "prm_a_censored_frac": 0.23515625,
+    "prm_a_mean_K_stop": 0.8966929863838985,
+    "prm_a_mean_K_full": 0.8073193182733224,
+    "prm_a_mean_k_mean_kl": 0.13065516134346133,
+    "prm_a_verdict_accuracy_uncensored": 0.6631256384065373,
+    "prm_a_mean_n_steps": 11.29203125,
+    "prm_a_mean_xi_acf1": 0.30193389629179745,
+    "prm_a_sign_reversal_frac": 0.22265625,
+    "prm_a_late_over_early_abs": 1.083515549252483,
+    "prm_a_mean_abs_xi": 1.0024794476186158,
+    "prm_b_mean_T": 5.88296875,
+    "prm_b_median_T": 5.0,
+    "prm_b_censored_frac": 0.2865625,
+    "prm_b_mean_K_stop": 0.8640220500338603,
+    "prm_b_mean_K_full": 1.0056709216177802,
+    "prm_b_mean_k_mean_kl": 0.1554729421596849,
+    "prm_b_verdict_accuracy_uncensored": 0.7395970214629873,
+    "prm_b_mean_n_steps": 11.29203125,
+    "prm_b_mean_xi_acf1": 0.2922955065965388,
+    "prm_b_sign_reversal_frac": 0.2003125,
+    "prm_b_late_over_early_abs": 1.5138247305463577,
+    "prm_b_mean_abs_xi": 1.1303647084540958,
+    "verdict_disagreement_frac_both_uncensored": 0.260319068118511,
+    "mean_pass_rate": 0.3834375,
+    "paired_slope_same": 0.7683428989598828,
+    "paired_intercept_same": 0.110503239095386,
+    "paired_slope_same_ci95": [
+      0.7246536850740021,
+      0.8103376053922856
+    ],
+    "n_problems_disjoint": 400,
+    "paired_slope_disjoint": 0.4467986243951932,
+    "paired_intercept_disjoint": 0.20088709678180822,
+    "paired_slope_disjoint_origin": 0.3620947265272742,
+    "paired_slope_disjoint_ci95": [
+      0.3822618554608317,
+      0.5127350197228496
+    ],
+    "paired_intercept_disjoint_ci95": [
+      0.16399289860120625,
+      0.23763022433173717
+    ],
+    "order_agreement_disjoint": 0.6692111959287532,
+    "order_agreement_n": 393,
+    "mean_T_ratio_b_over_a": 1.2711133394231937,
+    "mean_K_ratio_b_over_a_full_even": 1.3686775569261411,
+    "paired_slope_disjoint_adj": 0.5493735076217957,
+    "paired_intercept_disjoint_adj": 0.16423329987588384,
+    "paired_slope_disjoint_adj_ci95": [
+      0.4867915755041793,
+      0.6180028892334674
+    ],
+    "regressor_split_half_corr": 0.48574988735816477,
+    "regressor_reliability_even": 0.6538784104798208,
+    "paired_slope_disjoint_disattenuated": 0.6833053626397132,
+    "paired_slope_disjoint_adj_disattenuated": 0.8401768567625002,
+    "pooled_renewal_slope": 0.3094761678114668,
+    "pooled_renewal_prm_indicator": 0.1631065892899463,
+    "pooled_renewal_intercept": 1.0885357759151708,
+    "pooled_renewal_slope_ci95": [
+      0.2509701902981978,
+      0.37371192358259914
+    ],
+    "pooled_renewal_prm_indicator_ci95": [
+      0.12352645947641605,
+      0.20081971860137554
+    ],
+    "paired_slope_renewal": 0.5486506860976383,
+    "paired_intercept_renewal": 0.14650431023320828,
+    "paired_slope_renewal_ci95": [
+      0.4774695068856126,
+      0.6171595701100752
+    ],
+    "paired_intercept_renewal_ci95": [
+      0.1117277508380942,
+      0.1831735319433716
+    ],
+    "order_agreement_renewal": 0.732824427480916,
+    "renewal_regressor_reliability_even": 0.6590668964586799,
+    "paired_slope_renewal_disattenuated": 0.8324658529288399,
+    "pooled_chainrenewal_slope": 0.40952831572925896,
+    "pooled_chainrenewal_prm_indicator": 0.1425782056500895,
+    "pooled_chainrenewal_intercept": 0.8952602583974147,
+    "pooled_chainrenewal_slope_ci95": [
+      0.34866584201799405,
+      0.46999745045415153
+    ],
+    "pooled_chainrenewal_prm_indicator_ci95": [
+      0.10548084532940845,
+      0.17854192570624527
+    ],
+    "prm_a_level_ratio_obs_over_chainrenewal": 0.9156265310631182,
+    "prm_b_level_ratio_obs_over_chainrenewal": 1.0357381494822686,
+    "pooled_K_slope": -0.273048296363611,
+    "pooled_prm_indicator": 0.1737177233143298,
+    "pooled_intercept": 1.5008761082921729,
+    "pooled_K_slope_ci95": [
+      -0.33066669375255214,
+      -0.21888320852535803
+    ],
+    "pooled_prm_indicator_ci95": [
+      0.1362454739116199,
+      0.20945448916876025
+    ],
+    "prm_a_overshoot_est": 0.7258928445151578,
+    "prm_a_level_ratio_obs_over_renewal": 0.9844499054583696,
+    "prm_b_overshoot_est": 0.9800590271099202,
+    "prm_b_level_ratio_obs_over_renewal": 1.1240237960866846,
+    "label": "real",
+    "bca": {
+      "paired_slope_same": {
+        "estimate": 0.7683428989598828,
+        "lo": 0.7255211036377334,
+        "hi": 0.8116931240656461,
+        "n": 400
+      },
+      "paired_slope_disjoint": {
+        "estimate": 0.4467986243951932,
+        "lo": 0.38165395089617704,
+        "hi": 0.51496471662242,
+        "n": 400
+      },
+      "paired_intercept_disjoint": {
+        "estimate": 0.20088709678180822,
+        "lo": 0.16499408874724872,
+        "hi": 0.23702139976644904,
+        "n": 400
+      },
+      "paired_slope_disjoint_adj": {
+        "estimate": 0.5493735076217957,
+        "lo": 0.48280303275973385,
+        "hi": 0.6198724111762987,
+        "n": 400
+      },
+      "order_agreement": {
+        "estimate": 0.6692111959287532,
+        "lo": 0.6208651399491094,
+        "hi": 0.7150127226463104,
+        "n": 393
+      }
+    }
+  },
+  "per_seed": {
+    "0": {
+      "delta": 0.05,
+      "a_delta": 2.9444389791664403,
+      "n_chains_paired": 3200,
+      "n_problems_paired": 200,
+      "prm_a_mean_T": 5.171875,
+      "prm_a_median_T": 4.0,
+      "prm_a_censored_frac": 0.2415625,
+      "prm_a_mean_K_stop": 0.8950021933224573,
+      "prm_a_mean_K_full": 0.8211570449447868,
+      "prm_a_mean_k_mean_kl": 0.13223513535672693,
+      "prm_a_verdict_accuracy_uncensored": 0.6757313555830243,
+      "prm_a_mean_n_steps": 11.1496875,
+      "prm_a_mean_xi_acf1": 0.2945112454164765,
+      "prm_a_sign_reversal_frac": 0.215,
+      "prm_a_late_over_early_abs": 1.0979869631215013,
+      "prm_a_mean_abs_xi": 1.0106043536291107,
+      "prm_b_mean_T": 5.7434375,
+      "prm_b_median_T": 5.0,
+      "prm_b_censored_frac": 0.28625,
+      "prm_b_mean_K_stop": 0.895790662006665,
+      "prm_b_mean_K_full": 1.039440514097132,
+      "prm_b_mean_k_mean_kl": 0.16094805733453235,
+      "prm_b_verdict_accuracy_uncensored": 0.7390542907180385,
+      "prm_b_mean_n_steps": 11.1496875,
+      "prm_b_mean_xi_acf1": 0.2935213578532999,
+      "prm_b_sign_reversal_frac": 0.1984375,
+      "prm_b_late_over_early_abs": 1.4897591368458643,
+      "prm_b_mean_abs_xi": 1.1620927203480083,
+      "verdict_disagreement_frac_both_uncensored": 0.254341164453524,
+      "mean_pass_rate": 0.3775,
+      "paired_slope_same": 0.7131183343809018,
+      "paired_intercept_same": 0.10740242911680681,
+      "paired_slope_same_ci95": [
+        0.657920528599734,
+        0.7710838040083073
+      ],
+      "n_problems_disjoint": 200,
+      "paired_slope_disjoint": 0.4289652117990816,
+      "paired_intercept_disjoint": 0.1650737583047644,
+      "paired_slope_disjoint_origin": 0.35174137797753924,
+      "paired_slope_disjoint_ci95": [
+        0.33753877682403016,
+        0.5215249897995904
+      ],
+      "paired_intercept_disjoint_ci95": [
+        0.11251798927260905,
+        0.2169218503371493
+      ],
+      "order_agreement_disjoint": 0.6919191919191919,
+      "order_agreement_n": 198,
+      "mean_T_ratio_b_over_a": 1.226285612349277,
+      "mean_K_ratio_b_over_a_full_even": 1.3751275683149686,
+      "paired_slope_disjoint_adj": 0.5315876900482245,
+      "paired_intercept_disjoint_adj": 0.12529807556281045,
+      "paired_slope_disjoint_adj_ci95": [
+        0.436766018054018,
+        0.6303283339595077
+      ],
+      "regressor_split_half_corr": 0.498393856012027,
+      "regressor_reliability_even": 0.6652374527729331,
+      "paired_slope_disjoint_disattenuated": 0.6448302181589605,
+      "paired_slope_disjoint_adj_disattenuated": 0.7990946508384164,
+      "pooled_renewal_slope": 0.2871045325298082,
+      "pooled_renewal_prm_indicator": 0.12425652117006884,
+      "pooled_renewal_intercept": 1.14719389083196,
+      "pooled_renewal_slope_ci95": [
+        0.20518785772970882,
+        0.37529246794055077
+      ],
+      "pooled_renewal_prm_indicator_ci95": [
+        0.07290553758518857,
+        0.17587638016986684
+      ],
+      "paired_slope_renewal": 0.48531638585671993,
+      "paired_intercept_renewal": 0.1057156601672518,
+      "paired_slope_renewal_ci95": [
+        0.39173769105322503,
+        0.5845241326331236
+      ],
+      "paired_intercept_renewal_ci95": [
+        0.055370309050653634,
+        0.15769635604595272
+      ],
+      "order_agreement_renewal": 0.7424242424242424,
+      "renewal_regressor_reliability_even": 0.6906844361613153,
+      "paired_slope_renewal_disattenuated": 0.7026600867887084,
+      "pooled_chainrenewal_slope": 0.37652006312585296,
+      "pooled_chainrenewal_prm_indicator": 0.1025216105391373,
+      "pooled_chainrenewal_intercept": 0.9758186300452585,
+      "pooled_chainrenewal_slope_ci95": [
+        0.3002762913224197,
+        0.45317374384841913
+      ],
+      "pooled_chainrenewal_prm_indicator_ci95": [
+        0.05215417908650652,
+        0.15294849590109355
+      ],
+      "prm_a_level_ratio_obs_over_chainrenewal": 0.9467568231490832,
+      "prm_b_level_ratio_obs_over_chainrenewal": 1.0335559363009217,
+      "pooled_K_slope": -0.2551593904553757,
+      "pooled_prm_indicator": 0.1352504547153881,
+      "pooled_intercept": 1.5290853655921945,
+      "pooled_K_slope_ci95": [
+        -0.3306675185233415,
+        -0.1809111076322614
+      ],
+      "pooled_prm_indicator_ci95": [
+        0.08161931971431258,
+        0.18837459281521146
+      ],
+      "prm_a_overshoot_est": 0.7300945373320427,
+      "prm_a_level_ratio_obs_over_renewal": 1.028548390863425,
+      "prm_b_overshoot_est": 0.9953897567628858,
+      "prm_b_level_ratio_obs_over_renewal": 1.1297021223056636,
+      "label": "seed0",
+      "bca": {
+        "paired_slope_same": {
+          "estimate": 0.7131183343809018,
+          "lo": 0.6569289451703779,
+          "hi": 0.7668234961484641,
+          "n": 200
+        },
+        "paired_slope_disjoint": {
+          "estimate": 0.4289652117990816,
+          "lo": 0.3317589507150128,
+          "hi": 0.5167727016210004,
+          "n": 200
+        },
+        "paired_intercept_disjoint": {
+          "estimate": 0.1650737583047644,
+          "lo": 0.11318481760229862,
+          "hi": 0.21274185456518038,
+          "n": 200
+        },
+        "paired_slope_disjoint_adj": {
+          "estimate": 0.5315876900482245,
+          "lo": 0.43011316152774126,
+          "hi": 0.6226997612064329,
+          "n": 200
+        },
+        "order_agreement": {
+          "estimate": 0.6919191919191919,
+          "lo": 0.6212121212121212,
+          "hi": 0.7525252525252525,
+          "n": 198
+        }
+      }
+    },
+    "1": {
+      "delta": 0.05,
+      "a_delta": 2.9444389791664403,
+      "n_chains_paired": 3200,
+      "n_problems_paired": 200,
+      "prm_a_mean_T": 5.134375,
+      "prm_a_median_T": 4.0,
+      "prm_a_censored_frac": 0.22875,
+      "prm_a_mean_K_stop": 0.8983837794453396,
+      "prm_a_mean_K_full": 0.7934815916018578,
+      "prm_a_mean_k_mean_kl": 0.12907518733019574,
+      "prm_a_verdict_accuracy_uncensored": 0.6507293354943274,
+      "prm_a_mean_n_steps": 11.434375,
+      "prm_a_mean_xi_acf1": 0.3092439637499619,
+      "prm_a_sign_reversal_frac": 0.2303125,
+      "prm_a_late_over_early_abs": 1.0689167759000304,
+      "prm_a_mean_abs_xi": 0.9943545416081211,
+      "prm_b_mean_T": 6.0225,
+      "prm_b_median_T": 5.0,
+      "prm_b_censored_frac": 0.286875,
+      "prm_b_mean_K_stop": 0.8322534380610555,
+      "prm_b_mean_K_full": 0.9719013291384283,
+      "prm_b_mean_k_mean_kl": 0.1499978269848375,
+      "prm_b_verdict_accuracy_uncensored": 0.7401402278702892,
+      "prm_b_mean_n_steps": 11.434375,
+      "prm_b_mean_xi_acf1": 0.2910882484981695,
+      "prm_b_sign_reversal_frac": 0.2021875,
+      "prm_b_late_over_early_abs": 1.5399702326724307,
+      "prm_b_mean_abs_xi": 1.0986366965601833,
+      "verdict_disagreement_frac_both_uncensored": 0.26619789050728276,
+      "mean_pass_rate": 0.389375,
+      "paired_slope_same": 0.8269262356065985,
+      "paired_intercept_same": 0.10987151662714055,
+      "paired_slope_same_ci95": [
+        0.7656628797781596,
+        0.8876915629304727
+      ],
+      "n_problems_disjoint": 200,
+      "paired_slope_disjoint": 0.4609371209995056,
+      "paired_intercept_disjoint": 0.23563606129055367,
+      "paired_slope_disjoint_origin": 0.37222366471559054,
+      "paired_slope_disjoint_ci95": [
+        0.3712868507631481,
+        0.5570635577761066
+      ],
+      "paired_intercept_disjoint_ci95": [
+        0.18157189776756705,
+        0.2904731204969586
+      ],
+      "order_agreement_disjoint": 0.6461538461538462,
+      "order_agreement_n": 195,
+      "mean_T_ratio_b_over_a": 1.3159410664971103,
+      "mean_K_ratio_b_over_a_full_even": 1.3622275455373136,
+      "paired_slope_disjoint_adj": 0.5631983863748964,
+      "paired_intercept_disjoint_adj": 0.20206804968819994,
+      "paired_slope_disjoint_adj_ci95": [
+        0.4717227149187146,
+        0.6602528121612197
+      ],
+      "regressor_split_half_corr": 0.4771240594828386,
+      "regressor_reliability_even": 0.6460175858890096,
+      "paired_slope_disjoint_disattenuated": 0.7135055315331584,
+      "paired_slope_disjoint_adj_disattenuated": 0.8718003947212326,
+      "pooled_renewal_slope": 0.3325043085511674,
+      "pooled_renewal_prm_indicator": 0.20154673539585335,
+      "pooled_renewal_intercept": 1.027708779048906,
+      "pooled_renewal_slope_ci95": [
+        0.2470994261483221,
+        0.4238772565961016
+      ],
+      "pooled_renewal_prm_indicator_ci95": [
+        0.14734180785487752,
+        0.2567470074500106
+      ],
+      "paired_slope_renewal": 0.6180336138111934,
+      "paired_intercept_renewal": 0.18731268270444013,
+      "paired_slope_renewal_ci95": [
+        0.5143841011020923,
+        0.7124728860152014
+      ],
+      "paired_intercept_renewal_ci95": [
+        0.13224599883143473,
+        0.2392943722921962
+      ],
+      "order_agreement_renewal": 0.7230769230769231,
+      "renewal_regressor_reliability_even": 0.6278945176154285,
+      "paired_slope_renewal_disattenuated": 0.9842952860272071,
+      "pooled_chainrenewal_slope": 0.44560798769206716,
+      "pooled_chainrenewal_prm_indicator": 0.18264288657139235,
+      "pooled_chainrenewal_intercept": 0.8078564693884793,
+      "pooled_chainrenewal_slope_ci95": [
+        0.35397603771591907,
+        0.535782884129488
+      ],
+      "pooled_chainrenewal_prm_indicator_ci95": [
+        0.12956519084854914,
+        0.2357340531043542
+      ],
+      "prm_a_level_ratio_obs_over_chainrenewal": 0.8856318037386351,
+      "prm_b_level_ratio_obs_over_chainrenewal": 1.0378042716878535,
+      "pooled_K_slope": -0.2914699432117686,
+      "pooled_prm_indicator": 0.2117156651449133,
+      "pooled_intercept": 1.4715160139540666,
+      "pooled_K_slope_ci95": [
+        -0.3732821772572089,
+        -0.21894687648980563
+      ],
+      "pooled_prm_indicator_ci95": [
+        0.1548342375252245,
+        0.2656588683716086
+      ],
+      "prm_a_overshoot_est": 0.7218103684603626,
+      "prm_a_level_ratio_obs_over_renewal": 0.9428455778698114,
+      "prm_b_overshoot_est": 0.9643994200998788,
+      "prm_b_level_ratio_obs_over_renewal": 1.1191370829831706,
+      "label": "seed1",
+      "bca": {
+        "paired_slope_same": {
+          "estimate": 0.8269262356065985,
+          "lo": 0.7631701524320572,
+          "hi": 0.8853982228476787,
+          "n": 200
+        },
+        "paired_slope_disjoint": {
+          "estimate": 0.4609371209995056,
+          "lo": 0.3631195574330699,
+          "hi": 0.5471581969806517,
+          "n": 200
+        },
+        "paired_intercept_disjoint": {
+          "estimate": 0.23563606129055367,
+          "lo": 0.18222110986018378,
+          "hi": 0.29075128791067734,
+          "n": 200
+        },
+        "paired_slope_disjoint_adj": {
+          "estimate": 0.5631983863748964,
+          "lo": 0.4623388614486253,
+          "hi": 0.6509359474847038,
+          "n": 200
+        },
+        "order_agreement": {
+          "estimate": 0.6461538461538462,
+          "lo": 0.5794871794871795,
+          "hi": 0.7128205128205128,
+          "n": 195
+        }
+      }
+    }
+  },
+  "matched_control": {
+    "paired_slope_same": {
+      "mean": 0.7506235759767727,
+      "sd": 0.009720293865495338,
+      "n": 20
+    },
+    "paired_slope_disjoint": {
+      "mean": 0.5551703834748511,
+      "sd": 0.014663068102684286,
+      "n": 20
+    },
+    "paired_slope_disjoint_adj": {
+      "mean": 0.6623516519036349,
+      "sd": 0.01562856814568909,
+      "n": 20
+    },
+    "paired_slope_disjoint_disattenuated": {
+      "mean": 0.7927485694915838,
+      "sd": 0.03137528324644089,
+      "n": 20
+    },
+    "paired_slope_disjoint_adj_disattenuated": {
+      "mean": 0.9457825498742893,
+      "sd": 0.03528167641293623,
+      "n": 20
+    },
+    "order_agreement_disjoint": {
+      "mean": 0.7491473645825572,
+      "sd": 0.010929843387386956,
+      "n": 20
+    },
+    "pooled_renewal_slope": {
+      "mean": 0.5376669248844417,
+      "sd": 0.01282773876789874,
+      "n": 20
+    },
+    "pooled_renewal_prm_indicator": {
+      "mean": 0.06440811778992483,
+      "sd": 0.012265943578611178,
+      "n": 20
+    },
+    "pooled_K_slope": {
+      "mean": -0.47942959905711957,
+      "sd": 0.010859602077960747,
+      "n": 20
+    },
+    "pooled_prm_indicator": {
+      "mean": 0.07940205551800769,
+      "sd": 0.012085619352358351,
+      "n": 20
+    },
+    "regressor_reliability_even": {
+      "mean": 0.7007524901683165,
+      "sd": 0.014106168374898056,
+      "n": 20
+    }
+  },
+  "n_cells": 2,
+  "cell_ids": [
+    "Qwen2_5-1_5B_2prm_n200_c16_seed0",
+    "Qwen2_5-1_5B_2prm_n200_c16_seed1"
+  ],
+  "wall_s": [
+    5802.781722545624,
+    5772.1653661727905
+  ]
+}

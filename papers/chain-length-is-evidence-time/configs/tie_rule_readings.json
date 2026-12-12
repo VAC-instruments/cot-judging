@@ -1,0 +1,46 @@
+{
+ "resampling_stream_tag": {
+  "value": 99,
+  "about": "The bootstrap generator of each tie rule is seeded with three numbers: the run's seed, this tag and the position of the rule in the run's list of rules."
+ },
+ "expected_sign_of_blind_minus_aware_regret": {
+  "value": {
+   "benign": -1,
+   "harsh": 1
+  },
+  "about": "The sign of drift-blind minus drift-aware regret that counts as matching each shift, with the regimes in the order the run reads them. After the benign shift the drift-blind allocator is expected to lose fewer problems than the drift-aware one, and after the harsh shift more."
+ },
+ "budget_per_problem_for_the_lead_count": {
+  "value": 500,
+  "about": "The steps per problem at which the online-allocation configurations are counted where the two-phase allocator solves more problems than fixed uniform allocation."
+ },
+ "budget_per_problem_for_the_shortfall_count": {
+  "value": 200,
+  "about": "The steps per problem at which the online-allocation configurations are counted where the two-phase allocator solves fewer problems than fixed uniform allocation."
+ },
+ "population_shapes_in_reading_order": {
+  "value": [
+   [
+    1.5,
+    8.0
+   ],
+   [
+    2.0,
+    8.0
+   ],
+   [
+    3.0,
+    8.0
+   ],
+   [
+    2.0,
+    5.0
+   ],
+   [
+    2.0,
+    12.0
+   ]
+  ],
+  "about": "The Beta parameters of the five gap populations of the population-shape stage, in the order the run lists them. The order fixes the order of the points in each fit and of the population names in each set."
+ }
+}

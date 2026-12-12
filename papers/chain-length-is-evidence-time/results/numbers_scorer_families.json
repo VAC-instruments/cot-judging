@@ -1,0 +1,212 @@
+{
+ "two_scorers_on_the_same_chains": {
+  "_in": [
+   "two-prm-paired-sufficiency",
+   "scorer-families-same-chains"
+  ],
+  "error_levels": {
+   "_in": "two-prm-paired-sufficiency",
+   "value": [
+    0.2,
+    0.1,
+    0.05
+   ]
+  },
+  "sampling_settings": {
+   "at": [
+    "temperature",
+    "top-$p$"
+   ],
+   "temperature": 0.8,
+   "top_p": 0.95
+  },
+  "mean_stopping_step_at_first_level": {
+   "at": "stops at a mean of",
+   "skywork_1_5b": 8.834375,
+   "skywork_7b": 8.3934375
+  },
+  "censored_share_at_last_level": {
+   "at": "censored shares are",
+   "skywork_1_5b": 0.9140625,
+   "skywork_7b": 0.85765625
+  },
+  "chain_average_rate": {
+   "at": "chain-average rates are",
+   "skywork_1_5b": 0.11801816963601539,
+   "skywork_7b": 0.14932158488442807
+  },
+  "larger_scorer_evidence_by_depth": {
+   "at": "larger scorer's rises from",
+   "second_step": 0.15559001299217465,
+   "twelfth_step": 0.1864440805691213
+  },
+  "transport_slope_four_step_prefix_at_first_level": {
+   "at": "transport slope is",
+   "value": 0.5600704673548629,
+   "yardstick": 0.4870657408201535
+  },
+  "residual_larger_scorer_four_step_prefix_at_first_level": {
+   "at": "residual scorer effect is",
+   "value": -0.006797443977897499,
+   "ci": [
+    -0.02352335522100139,
+    0.010160021494665154
+   ],
+   "yardstick": -0.051042091609778045
+  }
+ },
+ "four_scorer_families_on_the_same_chains": {
+  "_in": "scorer-families-same-chains",
+  "error_levels": {
+   "at": "\\delta =",
+   "value": [
+    0.2,
+    0.1,
+    0.05
+   ]
+  },
+  "chain_average_rate": {
+   "at": [
+    "chain-average rates are",
+    "per step, against"
+   ],
+   "qwen": 0.18807621878761388,
+   "math_shepherd": 0.13655451271135635,
+   "skywork_1_5b": 0.11801816963601539,
+   "skywork_7b": 0.14932158488442807
+  },
+  "mean_stopping_step_at_first_level": {
+   "at": [
+    "stop at a mean of",
+    "first family's chains stop at"
+   ],
+   "qwen": 7.7684375,
+   "math_shepherd": 9.0084375,
+   "skywork_1_5b": 8.834375,
+   "skywork_7b": 8.3934375
+  },
+  "qwen_ramp": {
+   "at": "with a ramp of",
+   "value": 1.3395322151485962,
+   "ci": [
+    1.2813459641687885,
+    1.396900415221043
+   ]
+  },
+  "math_shepherd_evidence_by_depth": {
+   "at": "math-shepherd's decays",
+   "first_step": 0.17372202271213127,
+   "twelfth_step": 0.1274185547990662
+  },
+  "math_shepherd_ramp": {
+   "at": "its ramp is",
+   "value": 0.8908887165547603,
+   "ci": [
+    0.8520157576870346,
+    0.9325977114154258
+   ]
+  },
+  "kendall_concordance_of_stopping_time_with_prefix_rate": {
+   "at": [
+    "kendall concordance of",
+    "the concordance falls to",
+    "\\delta ="
+   ],
+   "value_at_first_level": 0.36458333333333326,
+   "ci_at_first_level": [
+    0.31717533686896837,
+    0.4081035923141186
+   ],
+   "value_at_other_levels": [
+    0.26125,
+    0.15
+   ]
+  },
+  "residual_skywork_7b_against_qwen_at_first_level": {
+   "at": [
+    "qwen scorer the residual is",
+    "against a yardstick of"
+   ],
+   "value": -0.08217231594560921,
+   "ci": [
+    -0.10230682614329387,
+    -0.06387718477802415
+   ],
+   "yardstick": -0.07984055301989655
+  },
+  "residual_skywork_7b_against_math_shepherd_at_first_level": {
+   "at": "math-shepherd the residual is",
+   "value": 0.03106083430687541,
+   "ci": [
+    0.011432693634116038,
+    0.05038550651129406
+   ],
+   "yardstick": 0.029005239567535524
+  },
+  "yardstick_outside_interval_new_families_against_each_other_at_first_level": {
+   "at": [
+    "against each other at every",
+    "it lies"
+   ],
+   "value": 0.0014623895474598914
+  },
+  "distance_from_yardstick_of_missed_new_family_pairs_at_first_level": {
+   "at": "pairs involving a new family",
+   "smallest": 0.02314434868669367,
+   "largest": 0.04126860863622607
+  },
+  "stopped_decided_chain_accuracy_at_last_level": {
+   "at": [
+    "verdicts at the stop",
+    "verdicts are correct on"
+   ],
+   "qwen": 0.9410548086866598,
+   "math_shepherd": 0.9385665529010239
+  },
+  "agreement_of_new_families_where_both_stop_at_last_level": {
+   "at": "agree with each other on",
+   "value": 0.9940119760479041
+  },
+  "censored_share_of_decided_chains_at_last_level": {
+   "at": "under the two scorers",
+   "qwen": 0.8457981183224366,
+   "math_shepherd": 0.9065539786317972
+  }
+ },
+ "rate_that_sets_the_stop": {
+  "_in": [
+   "sec:exp-rate",
+   "scorer-families-same-chains"
+  ],
+  "chain_average_rates": {
+   "at": "chain-average rate is higher,",
+   "skywork_7b": 0.14932158488442807,
+   "skywork_1_5b": 0.11801816963601539
+  },
+  "residual_larger_scorer_four_step_prefix_at_last_level": {
+   "at": "brings the residual to",
+   "value": -0.009806116718324778,
+   "error_level": 0.05
+  },
+  "yardstick_of_the_four_step_prefix_residual_at_last_level": {
+   "at": "exact-identity value",
+   "value": -0.01584484375148238
+  },
+  "kendall_concordance_of_stopping_time_with_prefix_rate": {
+   "at": [
+    "kendall concordance of",
+    "falling to"
+   ],
+   "value": 0.36458333333333326,
+   "ci": [
+    0.31717533686896837,
+    0.4081035923141186
+   ],
+   "value_at_last_level": 0.15,
+   "error_level": [
+    0.2,
+    0.05
+   ]
+  }
+ }
+}

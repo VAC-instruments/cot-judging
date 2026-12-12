@@ -1,0 +1,2394 @@
+{
+  "n_cells": 3,
+  "cells": {
+    "sweep_all": {
+      "by_probe_depth": {
+        "3": {
+          "grid": [
+            {
+              "budget_mult": 2.0,
+              "budget": 700,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": -2439,
+              "slack_metered": -3512,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 1073,
+              "meter_uncharged": 0.21714285714285714,
+              "meter_uncharged_spent": 695,
+              "oracle_rate": 0.21714285714285714,
+              "oracle_rate_spent": 700,
+              "oracle_cost": 0.27714285714285714,
+              "oracle_cost_spent": 693,
+              "uniform": 0.0,
+              "random_order": 0.12395714285714284,
+              "random_order_pct": [
+                0.09142857142857143,
+                0.15142857142857144
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 343,
+                "break_even_per_problem": 0.98,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.12395714285714284,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.0,
+              "meter_minus_random_bca": -0.11928571428571429,
+              "meter_minus_random_bca_ci": [
+                -0.13357142857142856,
+                -0.09703166691520981
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 3.0,
+              "budget": 1050,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": -2089,
+              "slack_metered": -3162,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 1073,
+              "meter_uncharged": 0.29428571428571426,
+              "meter_uncharged_spent": 1046,
+              "oracle_rate": 0.26,
+              "oracle_rate_spent": 1045,
+              "oracle_cost": 0.3657142857142857,
+              "oracle_cost_spent": 1041,
+              "uniform": 0.0,
+              "random_order": 0.1865,
+              "random_order_pct": [
+                0.15142857142857144,
+                0.22292857142857145
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 456,
+                "break_even_per_problem": 1.302857142857143,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.1865,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.0,
+              "meter_minus_random_bca": -0.17642857142857143,
+              "meter_minus_random_bca_ci": [
+                -0.19464285714285712,
+                -0.14770453083562415
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 4.0,
+              "budget": 1400,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": -1739,
+              "slack_metered": -2812,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.10857142857142857,
+              "meter_spent": 1399,
+              "meter_uncharged": 0.3485714285714286,
+              "meter_uncharged_spent": 1393,
+              "oracle_rate": 0.32857142857142857,
+              "oracle_rate_spent": 1397,
+              "oracle_cost": 0.42,
+              "oracle_cost_spent": 1387,
+              "uniform": 0.0,
+              "random_order": 0.24528571428571433,
+              "random_order_pct": [
+                0.21142857142857144,
+                0.28285714285714286
+              ],
+              "random_order_probed": 0.06055714285714286,
+              "random_order_probed_pct": [
+                0.037071428571428575,
+                0.08285714285714285
+              ],
+              "break_even_probe": {
+                "break_even_total": 617,
+                "break_even_per_problem": 1.762857142857143,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.13671428571428576,
+              "meter_minus_random_probed": 0.04801428571428571,
+              "meter_minus_uniform": 0.10857142857142857,
+              "meter_minus_random_bca": -0.13428571428571429,
+              "meter_minus_random_bca_ci": [
+                -0.17225263450789774,
+                -0.08965496213423185
+              ],
+              "meter_minus_random_probed_bca": 0.0525,
+              "meter_minus_random_probed_bca_ci": [
+                0.026428571428571426,
+                0.07740782610176472
+              ]
+            },
+            {
+              "budget_mult": 6.0,
+              "budget": 2100,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": -1039,
+              "slack_metered": -2112,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.2885714285714286,
+              "meter_spent": 2100,
+              "meter_uncharged": 0.44285714285714284,
+              "meter_uncharged_spent": 2095,
+              "oracle_rate": 0.44571428571428573,
+              "oracle_rate_spent": 2099,
+              "oracle_cost": 0.48857142857142855,
+              "oracle_cost_spent": 2083,
+              "uniform": 0.1,
+              "random_order": 0.36675714285714284,
+              "random_order_pct": [
+                0.3314285714285714,
+                0.40007142857142863
+              ],
+              "random_order_probed": 0.18198571428571428,
+              "random_order_probed_pct": [
+                0.14857142857142858,
+                0.22285714285714286
+              ],
+              "break_even_probe": {
+                "break_even_total": 573,
+                "break_even_per_problem": 1.6371428571428572,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.07818571428571425,
+              "meter_minus_random_probed": 0.10658571428571431,
+              "meter_minus_uniform": 0.18857142857142858,
+              "meter_minus_random_bca": -0.07857142857142857,
+              "meter_minus_random_bca_ci": [
+                -0.12919410427478298,
+                -0.03178571428571425
+              ],
+              "meter_minus_random_probed_bca": 0.11571428571428574,
+              "meter_minus_random_probed_bca_ci": [
+                0.08821428571428569,
+                0.15132970571921936
+              ]
+            },
+            {
+              "budget_mult": 8.0,
+              "budget": 2800,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": -339,
+              "slack_metered": -1412,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.3914285714285714,
+              "meter_spent": 2793,
+              "meter_uncharged": 0.5114285714285715,
+              "meter_uncharged_spent": 2799,
+              "oracle_rate": 0.52,
+              "oracle_rate_spent": 2790,
+              "oracle_cost": 0.5314285714285715,
+              "oracle_cost_spent": 2774,
+              "uniform": 0.23714285714285716,
+              "random_order": 0.48534285714285713,
+              "random_order_pct": [
+                0.46,
+                0.5085714285714286
+              ],
+              "random_order_probed": 0.3018,
+              "random_order_probed_pct": [
+                0.2656428571428572,
+                0.33721428571428574
+              ],
+              "break_even_probe": {
+                "break_even_total": 226,
+                "break_even_per_problem": 0.6457142857142857,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.09391428571428573,
+              "meter_minus_random_probed": 0.08962857142857139,
+              "meter_minus_uniform": 0.15428571428571425,
+              "meter_minus_random_bca": -0.09357142857142858,
+              "meter_minus_random_bca_ci": [
+                -0.13714285714285712,
+                -0.04104043724921395
+              ],
+              "meter_minus_random_probed_bca": 0.09142857142857141,
+              "meter_minus_random_probed_bca_ci": [
+                0.05857142857142859,
+                0.13256251983560355
+              ]
+            },
+            {
+              "budget_mult": 10.0,
+              "budget": 3500,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": 361,
+              "slack_metered": -712,
+              "binding_probe_free": false,
+              "binding_metered": true,
+              "dead_band": true,
+              "meter": 0.4714285714285714,
+              "meter_spent": 3500,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.31142857142857144,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.4227428571428571,
+              "random_order_probed_pct": [
+                0.38857142857142857,
+                0.45721428571428574
+              ],
+              "break_even_probe": {
+                "break_even_total": 361,
+                "break_even_per_problem": 1.0314285714285714,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.0714285714285714,
+              "meter_minus_random_probed": 0.04868571428571433,
+              "meter_minus_uniform": 0.15999999999999998,
+              "meter_minus_random_bca": -0.0714285714285714,
+              "meter_minus_random_bca_ci": [
+                -0.10857142857142857,
+                -0.020000000000000018
+              ],
+              "meter_minus_random_probed_bca": 0.04821428571428571,
+              "meter_minus_random_probed_bca_ci": [
+                0.008691734404445386,
+                0.0953683967864872
+              ]
+            },
+            {
+              "budget_mult": 12.0,
+              "budget": 4200,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": 1061,
+              "slack_metered": -12,
+              "binding_probe_free": false,
+              "binding_metered": true,
+              "dead_band": true,
+              "meter": 0.54,
+              "meter_spent": 4111,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.34285714285714286,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5388857142857143,
+              "random_order_probed_pct": [
+                0.5371428571428571,
+                0.54
+              ],
+              "break_even_probe": {
+                "break_even_total": 1061,
+                "break_even_per_problem": 3.0314285714285716,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.0028571428571427804,
+              "meter_minus_random_probed": 0.0011142857142857343,
+              "meter_minus_uniform": 0.19714285714285718,
+              "meter_minus_random_bca": -0.0028571428571427804,
+              "meter_minus_random_bca_ci": [
+                -0.053632660603041844,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0014285714285714457,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.05242408734827775
+              ]
+            },
+            {
+              "budget_mult": 16.0,
+              "budget": 5600,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": 2461,
+              "slack_metered": 1388,
+              "binding_probe_free": false,
+              "binding_metered": false,
+              "dead_band": false,
+              "meter": 0.5428571428571428,
+              "meter_spent": 4212,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.3742857142857143,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5428571428571428,
+              "random_order_probed_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "break_even_probe": {
+                "break_even_total": 2461,
+                "break_even_per_problem": 7.031428571428571,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": 0.0,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.16857142857142854,
+              "meter_minus_random_bca": 0.0,
+              "meter_minus_random_bca_ci": [
+                0.0,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 24.0,
+              "budget": 8400,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": 5261,
+              "slack_metered": 4188,
+              "binding_probe_free": false,
+              "binding_metered": false,
+              "dead_band": false,
+              "meter": 0.5428571428571428,
+              "meter_spent": 4212,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.44571428571428573,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5428571428571428,
+              "random_order_probed_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "break_even_probe": {
+                "break_even_total": 5261,
+                "break_even_per_problem": 15.031428571428572,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": 0.0,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.09714285714285709,
+              "meter_minus_random_bca": 0.0,
+              "meter_minus_random_bca_ci": [
+                0.0,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 40.0,
+              "budget": 14000,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": 10861,
+              "slack_metered": 9788,
+              "binding_probe_free": false,
+              "binding_metered": false,
+              "dead_band": false,
+              "meter": 0.5428571428571428,
+              "meter_spent": 4212,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.5,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5428571428571428,
+              "random_order_probed_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "break_even_probe": {
+                "break_even_total": 10861,
+                "break_even_per_problem": 31.03142857142857,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": 0.0,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.042857142857142816,
+              "meter_minus_random_bca": 0.0,
+              "meter_minus_random_bca_ci": [
+                0.0,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "n_problems": 350,
+          "probe_depth": 3,
+          "probe_total": 1073,
+          "bill": 3139,
+          "n_solvable": 190,
+          "release_point_probe_free": 8.968571428571428,
+          "release_point_metered": 12.034285714285714,
+          "order_agreement_meter_vs_oracle_cost": 0.2856254220151068
+        },
+        "10": {
+          "grid": [
+            {
+              "budget_mult": 2.0,
+              "budget": 700,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": -2439,
+              "slack_metered": -6260,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.22857142857142856,
+              "meter_uncharged_spent": 700,
+              "oracle_rate": 0.21714285714285714,
+              "oracle_rate_spent": 700,
+              "oracle_cost": 0.27714285714285714,
+              "oracle_cost_spent": 693,
+              "uniform": 0.0,
+              "random_order": 0.12395714285714284,
+              "random_order_pct": [
+                0.09142857142857143,
+                0.15142857142857144
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 405,
+                "break_even_per_problem": 1.1571428571428573,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.12395714285714284,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.0,
+              "meter_minus_random_bca": -0.11928571428571429,
+              "meter_minus_random_bca_ci": [
+                -0.13214285714285715,
+                -0.09575085502007084
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 3.0,
+              "budget": 1050,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": -2089,
+              "slack_metered": -5910,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.2857142857142857,
+              "meter_uncharged_spent": 1048,
+              "oracle_rate": 0.26,
+              "oracle_rate_spent": 1045,
+              "oracle_cost": 0.3657142857142857,
+              "oracle_cost_spent": 1041,
+              "uniform": 0.0,
+              "random_order": 0.1865,
+              "random_order_pct": [
+                0.15142857142857144,
+                0.22292857142857145
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 553,
+                "break_even_per_problem": 1.58,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.1865,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.0,
+              "meter_minus_random_bca": -0.17642857142857143,
+              "meter_minus_random_bca_ci": [
+                -0.195,
+                -0.14335048663477717
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 4.0,
+              "budget": 1400,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": -1739,
+              "slack_metered": -5560,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.35714285714285715,
+              "meter_uncharged_spent": 1395,
+              "oracle_rate": 0.32857142857142857,
+              "oracle_rate_spent": 1397,
+              "oracle_cost": 0.42,
+              "oracle_cost_spent": 1387,
+              "uniform": 0.0,
+              "random_order": 0.24528571428571433,
+              "random_order_pct": [
+                0.21142857142857144,
+                0.28285714285714286
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 613,
+                "break_even_per_problem": 1.7514285714285713,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.24528571428571433,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.0,
+              "meter_minus_random_bca": -0.24285714285714285,
+              "meter_minus_random_bca_ci": [
+                -0.2747126999656042,
+                -0.1957347846513692
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 6.0,
+              "budget": 2100,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": -1039,
+              "slack_metered": -4860,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.4514285714285714,
+              "meter_uncharged_spent": 2090,
+              "oracle_rate": 0.44571428571428573,
+              "oracle_rate_spent": 2099,
+              "oracle_cost": 0.48857142857142855,
+              "oracle_cost_spent": 2083,
+              "uniform": 0.1,
+              "random_order": 0.36675714285714284,
+              "random_order_pct": [
+                0.3314285714285714,
+                0.40007142857142863
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 631,
+                "break_even_per_problem": 1.802857142857143,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.36675714285714284,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": -0.1,
+              "meter_minus_random_bca": -0.36714285714285716,
+              "meter_minus_random_bca_ci": [
+                -0.42399820562963664,
+                -0.3229671782263526
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 8.0,
+              "budget": 2800,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": -339,
+              "slack_metered": -4160,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.5142857142857142,
+              "meter_uncharged_spent": 2800,
+              "oracle_rate": 0.52,
+              "oracle_rate_spent": 2790,
+              "oracle_cost": 0.5314285714285715,
+              "oracle_cost_spent": 2774,
+              "uniform": 0.23714285714285716,
+              "random_order": 0.48534285714285713,
+              "random_order_pct": [
+                0.46,
+                0.5085714285714286
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 403,
+                "break_even_per_problem": 1.1514285714285715,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.48534285714285713,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": -0.23714285714285716,
+              "meter_minus_random_bca": -0.485,
+              "meter_minus_random_bca_ci": [
+                -0.5457142857142857,
+                -0.41918962595407483
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 10.0,
+              "budget": 3500,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": 361,
+              "slack_metered": -3460,
+              "binding_probe_free": false,
+              "binding_metered": true,
+              "dead_band": true,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.31142857142857144,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 361,
+                "break_even_per_problem": 1.0314285714285714,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.5428571428571428,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": -0.31142857142857144,
+              "meter_minus_random_bca": -0.5428571428571428,
+              "meter_minus_random_bca_ci": [
+                -0.5914285714285714,
+                -0.49142857142857144
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 12.0,
+              "budget": 4200,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": 1061,
+              "slack_metered": -2760,
+              "binding_probe_free": false,
+              "binding_metered": true,
+              "dead_band": true,
+              "meter": 0.15142857142857144,
+              "meter_spent": 4196,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.34285714285714286,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.06944285714285715,
+              "random_order_probed_pct": [
+                0.045642857142857145,
+                0.09428571428571429
+              ],
+              "break_even_probe": {
+                "break_even_total": 1061,
+                "break_even_per_problem": 3.0314285714285716,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.39142857142857135,
+              "meter_minus_random_probed": 0.08198571428571429,
+              "meter_minus_uniform": -0.19142857142857142,
+              "meter_minus_random_bca": -0.39142857142857135,
+              "meter_minus_random_bca_ci": [
+                -0.4485714285714286,
+                -0.33348329381131986
+              ],
+              "meter_minus_random_probed_bca": 0.08571428571428573,
+              "meter_minus_random_probed_bca_ci": [
+                0.0690022826028179,
+                0.11019112424506043
+              ]
+            },
+            {
+              "budget_mult": 16.0,
+              "budget": 5600,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": 2461,
+              "slack_metered": -1360,
+              "binding_probe_free": false,
+              "binding_metered": true,
+              "dead_band": true,
+              "meter": 0.42,
+              "meter_spent": 5600,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.3742857142857143,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.3107857142857143,
+              "random_order_probed_pct": [
+                0.27135714285714285,
+                0.34292857142857147
+              ],
+              "break_even_probe": {
+                "break_even_total": 2461,
+                "break_even_per_problem": 7.031428571428571,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.12285714285714283,
+              "meter_minus_random_probed": 0.10921428571428571,
+              "meter_minus_uniform": 0.04571428571428571,
+              "meter_minus_random_bca": -0.12285714285714283,
+              "meter_minus_random_bca_ci": [
+                -0.18571428571428567,
+                -0.0738067094802766
+              ],
+              "meter_minus_random_probed_bca": 0.11107142857142854,
+              "meter_minus_random_probed_bca_ci": [
+                0.08107142857142857,
+                0.15975315278953436
+              ]
+            },
+            {
+              "budget_mult": 24.0,
+              "budget": 8400,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": 5261,
+              "slack_metered": 1440,
+              "binding_probe_free": false,
+              "binding_metered": false,
+              "dead_band": false,
+              "meter": 0.5428571428571428,
+              "meter_spent": 6960,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.44571428571428573,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5428571428571428,
+              "random_order_probed_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "break_even_probe": {
+                "break_even_total": 5261,
+                "break_even_per_problem": 15.031428571428572,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": 0.0,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.09714285714285709,
+              "meter_minus_random_bca": 0.0,
+              "meter_minus_random_bca_ci": [
+                0.0,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 40.0,
+              "budget": 14000,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": 10861,
+              "slack_metered": 7040,
+              "binding_probe_free": false,
+              "binding_metered": false,
+              "dead_band": false,
+              "meter": 0.5428571428571428,
+              "meter_spent": 6960,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.5,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5428571428571428,
+              "random_order_probed_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "break_even_probe": {
+                "break_even_total": 10861,
+                "break_even_per_problem": 31.03142857142857,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": 0.0,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.042857142857142816,
+              "meter_minus_random_bca": 0.0,
+              "meter_minus_random_bca_ci": [
+                0.0,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "n_problems": 350,
+          "probe_depth": 10,
+          "probe_total": 3821,
+          "bill": 3139,
+          "n_solvable": 190,
+          "release_point_probe_free": 8.968571428571428,
+          "release_point_metered": 19.885714285714286,
+          "order_agreement_meter_vs_oracle_cost": 0.34455087096920906
+        }
+      }
+    },
+    "sweep_clean": {
+      "by_probe_depth": {
+        "3": {
+          "grid": [
+            {
+              "budget_mult": 2.0,
+              "budget": 700,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": -2439,
+              "slack_metered": -3512,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 1073,
+              "meter_uncharged": 0.21714285714285714,
+              "meter_uncharged_spent": 695,
+              "oracle_rate": 0.21714285714285714,
+              "oracle_rate_spent": 700,
+              "oracle_cost": 0.27714285714285714,
+              "oracle_cost_spent": 693,
+              "uniform": 0.0,
+              "random_order": 0.12395714285714284,
+              "random_order_pct": [
+                0.09142857142857143,
+                0.15142857142857144
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 343,
+                "break_even_per_problem": 0.98,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.12395714285714284,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.0,
+              "meter_minus_random_bca": -0.11928571428571429,
+              "meter_minus_random_bca_ci": [
+                -0.13357142857142856,
+                -0.09703166691520981
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 3.0,
+              "budget": 1050,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": -2089,
+              "slack_metered": -3162,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 1073,
+              "meter_uncharged": 0.29428571428571426,
+              "meter_uncharged_spent": 1046,
+              "oracle_rate": 0.26,
+              "oracle_rate_spent": 1045,
+              "oracle_cost": 0.3657142857142857,
+              "oracle_cost_spent": 1041,
+              "uniform": 0.0,
+              "random_order": 0.1865,
+              "random_order_pct": [
+                0.15142857142857144,
+                0.22292857142857145
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 456,
+                "break_even_per_problem": 1.302857142857143,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.1865,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.0,
+              "meter_minus_random_bca": -0.17642857142857143,
+              "meter_minus_random_bca_ci": [
+                -0.19464285714285712,
+                -0.14770453083562415
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 4.0,
+              "budget": 1400,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": -1739,
+              "slack_metered": -2812,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.10857142857142857,
+              "meter_spent": 1399,
+              "meter_uncharged": 0.3485714285714286,
+              "meter_uncharged_spent": 1393,
+              "oracle_rate": 0.32857142857142857,
+              "oracle_rate_spent": 1397,
+              "oracle_cost": 0.42,
+              "oracle_cost_spent": 1387,
+              "uniform": 0.0,
+              "random_order": 0.24528571428571433,
+              "random_order_pct": [
+                0.21142857142857144,
+                0.28285714285714286
+              ],
+              "random_order_probed": 0.06055714285714286,
+              "random_order_probed_pct": [
+                0.037071428571428575,
+                0.08285714285714285
+              ],
+              "break_even_probe": {
+                "break_even_total": 617,
+                "break_even_per_problem": 1.762857142857143,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.13671428571428576,
+              "meter_minus_random_probed": 0.04801428571428571,
+              "meter_minus_uniform": 0.10857142857142857,
+              "meter_minus_random_bca": -0.13428571428571429,
+              "meter_minus_random_bca_ci": [
+                -0.17225263450789774,
+                -0.08965496213423185
+              ],
+              "meter_minus_random_probed_bca": 0.0525,
+              "meter_minus_random_probed_bca_ci": [
+                0.026428571428571426,
+                0.07740782610176472
+              ]
+            },
+            {
+              "budget_mult": 6.0,
+              "budget": 2100,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": -1039,
+              "slack_metered": -2112,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.2885714285714286,
+              "meter_spent": 2100,
+              "meter_uncharged": 0.44285714285714284,
+              "meter_uncharged_spent": 2095,
+              "oracle_rate": 0.44571428571428573,
+              "oracle_rate_spent": 2099,
+              "oracle_cost": 0.48857142857142855,
+              "oracle_cost_spent": 2083,
+              "uniform": 0.1,
+              "random_order": 0.36675714285714284,
+              "random_order_pct": [
+                0.3314285714285714,
+                0.40007142857142863
+              ],
+              "random_order_probed": 0.18198571428571428,
+              "random_order_probed_pct": [
+                0.14857142857142858,
+                0.22285714285714286
+              ],
+              "break_even_probe": {
+                "break_even_total": 573,
+                "break_even_per_problem": 1.6371428571428572,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.07818571428571425,
+              "meter_minus_random_probed": 0.10658571428571431,
+              "meter_minus_uniform": 0.18857142857142858,
+              "meter_minus_random_bca": -0.07857142857142857,
+              "meter_minus_random_bca_ci": [
+                -0.12919410427478298,
+                -0.03178571428571425
+              ],
+              "meter_minus_random_probed_bca": 0.11571428571428574,
+              "meter_minus_random_probed_bca_ci": [
+                0.08821428571428569,
+                0.15132970571921936
+              ]
+            },
+            {
+              "budget_mult": 8.0,
+              "budget": 2800,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": -339,
+              "slack_metered": -1412,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.3914285714285714,
+              "meter_spent": 2793,
+              "meter_uncharged": 0.5114285714285715,
+              "meter_uncharged_spent": 2799,
+              "oracle_rate": 0.52,
+              "oracle_rate_spent": 2790,
+              "oracle_cost": 0.5314285714285715,
+              "oracle_cost_spent": 2774,
+              "uniform": 0.23714285714285716,
+              "random_order": 0.48534285714285713,
+              "random_order_pct": [
+                0.46,
+                0.5085714285714286
+              ],
+              "random_order_probed": 0.3018,
+              "random_order_probed_pct": [
+                0.2656428571428572,
+                0.33721428571428574
+              ],
+              "break_even_probe": {
+                "break_even_total": 226,
+                "break_even_per_problem": 0.6457142857142857,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.09391428571428573,
+              "meter_minus_random_probed": 0.08962857142857139,
+              "meter_minus_uniform": 0.15428571428571425,
+              "meter_minus_random_bca": -0.09357142857142858,
+              "meter_minus_random_bca_ci": [
+                -0.13714285714285712,
+                -0.04104043724921395
+              ],
+              "meter_minus_random_probed_bca": 0.09142857142857141,
+              "meter_minus_random_probed_bca_ci": [
+                0.05857142857142859,
+                0.13256251983560355
+              ]
+            },
+            {
+              "budget_mult": 10.0,
+              "budget": 3500,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": 361,
+              "slack_metered": -712,
+              "binding_probe_free": false,
+              "binding_metered": true,
+              "dead_band": true,
+              "meter": 0.4714285714285714,
+              "meter_spent": 3500,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.31142857142857144,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.4227428571428571,
+              "random_order_probed_pct": [
+                0.38857142857142857,
+                0.45721428571428574
+              ],
+              "break_even_probe": {
+                "break_even_total": 361,
+                "break_even_per_problem": 1.0314285714285714,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.0714285714285714,
+              "meter_minus_random_probed": 0.04868571428571433,
+              "meter_minus_uniform": 0.15999999999999998,
+              "meter_minus_random_bca": -0.0714285714285714,
+              "meter_minus_random_bca_ci": [
+                -0.10857142857142857,
+                -0.020000000000000018
+              ],
+              "meter_minus_random_probed_bca": 0.04821428571428571,
+              "meter_minus_random_probed_bca_ci": [
+                0.008691734404445386,
+                0.0953683967864872
+              ]
+            },
+            {
+              "budget_mult": 12.0,
+              "budget": 4200,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": 1061,
+              "slack_metered": -12,
+              "binding_probe_free": false,
+              "binding_metered": true,
+              "dead_band": true,
+              "meter": 0.54,
+              "meter_spent": 4111,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.34285714285714286,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5388857142857143,
+              "random_order_probed_pct": [
+                0.5371428571428571,
+                0.54
+              ],
+              "break_even_probe": {
+                "break_even_total": 1061,
+                "break_even_per_problem": 3.0314285714285716,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": -0.0028571428571427804,
+              "meter_minus_random_probed": 0.0011142857142857343,
+              "meter_minus_uniform": 0.19714285714285718,
+              "meter_minus_random_bca": -0.0028571428571427804,
+              "meter_minus_random_bca_ci": [
+                -0.053632660603041844,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0014285714285714457,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.05242408734827775
+              ]
+            },
+            {
+              "budget_mult": 16.0,
+              "budget": 5600,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": 2461,
+              "slack_metered": 1388,
+              "binding_probe_free": false,
+              "binding_metered": false,
+              "dead_band": false,
+              "meter": 0.5428571428571428,
+              "meter_spent": 4212,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.3742857142857143,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5428571428571428,
+              "random_order_probed_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "break_even_probe": {
+                "break_even_total": 2461,
+                "break_even_per_problem": 7.031428571428571,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": 0.0,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.16857142857142854,
+              "meter_minus_random_bca": 0.0,
+              "meter_minus_random_bca_ci": [
+                0.0,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 24.0,
+              "budget": 8400,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": 5261,
+              "slack_metered": 4188,
+              "binding_probe_free": false,
+              "binding_metered": false,
+              "dead_band": false,
+              "meter": 0.5428571428571428,
+              "meter_spent": 4212,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.44571428571428573,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5428571428571428,
+              "random_order_probed_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "break_even_probe": {
+                "break_even_total": 5261,
+                "break_even_per_problem": 15.031428571428572,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": 0.0,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.09714285714285709,
+              "meter_minus_random_bca": 0.0,
+              "meter_minus_random_bca_ci": [
+                0.0,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 40.0,
+              "budget": 14000,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 1073,
+              "slack_probe_free": 10861,
+              "slack_metered": 9788,
+              "binding_probe_free": false,
+              "binding_metered": false,
+              "dead_band": false,
+              "meter": 0.5428571428571428,
+              "meter_spent": 4212,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.5,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5428571428571428,
+              "random_order_probed_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "break_even_probe": {
+                "break_even_total": 10861,
+                "break_even_per_problem": 31.03142857142857,
+                "actual_total": 1073,
+                "actual_per_problem": 3.065714285714286,
+                "reachable": true
+              },
+              "meter_minus_random": 0.0,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.042857142857142816,
+              "meter_minus_random_bca": 0.0,
+              "meter_minus_random_bca_ci": [
+                0.0,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "n_problems": 350,
+          "probe_depth": 3,
+          "probe_total": 1073,
+          "bill": 3139,
+          "n_solvable": 190,
+          "release_point_probe_free": 8.968571428571428,
+          "release_point_metered": 12.034285714285714,
+          "order_agreement_meter_vs_oracle_cost": 0.2856254220151068
+        },
+        "10": {
+          "grid": [
+            {
+              "budget_mult": 2.0,
+              "budget": 700,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": -2439,
+              "slack_metered": -6260,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.22857142857142856,
+              "meter_uncharged_spent": 700,
+              "oracle_rate": 0.21714285714285714,
+              "oracle_rate_spent": 700,
+              "oracle_cost": 0.27714285714285714,
+              "oracle_cost_spent": 693,
+              "uniform": 0.0,
+              "random_order": 0.12395714285714284,
+              "random_order_pct": [
+                0.09142857142857143,
+                0.15142857142857144
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 405,
+                "break_even_per_problem": 1.1571428571428573,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.12395714285714284,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.0,
+              "meter_minus_random_bca": -0.11928571428571429,
+              "meter_minus_random_bca_ci": [
+                -0.13214285714285715,
+                -0.09575085502007084
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 3.0,
+              "budget": 1050,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": -2089,
+              "slack_metered": -5910,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.2857142857142857,
+              "meter_uncharged_spent": 1048,
+              "oracle_rate": 0.26,
+              "oracle_rate_spent": 1045,
+              "oracle_cost": 0.3657142857142857,
+              "oracle_cost_spent": 1041,
+              "uniform": 0.0,
+              "random_order": 0.1865,
+              "random_order_pct": [
+                0.15142857142857144,
+                0.22292857142857145
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 553,
+                "break_even_per_problem": 1.58,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.1865,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.0,
+              "meter_minus_random_bca": -0.17642857142857143,
+              "meter_minus_random_bca_ci": [
+                -0.195,
+                -0.14335048663477717
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 4.0,
+              "budget": 1400,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": -1739,
+              "slack_metered": -5560,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.35714285714285715,
+              "meter_uncharged_spent": 1395,
+              "oracle_rate": 0.32857142857142857,
+              "oracle_rate_spent": 1397,
+              "oracle_cost": 0.42,
+              "oracle_cost_spent": 1387,
+              "uniform": 0.0,
+              "random_order": 0.24528571428571433,
+              "random_order_pct": [
+                0.21142857142857144,
+                0.28285714285714286
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 613,
+                "break_even_per_problem": 1.7514285714285713,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.24528571428571433,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.0,
+              "meter_minus_random_bca": -0.24285714285714285,
+              "meter_minus_random_bca_ci": [
+                -0.2747126999656042,
+                -0.1957347846513692
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 6.0,
+              "budget": 2100,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": -1039,
+              "slack_metered": -4860,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.4514285714285714,
+              "meter_uncharged_spent": 2090,
+              "oracle_rate": 0.44571428571428573,
+              "oracle_rate_spent": 2099,
+              "oracle_cost": 0.48857142857142855,
+              "oracle_cost_spent": 2083,
+              "uniform": 0.1,
+              "random_order": 0.36675714285714284,
+              "random_order_pct": [
+                0.3314285714285714,
+                0.40007142857142863
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 631,
+                "break_even_per_problem": 1.802857142857143,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.36675714285714284,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": -0.1,
+              "meter_minus_random_bca": -0.36714285714285716,
+              "meter_minus_random_bca_ci": [
+                -0.42399820562963664,
+                -0.3229671782263526
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 8.0,
+              "budget": 2800,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": -339,
+              "slack_metered": -4160,
+              "binding_probe_free": true,
+              "binding_metered": true,
+              "dead_band": false,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.5142857142857142,
+              "meter_uncharged_spent": 2800,
+              "oracle_rate": 0.52,
+              "oracle_rate_spent": 2790,
+              "oracle_cost": 0.5314285714285715,
+              "oracle_cost_spent": 2774,
+              "uniform": 0.23714285714285716,
+              "random_order": 0.48534285714285713,
+              "random_order_pct": [
+                0.46,
+                0.5085714285714286
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 403,
+                "break_even_per_problem": 1.1514285714285715,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.48534285714285713,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": -0.23714285714285716,
+              "meter_minus_random_bca": -0.485,
+              "meter_minus_random_bca_ci": [
+                -0.5457142857142857,
+                -0.41918962595407483
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 10.0,
+              "budget": 3500,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": 361,
+              "slack_metered": -3460,
+              "binding_probe_free": false,
+              "binding_metered": true,
+              "dead_band": true,
+              "meter": 0.0,
+              "meter_spent": 3821,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.31142857142857144,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.0,
+              "random_order_probed_pct": [
+                0.0,
+                0.0
+              ],
+              "break_even_probe": {
+                "break_even_total": 361,
+                "break_even_per_problem": 1.0314285714285714,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.5428571428571428,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": -0.31142857142857144,
+              "meter_minus_random_bca": -0.5428571428571428,
+              "meter_minus_random_bca_ci": [
+                -0.5914285714285714,
+                -0.49142857142857144
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 12.0,
+              "budget": 4200,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": 1061,
+              "slack_metered": -2760,
+              "binding_probe_free": false,
+              "binding_metered": true,
+              "dead_band": true,
+              "meter": 0.15142857142857144,
+              "meter_spent": 4196,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.34285714285714286,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.06944285714285715,
+              "random_order_probed_pct": [
+                0.045642857142857145,
+                0.09428571428571429
+              ],
+              "break_even_probe": {
+                "break_even_total": 1061,
+                "break_even_per_problem": 3.0314285714285716,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.39142857142857135,
+              "meter_minus_random_probed": 0.08198571428571429,
+              "meter_minus_uniform": -0.19142857142857142,
+              "meter_minus_random_bca": -0.39142857142857135,
+              "meter_minus_random_bca_ci": [
+                -0.4485714285714286,
+                -0.33348329381131986
+              ],
+              "meter_minus_random_probed_bca": 0.08571428571428573,
+              "meter_minus_random_probed_bca_ci": [
+                0.0690022826028179,
+                0.11019112424506043
+              ]
+            },
+            {
+              "budget_mult": 16.0,
+              "budget": 5600,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": 2461,
+              "slack_metered": -1360,
+              "binding_probe_free": false,
+              "binding_metered": true,
+              "dead_band": true,
+              "meter": 0.42,
+              "meter_spent": 5600,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.3742857142857143,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.3107857142857143,
+              "random_order_probed_pct": [
+                0.27135714285714285,
+                0.34292857142857147
+              ],
+              "break_even_probe": {
+                "break_even_total": 2461,
+                "break_even_per_problem": 7.031428571428571,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": -0.12285714285714283,
+              "meter_minus_random_probed": 0.10921428571428571,
+              "meter_minus_uniform": 0.04571428571428571,
+              "meter_minus_random_bca": -0.12285714285714283,
+              "meter_minus_random_bca_ci": [
+                -0.18571428571428567,
+                -0.0738067094802766
+              ],
+              "meter_minus_random_probed_bca": 0.11107142857142854,
+              "meter_minus_random_probed_bca_ci": [
+                0.08107142857142857,
+                0.15975315278953436
+              ]
+            },
+            {
+              "budget_mult": 24.0,
+              "budget": 8400,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": 5261,
+              "slack_metered": 1440,
+              "binding_probe_free": false,
+              "binding_metered": false,
+              "dead_band": false,
+              "meter": 0.5428571428571428,
+              "meter_spent": 6960,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.44571428571428573,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5428571428571428,
+              "random_order_probed_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "break_even_probe": {
+                "break_even_total": 5261,
+                "break_even_per_problem": 15.031428571428572,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": 0.0,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.09714285714285709,
+              "meter_minus_random_bca": 0.0,
+              "meter_minus_random_bca_ci": [
+                0.0,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget_mult": 40.0,
+              "budget": 14000,
+              "n": 350,
+              "bill": 3139,
+              "probe_total": 3821,
+              "slack_probe_free": 10861,
+              "slack_metered": 7040,
+              "binding_probe_free": false,
+              "binding_metered": false,
+              "dead_band": false,
+              "meter": 0.5428571428571428,
+              "meter_spent": 6960,
+              "meter_uncharged": 0.5428571428571428,
+              "meter_uncharged_spent": 3139,
+              "oracle_rate": 0.5428571428571428,
+              "oracle_rate_spent": 3139,
+              "oracle_cost": 0.5428571428571428,
+              "oracle_cost_spent": 3139,
+              "uniform": 0.5,
+              "random_order": 0.5428571428571428,
+              "random_order_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "random_order_probed": 0.5428571428571428,
+              "random_order_probed_pct": [
+                0.5428571428571428,
+                0.5428571428571428
+              ],
+              "break_even_probe": {
+                "break_even_total": 10861,
+                "break_even_per_problem": 31.03142857142857,
+                "actual_total": 3821,
+                "actual_per_problem": 10.917142857142856,
+                "reachable": true
+              },
+              "meter_minus_random": 0.0,
+              "meter_minus_random_probed": 0.0,
+              "meter_minus_uniform": 0.042857142857142816,
+              "meter_minus_random_bca": 0.0,
+              "meter_minus_random_bca_ci": [
+                0.0,
+                0.0
+              ],
+              "meter_minus_random_probed_bca": 0.0,
+              "meter_minus_random_probed_bca_ci": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "n_problems": 350,
+          "probe_depth": 10,
+          "probe_total": 3821,
+          "bill": 3139,
+          "n_solvable": 190,
+          "release_point_probe_free": 8.968571428571428,
+          "release_point_metered": 19.885714285714286,
+          "order_agreement_meter_vs_oracle_cost": 0.34455087096920906
+        }
+      }
+    },
+    "dual_spend_to_target": {
+      "all": {
+        "3": {
+          "target_10pct": {
+            "meter": 1381.0,
+            "meter_uncharged": 308.0,
+            "oracle_cost": 205.0,
+            "random_order": {
+              "mean": 574.83,
+              "pct": [
+                435.925,
+                762.1750000000001
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 2100.0,
+            "meter_minus_random": 806.17,
+            "meter_minus_uniform": -719.0,
+            "reachable": true
+          },
+          "target_20pct": {
+            "meter": 1711.0,
+            "meter_uncharged": 638.0,
+            "oracle_cost": 463.0,
+            "random_order": {
+              "mean": 1155.415,
+              "pct": [
+                936.95,
+                1374.5500000000002
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 2800.0,
+            "meter_minus_random": 555.585,
+            "meter_minus_uniform": -1089.0,
+            "reachable": true
+          },
+          "target_30pct": {
+            "meter": 2154.0,
+            "meter_uncharged": 1081.0,
+            "oracle_cost": 769.0,
+            "random_order": {
+              "mean": 1737.06,
+              "pct": [
+                1493.775,
+                1924.05
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 3500.0,
+            "meter_minus_random": 416.94000000000005,
+            "meter_minus_uniform": -1346.0,
+            "reachable": true
+          },
+          "target_40pct": {
+            "meter": 2859.0,
+            "meter_uncharged": 1786.0,
+            "oracle_cost": 1246.0,
+            "random_order": {
+              "mean": 2323.89,
+              "pct": [
+                2123.875,
+                2489.225
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 6300.0,
+            "meter_minus_random": 535.1100000000001,
+            "meter_minus_uniform": -3441.0,
+            "reachable": true
+          }
+        },
+        "10": {
+          "target_10pct": {
+            "meter": 4064.0,
+            "meter_uncharged": 243.0,
+            "oracle_cost": 205.0,
+            "random_order": {
+              "mean": 574.83,
+              "pct": [
+                435.925,
+                762.1750000000001
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 2100.0,
+            "meter_minus_random": 3489.17,
+            "meter_minus_uniform": 1964.0,
+            "reachable": true
+          },
+          "target_20pct": {
+            "meter": 4420.0,
+            "meter_uncharged": 599.0,
+            "oracle_cost": 463.0,
+            "random_order": {
+              "mean": 1155.415,
+              "pct": [
+                936.95,
+                1374.5500000000002
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 2800.0,
+            "meter_minus_random": 3264.585,
+            "meter_minus_uniform": 1620.0,
+            "reachable": true
+          },
+          "target_30pct": {
+            "meter": 4911.0,
+            "meter_uncharged": 1090.0,
+            "oracle_cost": 769.0,
+            "random_order": {
+              "mean": 1737.06,
+              "pct": [
+                1493.775,
+                1924.05
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 3500.0,
+            "meter_minus_random": 3173.94,
+            "meter_minus_uniform": 1411.0,
+            "reachable": true
+          },
+          "target_40pct": {
+            "meter": 5456.0,
+            "meter_uncharged": 1635.0,
+            "oracle_cost": 1246.0,
+            "random_order": {
+              "mean": 2323.89,
+              "pct": [
+                2123.875,
+                2489.225
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 6300.0,
+            "meter_minus_random": 3132.11,
+            "meter_minus_uniform": -844.0,
+            "reachable": true
+          }
+        }
+      },
+      "all_n": 350,
+      "all_max_reachable_frac": 0.5428571428571428,
+      "clean": {
+        "3": {
+          "target_10pct": {
+            "meter": 1381.0,
+            "meter_uncharged": 308.0,
+            "oracle_cost": 205.0,
+            "random_order": {
+              "mean": 574.83,
+              "pct": [
+                435.925,
+                762.1750000000001
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 2100.0,
+            "meter_minus_random": 806.17,
+            "meter_minus_uniform": -719.0,
+            "reachable": true
+          },
+          "target_20pct": {
+            "meter": 1711.0,
+            "meter_uncharged": 638.0,
+            "oracle_cost": 463.0,
+            "random_order": {
+              "mean": 1155.415,
+              "pct": [
+                936.95,
+                1374.5500000000002
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 2800.0,
+            "meter_minus_random": 555.585,
+            "meter_minus_uniform": -1089.0,
+            "reachable": true
+          },
+          "target_30pct": {
+            "meter": 2154.0,
+            "meter_uncharged": 1081.0,
+            "oracle_cost": 769.0,
+            "random_order": {
+              "mean": 1737.06,
+              "pct": [
+                1493.775,
+                1924.05
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 3500.0,
+            "meter_minus_random": 416.94000000000005,
+            "meter_minus_uniform": -1346.0,
+            "reachable": true
+          },
+          "target_40pct": {
+            "meter": 2859.0,
+            "meter_uncharged": 1786.0,
+            "oracle_cost": 1246.0,
+            "random_order": {
+              "mean": 2323.89,
+              "pct": [
+                2123.875,
+                2489.225
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 6300.0,
+            "meter_minus_random": 535.1100000000001,
+            "meter_minus_uniform": -3441.0,
+            "reachable": true
+          }
+        },
+        "10": {
+          "target_10pct": {
+            "meter": 4064.0,
+            "meter_uncharged": 243.0,
+            "oracle_cost": 205.0,
+            "random_order": {
+              "mean": 574.83,
+              "pct": [
+                435.925,
+                762.1750000000001
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 2100.0,
+            "meter_minus_random": 3489.17,
+            "meter_minus_uniform": 1964.0,
+            "reachable": true
+          },
+          "target_20pct": {
+            "meter": 4420.0,
+            "meter_uncharged": 599.0,
+            "oracle_cost": 463.0,
+            "random_order": {
+              "mean": 1155.415,
+              "pct": [
+                936.95,
+                1374.5500000000002
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 2800.0,
+            "meter_minus_random": 3264.585,
+            "meter_minus_uniform": 1620.0,
+            "reachable": true
+          },
+          "target_30pct": {
+            "meter": 4911.0,
+            "meter_uncharged": 1090.0,
+            "oracle_cost": 769.0,
+            "random_order": {
+              "mean": 1737.06,
+              "pct": [
+                1493.775,
+                1924.05
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 3500.0,
+            "meter_minus_random": 3173.94,
+            "meter_minus_uniform": 1411.0,
+            "reachable": true
+          },
+          "target_40pct": {
+            "meter": 5456.0,
+            "meter_uncharged": 1635.0,
+            "oracle_cost": 1246.0,
+            "random_order": {
+              "mean": 2323.89,
+              "pct": [
+                2123.875,
+                2489.225
+              ],
+              "reachable_frac": 1.0
+            },
+            "uniform": 6300.0,
+            "meter_minus_random": 3132.11,
+            "meter_minus_uniform": -844.0,
+            "reachable": true
+          }
+        }
+      },
+      "clean_n": 350,
+      "clean_max_reachable_frac": 0.5428571428571428
+    }
+  },
+  "ci_method": "hand-rolled BCa (bias correction + jackknife acceleration), resampled at the PROBLEM level",
+  "probe_charging": "every arm that probes pays for its probe out of the same budget; the oracles pay nothing and are unattainable",
+  "slack_convention": "two slacks per cell -- probe-free for the arms that do not probe, metered for the arms that do"
+}

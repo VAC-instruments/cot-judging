@@ -1,0 +1,24 @@
+{
+  "built": "2026-12-09T09:21:14Z",
+  "figures": {
+    "figures/adversarial_wasserstein_ball.pdf": "61bf7a8222e109eed3ec595b3e6a27d872542dcbaf76a52911c7b18f0b20451a",
+    "figures/cross_family_scoring.pdf": "b0859e8803ba76d59f91bd611d63529ca283bf7cb6c9c732a3b2ff0efb1b6c69",
+    "figures/delta_sweep_real_chains.pdf": "b894f947e4ea8184b40afc523089d8cfeb81ace70c31d077bfc611fb43e11f54",
+    "figures/dense_reward.pdf": "dea1e767fba875a7bff9e3e8dbeaf2d15eba48f903855c733b9f6887ffd538ea",
+    "figures/dense_reward_finetune.pdf": "40f864b8347a9e746de0e9bfb2dad6c1d28d21df54017e22aea6943b10e72bff",
+    "figures/drift_split_dial.pdf": "22041f0df6a001f4200b6221d712c091e92c3802d67fbcd24921fa2207489e96",
+    "figures/instruments_summary_v2.pdf": "bfbb1cbc56884db976cf6f942f5e49cc5e1227f56579e97f91e8a5de90e6fc0d",
+    "figures/scorer_families_same_chains.pdf": "e62fffed02c9bcaae70343cd47c1111689fd4e944b889ec0f75cd44f8d5405c9",
+    "figures/scorers_certify_abc.pdf": "6977c953e7d3f6c4cba8fddeb49a1c94119b55abe9c177fb74a4c55cd18bcb6f",
+    "figures/stop_rules_pareto_4scorers.pdf": "4b1b201964ba8e87a72d6906135bfedd3c0a130d3744b3610560ea719f0b762f",
+    "figures/synthetic_summary.pdf": "28342210ee17ff46eb910f34baf578714327fb8e4871b21fe8d711886e993706",
+    "figures/two_prm_evidence_transport.pdf": "3614bf920dea25c181af28d7cf6eaadb95e65c53b87481113397fb85ce2e6868"
+  },
+  "pdf_bytes": 988307,
+  "pdf_sha256": "2996dbe141d89d40b43d169a6e85fe27fefa6a0216a824d93864c3117e3b6eb9",
+  "schema": 1,
+  "source": "manuscript",
+  "source_sha256": "68642c9ec4902e2a4bd0ec1bd0b384400e42dd56fb897bbca1cc6326b53d6718",
+  "title": "Judging chains of thought before they end",
+  "version": "v2"
+}

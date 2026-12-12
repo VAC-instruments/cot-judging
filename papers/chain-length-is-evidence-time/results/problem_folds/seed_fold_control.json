@@ -1,0 +1,41 @@
+{
+ "about": "Each stored summary of ../reanalysis/ against the same summary recomputed here with the seed folds, leaf by leaf; a leaf matches when it is equal or within a relative difference of 1e-9.",
+ "passed": true,
+ "summaries": {
+  "calibrate_then_stop": {
+   "leaves": 1264,
+   "exact": 1258,
+   "max_rel_diff": 8.881784197001252e-16,
+   "differ": 0,
+   "missing": 0
+  },
+  "stop_rules_four_scorers_curves": {
+   "leaves": 4054,
+   "exact": 4054,
+   "max_rel_diff": 0.0,
+   "differ": 0,
+   "missing": 0
+  },
+  "stop_rules_four_scorers": {
+   "leaves": 826,
+   "exact": 826,
+   "max_rel_diff": 0.0,
+   "differ": 0,
+   "missing": 0
+  },
+  "two_scorer_analysis": {
+   "leaves": 1383,
+   "exact": 1036,
+   "max_rel_diff": 8.43769498715119e-15,
+   "differ": 0,
+   "missing": 0
+  },
+  "scorer_families_analysis": {
+   "leaves": 1830,
+   "exact": 1319,
+   "max_rel_diff": 8.881784197001252e-15,
+   "differ": 0,
+   "missing": 0
+  }
+ }
+}

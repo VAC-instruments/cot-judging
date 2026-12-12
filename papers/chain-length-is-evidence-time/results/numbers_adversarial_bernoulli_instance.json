@@ -1,0 +1,98 @@
+{
+ "nominal_ratio_stop_inside_the_radius": {
+  "_in": "sec:adversarial",
+  "nominal_ratio_stop_wrong_stop_probability": {
+   "at": "probability",
+   "largest_swept_radius": 0.05310199065102572,
+   "illustration_radius": 0.13943913173478573
+  },
+  "error_bound_of_the_theorem": {
+   "at": "\\delta/(1-\\delta) =",
+   "value": 0.052631578947368474
+  },
+  "radius_where_the_bound_diverges_at_the_smallest_admissible_l": {
+   "at": "K^\\circ/(2L)",
+   "value": 0.0369124773558151
+  },
+  "smallest_admissible_lipschitz_constant": {
+   "at": [
+    "$L =",
+    "\\log(0.65/0.35) ="
+   ],
+   "value": 0.6190392084062235
+  }
+ },
+ "stop_that_keeps_its_guarantee": {
+  "_in": "sec:adversarial",
+  "least_favorable_pair_at_the_illustration_radius": {
+   "at": [
+    "the pair",
+    "\\mathrm{Bern}("
+   ],
+   "correct_class": 0.62,
+   "wrong_class": 0.53
+  },
+  "wrong_stop_probability_under_the_edge_law": {
+   "at": "probability",
+   "value": 0.04592712153691102
+  },
+  "mean_length_under_the_nominal_law": {
+   "at": "mean length",
+   "least_favorable_stop": 108.20768462953512,
+   "nominal_test": 61.29030197405775
+  },
+  "bound_on_the_mean_length": {
+   "at": "that mean",
+   "value": 188.31042525981056
+  },
+  "largest_radius_of_the_proposition": {
+   "at": "\\varepsilon <",
+   "value": 0.07500000000000001
+  }
+ },
+ "walk_of_the_theorem_past_the_detector_radius": {
+  "_in": "sec:adversarial",
+  "at": [
+   "probability",
+   "mean length"
+  ],
+  "smaller_radius": {
+   "wrong_stop_probability": 0.04681057193124467,
+   "mean_length": 272.5819794498042
+  },
+  "larger_radius": {
+   "wrong_stop_probability": 0.049528475501781306,
+   "mean_length": 13012.167559714268
+  }
+ },
+ "two_sided_translation_against_the_bound": {
+  "_in": "sec:adversarial",
+  "share_of_the_loss_at_the_smallest_admissible_l": {
+   "_in": [
+    "sec:adversarial",
+    "sec:eval-adversarial-prm-wasserstein-ball",
+    "sec:synthetic-negatives"
+   ],
+   "at": [
+    "two-sided translation realizes",
+    "worst case realizes"
+   ],
+   "value": 0.9846219688933422
+  },
+  "lipschitz_constant_of_the_run": {
+   "at": "1/(p^\\circ_c(1-p^\\circ_c)) =",
+   "value": 4.395604395604396
+  },
+  "share_of_the_loss_at_the_run_l": {
+   "at": "sec:eval-adversarial-prm-wasserstein-ball",
+   "value": 0.13866570995620792
+  },
+  "exact_mean_over_leading_term_range": {
+   "at": "exact mean length",
+   "value": [
+    0.9387398910445781,
+    0.9512847813396849
+   ]
+  }
+ }
+}

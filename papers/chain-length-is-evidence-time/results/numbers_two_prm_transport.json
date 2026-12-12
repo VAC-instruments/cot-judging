@@ -1,0 +1,198 @@
+{
+ "two_scorers_of_one_family": {
+  "_in": "two-prm-paired-sufficiency",
+  "smaller_scorer_stopping": {
+   "at": "a mean of",
+   "mean_stopping_step": 5.153125,
+   "censored_share": 0.23515625
+  },
+  "larger_scorer_stopping": {
+   "at": "$7$B scorer",
+   "mean_stopping_step": 5.88296875,
+   "censored_share": 0.2865625
+  },
+  "chain_average_rate": {
+   "at": [
+    "chain-average rate",
+    "chain-average rates are"
+   ],
+   "smaller_scorer": 0.8073193182733224,
+   "larger_scorer": 1.0056709216177802
+  },
+  "evidence_per_step": {
+   "at": "evidence per step",
+   "smaller_scorer": 1.0024794476186158,
+   "larger_scorer": 1.1303647084540958
+  },
+  "stopped_prefix_rate": {
+   "at": [
+    "stopped prefix",
+    "the rates are"
+   ],
+   "smaller_scorer": 0.8966929863838985,
+   "larger_scorer": 0.8640220500338603
+  },
+  "late_to_early_evidence_ratio": {
+   "at": "late-to-early evidence ratio",
+   "smaller_scorer": 1.083515549252483,
+   "larger_scorer": 1.5138247305463577
+  },
+  "verdict_accuracy_on_stopped_chains_with_stored_labels": {
+   "at": "verdict accuracies",
+   "smaller_scorer": 0.6631256384065373,
+   "larger_scorer": 0.7395970214629873
+  },
+  "transport_slope_at_chain_average_rate": {
+   "at": [
+    "transport slope",
+    "transport slope is"
+   ],
+   "value": 0.5486506860976383,
+   "interval": [
+    0.47985537019167396,
+    0.6199406301710307
+   ]
+  },
+  "yardsticks_at_chain_average_rate": {
+   "at": "yardstick's",
+   "transport_slope": 0.6862978180881948,
+   "residual_larger_scorer": 0.020363588337432095
+  },
+  "ordering_agreement_at_chain_average_rate": {
+   "at": [
+    "faster-stopping one",
+    "faster-stopping one is"
+   ],
+   "value": 0.732824427480916,
+   "interval": [
+    0.6870229007633588,
+    0.7735368956743003
+   ],
+   "yardstick": 0.7641959487334001
+  },
+  "residual_larger_scorer_at_chain_average_rate": {
+   "at": [
+    "residual effect of the larger scorer",
+    "the larger scorer is"
+   ],
+   "value": 0.1425782056500895,
+   "interval": [
+    0.10622204742084532,
+    0.17966979946132589
+   ]
+  },
+  "excess_chain_length_over_exact_identity": {
+   "at": "yardstick's",
+   "value": 0.1299965925900386
+  },
+  "smaller_scorer_evidence_per_step_across_depths": {
+   "at": "chain depth",
+   "median_over_depths_one_to_twelve": 0.9299254916739497
+  },
+  "larger_scorer_evidence_per_step_by_depth": {
+   "at": [
+    "larger scorer's",
+    "larger scorer's rises from"
+   ],
+   "second_step": 0.7193359550585596,
+   "twelfth_step": 1.2208035355726996
+  },
+  "transport_slope_on_four_step_prefix": {
+   "at": [
+    "transport slope",
+    "transport slope is"
+   ],
+   "value": 0.6045512718148763,
+   "interval": [
+    0.5301278876746894,
+    0.6709333576507758
+   ]
+  },
+  "transport_slope_yardstick_on_four_step_prefix": {
+   "at": "yardstick of",
+   "value": 0.6486020682554772
+  },
+  "ordering_agreement_on_four_step_prefix": {
+   "at": "ordering agreement",
+   "value": 0.7455470737913485,
+   "interval": [
+    0.7012819319067377,
+    0.7862595419847328
+   ],
+   "yardstick": 0.7288534239466373
+  },
+  "residual_larger_scorer_on_four_step_prefix": {
+   "at": "residual scorer effect",
+   "value": 0.05225180954516538,
+   "interval": [
+    0.01568998783684198,
+    0.08801501977440132
+   ],
+   "yardstick": 0.02033135869884399
+  },
+  "opposite_verdicts_where_both_stop": {
+   "at": "opposite sides of the boundary",
+   "value": 0.260319068118511
+  }
+ },
+ "larger_scorer_stops_later": {
+  "_in": [
+   "two-prm-paired-sufficiency",
+   "sec:exp-rate"
+  ],
+  "share_above_one_of_mean_per_problem_ratio": 0.2711133394231937
+ },
+ "rate_that_sets_the_stop": {
+  "_in": "sec:exp-rate",
+  "chain_average_rate": {
+   "at": [
+    "chain-average rate",
+    "chain-average rate is higher,"
+   ],
+   "larger_scorer": 1.0056709216177802,
+   "smaller_scorer": 0.8073193182733224
+  },
+  "residual_larger_scorer_at_chain_average_rate": {
+   "at": [
+    "residual effect of the larger scorer",
+    "on log chain length is"
+   ],
+   "value": 0.1425782056500895,
+   "interval": [
+    0.10622204742084532,
+    0.17966979946132589
+   ],
+   "yardstick": 0.020363588337432095
+  },
+  "residual_larger_scorer_on_four_step_prefix": {
+   "at": [
+    "prefix of four steps",
+    "residual to"
+   ],
+   "value": 0.05225180954516538,
+   "interval": [
+    0.01568998783684198,
+    0.08801501977440132
+   ]
+  }
+ },
+ "transport_slope_interval_at_chain_average_rate": {
+  "_in": "two-prm-paired-sufficiency",
+  "transport_slope_interval_at_chain_average_rate": {
+   "at": "BCa $95\\%$ interval",
+   "lower": 0.47985537019167396,
+   "upper": 0.6199406301710307
+  }
+ },
+ "yardstick_on_synthetic_identity_worlds": {
+  "_in": "two-prm-paired-sufficiency",
+  "largest_gap_between_yardstick_and_own_slope": {
+   "at": [
+    "own slope",
+    "world's own slope"
+   ],
+   "upper_bound": 0.01607425419869501,
+   "upper_bound_two_decimals": 0.02
+  }
+ }
+}

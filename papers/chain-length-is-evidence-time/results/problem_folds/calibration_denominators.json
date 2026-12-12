@@ -1,0 +1,1595 @@
+{
+ "about": "Per reward model and error level, the recalibrated stop's outcomes on the 6,400 chains split by the chain's label, with the recalibration fitted on folds of problems (folds.json). Each rate is a ratio of counts over chains with a 95% BCa interval from 20,000 draws of the problems: the wrong verdicts among the decided chains that cross a boundary (pooled, and per boundary), the probability that a decided chain crosses the boundary of the other label (over all decided chains of its label, censored ones included), the share of decided chains that cross, and the censored chains split by whether the chain was cut at the generation cap. `bounds` contains the two levels the paper's guarantees give: delta for a verdict read from the posterior on the chain's history (the share among crossings), and delta / (1 - delta) for the class-conditional probability of the wrong boundary.",
+ "prm_a": {
+  "0.2": {
+   "delta": 0.2,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 318,
+    "den": 2343,
+    "est": 0.1357234314980794,
+    "ci95": [
+     0.1164964057562049,
+     0.16019535315749442
+    ],
+    "lower_one_sided": 0.119422558571293,
+    "upper_one_sided": 0.15607999598964875
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 197,
+    "den": 1634,
+    "est": 0.12056303549571604,
+    "ci95": [
+     0.09632327828299442,
+     0.1536618842246396
+    ],
+    "lower_one_sided": 0.09993436708768007,
+    "upper_one_sided": 0.14772163552907325
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 121,
+    "den": 709,
+    "est": 0.17066290550070523,
+    "ci95": [
+     0.1396957123098202,
+     0.20917968009317714
+    ],
+    "lower_one_sided": 0.14452507229790407,
+    "upper_one_sided": 0.20243539957197618
+   },
+   "lower_crossing_given_correct": {
+    "num": 121,
+    "den": 3654,
+    "est": 0.0331143951833607,
+    "ci95": [
+     0.026595851529670436,
+     0.042008422040115165
+    ],
+    "lower_one_sided": 0.02754663647147082,
+    "upper_one_sided": 0.04047127700993196
+   },
+   "upper_crossing_given_wrong": {
+    "num": 197,
+    "den": 2617,
+    "est": 0.07527703477264043,
+    "ci95": [
+     0.059931927247242604,
+     0.095469688663274
+    ],
+    "lower_one_sided": 0.06216415037931362,
+    "upper_one_sided": 0.09178743961352658
+   },
+   "upper_crossing_given_correct": {
+    "num": 1437,
+    "den": 3654,
+    "est": 0.39326765188834156,
+    "ci95": [
+     0.3641254430123655,
+     0.4237674149652963
+    ],
+    "lower_one_sided": 0.3688161103559484,
+    "upper_one_sided": 0.41880442280916086
+   },
+   "lower_crossing_given_wrong": {
+    "num": 588,
+    "den": 2617,
+    "est": 0.2246847535345816,
+    "ci95": [
+     0.198014194646643,
+     0.25502226991693605
+    ],
+    "lower_one_sided": 0.20258873326176033,
+    "upper_one_sided": 0.2501801264528679
+   },
+   "crossing_share_of_decided": {
+    "num": 2343,
+    "den": 6271,
+    "est": 0.3736246212725243,
+    "ci95": [
+     0.3530704632098892,
+     0.39482471391753327
+    ],
+    "lower_one_sided": 0.35633925242259146,
+    "upper_one_sided": 0.3915890517834944
+   },
+   "crossing_share_of_correct": {
+    "num": 1558,
+    "den": 3654,
+    "est": 0.42638204707170224,
+    "ci95": [
+     0.3983177296842249,
+     0.45506501191547416
+    ],
+    "lower_one_sided": 0.4025753918432882,
+    "upper_one_sided": 0.4504851846370928
+   },
+   "crossing_share_of_wrong": {
+    "num": 785,
+    "den": 2617,
+    "est": 0.29996178830722203,
+    "ci95": [
+     0.27411150689316677,
+     0.3283737036625618
+    ],
+    "lower_one_sided": 0.2781734700535324,
+    "upper_one_sided": 0.3238060263086687
+   },
+   "censored": {
+    "all_chains": 3963,
+    "all_chains_at_the_cap": 48,
+    "all_chains_at_their_natural_end": 3915,
+    "decided": 3928,
+    "decided_at_the_cap": 13,
+    "decided_at_their_natural_end": 3915,
+    "correct": 2096,
+    "wrong": 1832,
+    "share_of_all_chains": 0.61921875
+   },
+   "crossed_at_the_cap": 111,
+   "bounds": {
+    "history_posterior": 0.2,
+    "class_conditional": 0.25
+   }
+  },
+  "0.1": {
+   "delta": 0.1,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 105,
+    "den": 1088,
+    "est": 0.09650735294117647,
+    "ci95": [
+     0.07603464870067372,
+     0.12651419667638658
+    ],
+    "lower_one_sided": 0.07892323302805074,
+    "upper_one_sided": 0.12094425408358947
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 58,
+    "den": 713,
+    "est": 0.08134642356241234,
+    "ci95": [
+     0.057441253263707574,
+     0.1253230610740851
+    ],
+    "lower_one_sided": 0.060790273556231005,
+    "upper_one_sided": 0.11719740854143047
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 47,
+    "den": 375,
+    "est": 0.12533333333333332,
+    "ci95": [
+     0.09113924050632911,
+     0.17214581631656045
+    ],
+    "lower_one_sided": 0.09595959595959595,
+    "upper_one_sided": 0.16285714285714287
+   },
+   "lower_crossing_given_correct": {
+    "num": 47,
+    "den": 3654,
+    "est": 0.012862616310892173,
+    "ci95": [
+     0.009176825632361843,
+     0.01867107424966819
+    ],
+    "lower_one_sided": 0.00971396111214194,
+    "upper_one_sided": 0.017584520149691817
+   },
+   "upper_crossing_given_wrong": {
+    "num": 58,
+    "den": 2617,
+    "est": 0.02216278181123424,
+    "ci95": [
+     0.015401953418482344,
+     0.03456700780165407
+    ],
+    "lower_one_sided": 0.016333394261799826,
+    "upper_one_sided": 0.03240135951224381
+   },
+   "upper_crossing_given_correct": {
+    "num": 655,
+    "den": 3654,
+    "est": 0.17925561029009304,
+    "ci95": [
+     0.15878962129927823,
+     0.20244880002912263
+    ],
+    "lower_one_sided": 0.1619283771623811,
+    "upper_one_sided": 0.19850238279795948
+   },
+   "lower_crossing_given_wrong": {
+    "num": 328,
+    "den": 2617,
+    "est": 0.12533435231180742,
+    "ci95": [
+     0.10660896931549961,
+     0.14738410637679708
+    ],
+    "lower_one_sided": 0.1095902228872814,
+    "upper_one_sided": 0.14376008710344415
+   },
+   "crossing_share_of_decided": {
+    "num": 1088,
+    "den": 6271,
+    "est": 0.1734970499122947,
+    "ci95": [
+     0.1584719514492353,
+     0.1899800090362131
+    ],
+    "lower_one_sided": 0.1606359119342188,
+    "upper_one_sided": 0.1872204231759048
+   },
+   "crossing_share_of_correct": {
+    "num": 702,
+    "den": 3654,
+    "est": 0.1921182266009852,
+    "ci95": [
+     0.17173268543274134,
+     0.21494628075381975
+    ],
+    "lower_one_sided": 0.1747190944574161,
+    "upper_one_sided": 0.21129967671704028
+   },
+   "crossing_share_of_wrong": {
+    "num": 386,
+    "den": 2617,
+    "est": 0.14749713412304166,
+    "ci95": [
+     0.1287428824273304,
+     0.1694223672638589
+    ],
+    "lower_one_sided": 0.1316192707465244,
+    "upper_one_sided": 0.16608692179604972
+   },
+   "censored": {
+    "all_chains": 5247,
+    "all_chains_at_the_cap": 80,
+    "all_chains_at_their_natural_end": 5167,
+    "decided": 5183,
+    "decided_at_the_cap": 16,
+    "decided_at_their_natural_end": 5167,
+    "correct": 2952,
+    "wrong": 2231,
+    "share_of_all_chains": 0.81984375
+   },
+   "crossed_at_the_cap": 79,
+   "bounds": {
+    "history_posterior": 0.1,
+    "class_conditional": 0.11111111111111112
+   }
+  },
+  "0.05": {
+   "delta": 0.05,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 45,
+    "den": 501,
+    "est": 0.08982035928143713,
+    "ci95": [
+     0.0633147113594041,
+     0.12759114575464384
+    ],
+    "lower_one_sided": 0.06728410110731327,
+    "upper_one_sided": 0.12065439672801637
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 24,
+    "den": 310,
+    "est": 0.07741935483870968,
+    "ci95": [
+     0.04744525547445255,
+     0.12414705289322375
+    ],
+    "lower_one_sided": 0.05157593123209169,
+    "upper_one_sided": 0.11599157032060739
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 21,
+    "den": 191,
+    "est": 0.1099476439790576,
+    "ci95": [
+     0.06469229254074241,
+     0.18232297739098413
+    ],
+    "lower_one_sided": 0.07106598984771574,
+    "upper_one_sided": 0.16786745122122024
+   },
+   "lower_crossing_given_correct": {
+    "num": 21,
+    "den": 3654,
+    "est": 0.005747126436781609,
+    "ci95": [
+     0.003363050013427608,
+     0.010354731819142576
+    ],
+    "lower_one_sided": 0.0036713542709911466,
+    "upper_one_sided": 0.009449244060475162
+   },
+   "upper_crossing_given_wrong": {
+    "num": 24,
+    "den": 2617,
+    "est": 0.009170806266717615,
+    "ci95": [
+     0.005483744614179397,
+     0.014992583569875264
+    ],
+    "lower_one_sided": 0.00597609561752988,
+    "upper_one_sided": 0.013925347727266208
+   },
+   "upper_crossing_given_correct": {
+    "num": 286,
+    "den": 3654,
+    "est": 0.07827038861521621,
+    "ci95": [
+     0.06528184427103871,
+     0.09464650444606405
+    ],
+    "lower_one_sided": 0.06731024241869493,
+    "upper_one_sided": 0.09187759290033141
+   },
+   "lower_crossing_given_wrong": {
+    "num": 170,
+    "den": 2617,
+    "est": 0.0649598777225831,
+    "ci95": [
+     0.052429209703343686,
+     0.08156043977380487
+    ],
+    "lower_one_sided": 0.05433070866141732,
+    "upper_one_sided": 0.07863979107554324
+   },
+   "crossing_share_of_decided": {
+    "num": 501,
+    "den": 6271,
+    "est": 0.07989156434380482,
+    "ci95": [
+     0.06989910730932662,
+     0.09140355710093621
+    ],
+    "lower_one_sided": 0.07141705384901517,
+    "upper_one_sided": 0.08935564458403968
+   },
+   "crossing_share_of_correct": {
+    "num": 307,
+    "den": 3654,
+    "est": 0.08401751505199781,
+    "ci95": [
+     0.07068564976902825,
+     0.10029812664777227
+    ],
+    "lower_one_sided": 0.0727834006516116,
+    "upper_one_sided": 0.09744033568825705
+   },
+   "crossing_share_of_wrong": {
+    "num": 194,
+    "den": 2617,
+    "est": 0.07413068398930073,
+    "ci95": [
+     0.06131819405889114,
+     0.09066409985549963
+    ],
+    "lower_one_sided": 0.06324049717541032,
+    "upper_one_sided": 0.08775936131470684
+   },
+   "censored": {
+    "all_chains": 5850,
+    "all_chains_at_the_cap": 100,
+    "all_chains_at_their_natural_end": 5750,
+    "decided": 5770,
+    "decided_at_the_cap": 20,
+    "decided_at_their_natural_end": 5750,
+    "correct": 3347,
+    "wrong": 2423,
+    "share_of_all_chains": 0.9140625
+   },
+   "crossed_at_the_cap": 59,
+   "bounds": {
+    "history_posterior": 0.05,
+    "class_conditional": 0.052631578947368425
+   }
+  }
+ },
+ "prm_b": {
+  "0.2": {
+   "delta": 0.2,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 329,
+    "den": 2940,
+    "est": 0.11190476190476191,
+    "ci95": [
+     0.09689545490584811,
+     0.13045539356431377
+    ],
+    "lower_one_sided": 0.09926868819009424,
+    "upper_one_sided": 0.1270868824531516
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 210,
+    "den": 1929,
+    "est": 0.1088646967340591,
+    "ci95": [
+     0.08894601542416453,
+     0.13477675896497165
+    ],
+    "lower_one_sided": 0.09198670959176643,
+    "upper_one_sided": 0.13042593395838747
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 119,
+    "den": 1011,
+    "est": 0.11770524233432245,
+    "ci95": [
+     0.09462365591397849,
+     0.14677989787572338
+    ],
+    "lower_one_sided": 0.09791617946016437,
+    "upper_one_sided": 0.14128061193173316
+   },
+   "lower_crossing_given_correct": {
+    "num": 119,
+    "den": 3654,
+    "est": 0.032567049808429116,
+    "ci95": [
+     0.02571152783448197,
+     0.04180790960451977
+    ],
+    "lower_one_sided": 0.026679081652821266,
+    "upper_one_sided": 0.04011272961053292
+   },
+   "upper_crossing_given_wrong": {
+    "num": 210,
+    "den": 2617,
+    "est": 0.08024455483377914,
+    "ci95": [
+     0.06596570709252902,
+     0.09864270905845336
+    ],
+    "lower_one_sided": 0.06816343887197307,
+    "upper_one_sided": 0.0954931521492415
+   },
+   "upper_crossing_given_correct": {
+    "num": 1719,
+    "den": 3654,
+    "est": 0.47044334975369456,
+    "ci95": [
+     0.44310669444462536,
+     0.4974435943839227
+    ],
+    "lower_one_sided": 0.447141900098844,
+    "upper_one_sided": 0.49319210485033244
+   },
+   "lower_crossing_given_wrong": {
+    "num": 892,
+    "den": 2617,
+    "est": 0.3408482995796714,
+    "ci95": [
+     0.3102627916969289,
+     0.373523882885862
+    ],
+    "lower_one_sided": 0.31494200178420717,
+    "upper_one_sided": 0.36849097492865734
+   },
+   "crossing_share_of_decided": {
+    "num": 2940,
+    "den": 6271,
+    "est": 0.46882474884388453,
+    "ci95": [
+     0.4487404701930675,
+     0.48896072089780424
+    ],
+    "lower_one_sided": 0.4518692296446052,
+    "upper_one_sided": 0.485874270016831
+   },
+   "crossing_share_of_correct": {
+    "num": 1838,
+    "den": 3654,
+    "est": 0.5030103995621237,
+    "ci95": [
+     0.4759036144578313,
+     0.5293023392695984
+    ],
+    "lower_one_sided": 0.480200870171925,
+    "upper_one_sided": 0.525115953766472
+   },
+   "crossing_share_of_wrong": {
+    "num": 1102,
+    "den": 2617,
+    "est": 0.4210928544134505,
+    "ci95": [
+     0.3924541131740863,
+     0.45099171796394144
+    ],
+    "lower_one_sided": 0.39688619238038725,
+    "upper_one_sided": 0.4458918225291499
+   },
+   "censored": {
+    "all_chains": 3369,
+    "all_chains_at_the_cap": 46,
+    "all_chains_at_their_natural_end": 3323,
+    "decided": 3331,
+    "decided_at_the_cap": 8,
+    "decided_at_their_natural_end": 3323,
+    "correct": 1816,
+    "wrong": 1515,
+    "share_of_all_chains": 0.52640625
+   },
+   "crossed_at_the_cap": 113,
+   "bounds": {
+    "history_posterior": 0.2,
+    "class_conditional": 0.25
+   }
+  },
+  "0.1": {
+   "delta": 0.1,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 126,
+    "den": 1495,
+    "est": 0.08428093645484949,
+    "ci95": [
+     0.06846652598414468,
+     0.10480655701914975
+    ],
+    "lower_one_sided": 0.07089052814934799,
+    "upper_one_sided": 0.10139165009940358
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 59,
+    "den": 824,
+    "est": 0.07160194174757281,
+    "ci95": [
+     0.0512778216221857,
+     0.10085449758843186
+    ],
+    "lower_one_sided": 0.054282267792521106,
+    "upper_one_sided": 0.09535759096612297
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 67,
+    "den": 671,
+    "est": 0.09985096870342772,
+    "ci95": [
+     0.07516300889849256,
+     0.13633535131781693
+    ],
+    "lower_one_sided": 0.0787950918812186,
+    "upper_one_sided": 0.13012729844413012
+   },
+   "lower_crossing_given_correct": {
+    "num": 67,
+    "den": 3654,
+    "est": 0.01833607006020799,
+    "ci95": [
+     0.013480768628019424,
+     0.026146183568992284
+    ],
+    "lower_one_sided": 0.014176184278636629,
+    "upper_one_sided": 0.02465500310664439
+   },
+   "upper_crossing_given_wrong": {
+    "num": 59,
+    "den": 2617,
+    "est": 0.02254489873901414,
+    "ci95": [
+     0.015967430835234848,
+     0.03199106612062556
+    ],
+    "lower_one_sided": 0.016935401284996213,
+    "upper_one_sided": 0.030293236677674487
+   },
+   "upper_crossing_given_correct": {
+    "num": 765,
+    "den": 3654,
+    "est": 0.20935960591133004,
+    "ci95": [
+     0.19010755097361354,
+     0.2309924690284405
+    ],
+    "lower_one_sided": 0.19313738846297976,
+    "upper_one_sided": 0.22726006438653248
+   },
+   "lower_crossing_given_wrong": {
+    "num": 604,
+    "den": 2617,
+    "est": 0.23079862437905999,
+    "ci95": [
+     0.20492374531850285,
+     0.2604829187138671
+    ],
+    "lower_one_sided": 0.20896504440746788,
+    "upper_one_sided": 0.2552965795942386
+   },
+   "crossing_share_of_decided": {
+    "num": 1495,
+    "den": 6271,
+    "est": 0.23839897942911817,
+    "ci95": [
+     0.22144343878426814,
+     0.25692359265059933
+    ],
+    "lower_one_sided": 0.22411077426817352,
+    "upper_one_sided": 0.25410267598448927
+   },
+   "crossing_share_of_correct": {
+    "num": 832,
+    "den": 3654,
+    "est": 0.22769567597153803,
+    "ci95": [
+     0.2074951777349132,
+     0.25021545532892847
+    ],
+    "lower_one_sided": 0.21067513812932948,
+    "upper_one_sided": 0.24624373956594323
+   },
+   "crossing_share_of_wrong": {
+    "num": 663,
+    "den": 2617,
+    "est": 0.2533435231180741,
+    "ci95": [
+     0.2279611650485437,
+     0.2827605456211393
+    ],
+    "lower_one_sided": 0.23177569676281745,
+    "upper_one_sided": 0.2775390642167203
+   },
+   "censored": {
+    "all_chains": 4837,
+    "all_chains_at_the_cap": 75,
+    "all_chains_at_their_natural_end": 4762,
+    "decided": 4776,
+    "decided_at_the_cap": 14,
+    "decided_at_their_natural_end": 4762,
+    "correct": 2822,
+    "wrong": 1954,
+    "share_of_all_chains": 0.75578125
+   },
+   "crossed_at_the_cap": 84,
+   "bounds": {
+    "history_posterior": 0.1,
+    "class_conditional": 0.11111111111111112
+   }
+  },
+  "0.05": {
+   "delta": 0.05,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 57,
+    "den": 855,
+    "est": 0.06666666666666667,
+    "ci95": [
+     0.04988399071925754,
+     0.0901325072844909
+    ],
+    "lower_one_sided": 0.052310910325066615,
+    "upper_one_sided": 0.08590412963799221
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 24,
+    "den": 410,
+    "est": 0.05853658536585366,
+    "ci95": [
+     0.03759398496240601,
+     0.08747044917257683
+    ],
+    "lower_one_sided": 0.040565460990352534,
+    "upper_one_sided": 0.08258266164036565
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 33,
+    "den": 445,
+    "est": 0.07415730337078652,
+    "ci95": [
+     0.04976303317535545,
+     0.11466779135400054
+    ],
+    "lower_one_sided": 0.052980132450331126,
+    "upper_one_sided": 0.10714285714285714
+   },
+   "lower_crossing_given_correct": {
+    "num": 33,
+    "den": 3654,
+    "est": 0.0090311986863711,
+    "ci95": [
+     0.005936646292029107,
+     0.014527186706435158
+    ],
+    "lower_one_sided": 0.006323847030918238,
+    "upper_one_sided": 0.013436046797662547
+   },
+   "upper_crossing_given_wrong": {
+    "num": 24,
+    "den": 2617,
+    "est": 0.009170806266717615,
+    "ci95": [
+     0.00577094925633817,
+     0.01391462750153176
+    ],
+    "lower_one_sided": 0.006280315781412066,
+    "upper_one_sided": 0.013100200044999165
+   },
+   "upper_crossing_given_correct": {
+    "num": 386,
+    "den": 3654,
+    "est": 0.1056376573617953,
+    "ci95": [
+     0.09280163458215793,
+     0.12070560577027999
+    ],
+    "lower_one_sided": 0.09471088689317025,
+    "upper_one_sided": 0.11804879923969298
+   },
+   "lower_crossing_given_wrong": {
+    "num": 412,
+    "den": 2617,
+    "est": 0.15743217424531908,
+    "ci95": [
+     0.13595089568342864,
+     0.1833212087811202
+    ],
+    "lower_one_sided": 0.13930048426751945,
+    "upper_one_sided": 0.17885601700676484
+   },
+   "crossing_share_of_decided": {
+    "num": 855,
+    "den": 6271,
+    "est": 0.1363418912454154,
+    "ci95": [
+     0.12339598537803514,
+     0.15067813754341516
+    ],
+    "lower_one_sided": 0.12550590030963035,
+    "upper_one_sided": 0.14817727259232175
+   },
+   "crossing_share_of_correct": {
+    "num": 419,
+    "den": 3654,
+    "est": 0.11466885604816639,
+    "ci95": [
+     0.10142933608858845,
+     0.12994795886350394
+    ],
+    "lower_one_sided": 0.10328952754173269,
+    "upper_one_sided": 0.1273283380241354
+   },
+   "crossing_share_of_wrong": {
+    "num": 436,
+    "den": 2617,
+    "est": 0.16660298051203667,
+    "ci95": [
+     0.14513677811550152,
+     0.19198689454042211
+    ],
+    "lower_one_sided": 0.14835130961933507,
+    "upper_one_sided": 0.18774839274357719
+   },
+   "censored": {
+    "all_chains": 5489,
+    "all_chains_at_the_cap": 92,
+    "all_chains_at_their_natural_end": 5397,
+    "decided": 5416,
+    "decided_at_the_cap": 19,
+    "decided_at_their_natural_end": 5397,
+    "correct": 3235,
+    "wrong": 2181,
+    "share_of_all_chains": 0.85765625
+   },
+   "crossed_at_the_cap": 67,
+   "bounds": {
+    "history_posterior": 0.05,
+    "class_conditional": 0.052631578947368425
+   }
+  }
+ },
+ "qwen_prm": {
+  "0.2": {
+   "delta": 0.2,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 413,
+    "den": 3368,
+    "est": 0.12262470308788599,
+    "ci95": [
+     0.10749930774259171,
+     0.14089873034195535
+    ],
+    "lower_one_sided": 0.10973196159009899,
+    "upper_one_sided": 0.13788269419614324
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 277,
+    "den": 2139,
+    "est": 0.1294997662459093,
+    "ci95": [
+     0.1079662998423519,
+     0.15615945119000463
+    ],
+    "lower_one_sided": 0.1109076118599511,
+    "upper_one_sided": 0.15160842666056773
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 136,
+    "den": 1229,
+    "est": 0.11065907241659886,
+    "ci95": [
+     0.0906491568802719,
+     0.13424866029653487
+    ],
+    "lower_one_sided": 0.09367296631059983,
+    "upper_one_sided": 0.13033071701276297
+   },
+   "lower_crossing_given_correct": {
+    "num": 136,
+    "den": 3654,
+    "est": 0.037219485495347565,
+    "ci95": [
+     0.029625718860650577,
+     0.04689526788580957
+    ],
+    "lower_one_sided": 0.030811942533135087,
+    "upper_one_sided": 0.04516003964194041
+   },
+   "upper_crossing_given_wrong": {
+    "num": 277,
+    "den": 2617,
+    "est": 0.10584638899503249,
+    "ci95": [
+     0.08908152115942623,
+     0.12621234061189482
+    ],
+    "lower_one_sided": 0.09175224032589854,
+    "upper_one_sided": 0.12285287528005974
+   },
+   "upper_crossing_given_correct": {
+    "num": 1862,
+    "den": 3654,
+    "est": 0.5095785440613027,
+    "ci95": [
+     0.4822496646542937,
+     0.53655115196252
+    ],
+    "lower_one_sided": 0.48661693253701127,
+    "upper_one_sided": 0.532273556182334
+   },
+   "lower_crossing_given_wrong": {
+    "num": 1093,
+    "den": 2617,
+    "est": 0.4176538020634314,
+    "ci95": [
+     0.3858149317935294,
+     0.44986633525000014
+    ],
+    "lower_one_sided": 0.3909522906591515,
+    "upper_one_sided": 0.44482210975795106
+   },
+   "crossing_share_of_decided": {
+    "num": 3368,
+    "den": 6271,
+    "est": 0.5370754265667358,
+    "ci95": [
+     0.5171894667443591,
+     0.5571322872123378
+    ],
+    "lower_one_sided": 0.5202676528417144,
+    "upper_one_sided": 0.55405187508307
+   },
+   "crossing_share_of_correct": {
+    "num": 1998,
+    "den": 3654,
+    "est": 0.5467980295566502,
+    "ci95": [
+     0.5209334025996665,
+     0.5716850437082858
+    ],
+    "lower_one_sided": 0.5252482075027245,
+    "upper_one_sided": 0.5679409917404002
+   },
+   "crossing_share_of_wrong": {
+    "num": 1370,
+    "den": 2617,
+    "est": 0.5235001910584639,
+    "ci95": [
+     0.4948943713801896,
+     0.5528909111736197
+    ],
+    "lower_one_sided": 0.4994043616059976,
+    "upper_one_sided": 0.5477691097956321
+   },
+   "censored": {
+    "all_chains": 2924,
+    "all_chains_at_the_cap": 27,
+    "all_chains_at_their_natural_end": 2897,
+    "decided": 2903,
+    "decided_at_the_cap": 6,
+    "decided_at_their_natural_end": 2897,
+    "correct": 1656,
+    "wrong": 1247,
+    "share_of_all_chains": 0.456875
+   },
+   "crossed_at_the_cap": 132,
+   "bounds": {
+    "history_posterior": 0.2,
+    "class_conditional": 0.25
+   }
+  },
+  "0.1": {
+   "delta": 0.1,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 141,
+    "den": 1842,
+    "est": 0.07654723127035831,
+    "ci95": [
+     0.06290673493399596,
+     0.09369609842147064
+    ],
+    "lower_one_sided": 0.06501034912138694,
+    "upper_one_sided": 0.09085771479881496
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 80,
+    "den": 1086,
+    "est": 0.07366482504604052,
+    "ci95": [
+     0.05581395348837209,
+     0.0993736847114868
+    ],
+    "lower_one_sided": 0.058394160583941604,
+    "upper_one_sided": 0.09491910496252379
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 61,
+    "den": 756,
+    "est": 0.08068783068783068,
+    "ci95": [
+     0.06075242303861224,
+     0.10562687776193057
+    ],
+    "lower_one_sided": 0.06367041198501873,
+    "upper_one_sided": 0.10113147935185661
+   },
+   "lower_crossing_given_correct": {
+    "num": 61,
+    "den": 3654,
+    "est": 0.016694033935413247,
+    "ci95": [
+     0.012269089300527905,
+     0.02259230634064146
+    ],
+    "lower_one_sided": 0.012917115177610334,
+    "upper_one_sided": 0.021522656157422257
+   },
+   "upper_crossing_given_wrong": {
+    "num": 80,
+    "den": 2617,
+    "est": 0.030569354222392053,
+    "ci95": [
+     0.022988505747126436,
+     0.041279318915475226
+    ],
+    "lower_one_sided": 0.02416791780705063,
+    "upper_one_sided": 0.03951108643275161
+   },
+   "upper_crossing_given_correct": {
+    "num": 1006,
+    "den": 3654,
+    "est": 0.2753147235905857,
+    "ci95": [
+     0.25199154980171046,
+     0.3011609017087799
+    ],
+    "lower_one_sided": 0.2554351147708659,
+    "upper_one_sided": 0.2969033929381157
+   },
+   "lower_crossing_given_wrong": {
+    "num": 695,
+    "den": 2617,
+    "est": 0.26557126480703097,
+    "ci95": [
+     0.2387016030224702,
+     0.29450746474670064
+    ],
+    "lower_one_sided": 0.24301978323443713,
+    "upper_one_sided": 0.2896628707324317
+   },
+   "crossing_share_of_decided": {
+    "num": 1842,
+    "den": 6271,
+    "est": 0.2937330569287195,
+    "ci95": [
+     0.2753126978212796,
+     0.31352602330861695
+    ],
+    "lower_one_sided": 0.27827844342699815,
+    "upper_one_sided": 0.31032540805083025
+   },
+   "crossing_share_of_correct": {
+    "num": 1067,
+    "den": 3654,
+    "est": 0.2920087575259989,
+    "ci95": [
+     0.26853660074373775,
+     0.31733366774861194
+    ],
+    "lower_one_sided": 0.27217054643909017,
+    "upper_one_sided": 0.3135469815338664
+   },
+   "crossing_share_of_wrong": {
+    "num": 775,
+    "den": 2617,
+    "est": 0.296140619029423,
+    "ci95": [
+     0.2701102762802501,
+     0.32420951704935036
+    ],
+    "lower_one_sided": 0.27423166521393433,
+    "upper_one_sided": 0.31984869057681636
+   },
+   "censored": {
+    "all_chains": 4469,
+    "all_chains_at_the_cap": 54,
+    "all_chains_at_their_natural_end": 4415,
+    "decided": 4429,
+    "decided_at_the_cap": 14,
+    "decided_at_their_natural_end": 4415,
+    "correct": 2587,
+    "wrong": 1842,
+    "share_of_all_chains": 0.69828125
+   },
+   "crossed_at_the_cap": 105,
+   "bounds": {
+    "history_posterior": 0.1,
+    "class_conditional": 0.11111111111111112
+   }
+  },
+  "0.05": {
+   "delta": 0.05,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 57,
+    "den": 967,
+    "est": 0.05894519131334023,
+    "ci95": [
+     0.04355309125624964,
+     0.0816563729927731
+    ],
+    "lower_one_sided": 0.045707238540542566,
+    "upper_one_sided": 0.07765315443401703
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 27,
+    "den": 515,
+    "est": 0.05242718446601942,
+    "ci95": [
+     0.032520325203252036,
+     0.09163834656860889
+    ],
+    "lower_one_sided": 0.03512396694214876,
+    "upper_one_sided": 0.0839400451225747
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 30,
+    "den": 452,
+    "est": 0.06637168141592921,
+    "ci95": [
+     0.044444444444444446,
+     0.09476083252331167
+    ],
+    "lower_one_sided": 0.04771770675990585,
+    "upper_one_sided": 0.08977035490605428
+   },
+   "lower_crossing_given_correct": {
+    "num": 30,
+    "den": 3654,
+    "est": 0.008210180623973728,
+    "ci95": [
+     0.005432154465944636,
+     0.012081514622953232
+    ],
+    "lower_one_sided": 0.005828476269775187,
+    "upper_one_sided": 0.011425076700356496
+   },
+   "upper_crossing_given_wrong": {
+    "num": 27,
+    "den": 2617,
+    "est": 0.010317157050057318,
+    "ci95": [
+     0.006314587890393889,
+     0.018132716049382717
+    ],
+    "lower_one_sided": 0.006836047307054567,
+    "upper_one_sided": 0.016611989512171806
+   },
+   "upper_crossing_given_correct": {
+    "num": 488,
+    "den": 3654,
+    "est": 0.13355227148330598,
+    "ci95": [
+     0.1167368234189464,
+     0.15336514873536647
+    ],
+    "lower_one_sided": 0.11935233673716632,
+    "upper_one_sided": 0.1502925255711625
+   },
+   "lower_crossing_given_wrong": {
+    "num": 422,
+    "den": 2617,
+    "est": 0.16125334352311807,
+    "ci95": [
+     0.140073006716724,
+     0.18652446286292845
+    ],
+    "lower_one_sided": 0.14337270096044544,
+    "upper_one_sided": 0.18218086213049442
+   },
+   "crossing_share_of_decided": {
+    "num": 967,
+    "den": 6271,
+    "est": 0.15420188167756338,
+    "ci95": [
+     0.1402779393542364,
+     0.17012329061006548
+    ],
+    "lower_one_sided": 0.14224605220012376,
+    "upper_one_sided": 0.16757177423921074
+   },
+   "crossing_share_of_correct": {
+    "num": 518,
+    "den": 3654,
+    "est": 0.1417624521072797,
+    "ci95": [
+     0.12474433747812602,
+     0.16172254182510173
+    ],
+    "lower_one_sided": 0.12728960183871577,
+    "upper_one_sided": 0.15853489934814702
+   },
+   "crossing_share_of_wrong": {
+    "num": 449,
+    "den": 2617,
+    "est": 0.17157050057317538,
+    "ci95": [
+     0.15042347677216725,
+     0.19649210340448375
+    ],
+    "lower_one_sided": 0.15370009384828354,
+    "upper_one_sided": 0.19225034784003409
+   },
+   "censored": {
+    "all_chains": 5359,
+    "all_chains_at_the_cap": 75,
+    "all_chains_at_their_natural_end": 5284,
+    "decided": 5304,
+    "decided_at_the_cap": 20,
+    "decided_at_their_natural_end": 5284,
+    "correct": 3136,
+    "wrong": 2168,
+    "share_of_all_chains": 0.83734375
+   },
+   "crossed_at_the_cap": 84,
+   "bounds": {
+    "history_posterior": 0.05,
+    "class_conditional": 0.052631578947368425
+   }
+  }
+ },
+ "shepherd": {
+  "0.2": {
+   "delta": 0.2,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 310,
+    "den": 2566,
+    "est": 0.12081060015588464,
+    "ci95": [
+     0.10108135737364862,
+     0.14498652858688751
+    ],
+    "lower_one_sided": 0.10413441924744611,
+    "upper_one_sided": 0.14080600670826043
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 210,
+    "den": 1942,
+    "est": 0.10813594232749743,
+    "ci95": [
+     0.08524959776897491,
+     0.1383589156508941
+    ],
+    "lower_one_sided": 0.08874256919785202,
+    "upper_one_sided": 0.13280290668272457
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 100,
+    "den": 624,
+    "est": 0.16025641025641027,
+    "ci95": [
+     0.12477779738214502,
+     0.2026359143327842
+    ],
+    "lower_one_sided": 0.1301481920593184,
+    "upper_one_sided": 0.19547917170749585
+   },
+   "lower_crossing_given_correct": {
+    "num": 100,
+    "den": 3654,
+    "est": 0.02736726874657909,
+    "ci95": [
+     0.020794900038124283,
+     0.03556975934863494
+    ],
+    "lower_one_sided": 0.021780103337052964,
+    "upper_one_sided": 0.03420467185761958
+   },
+   "upper_crossing_given_wrong": {
+    "num": 210,
+    "den": 2617,
+    "est": 0.08024455483377914,
+    "ci95": [
+     0.06328631819259632,
+     0.10272566171115875
+    ],
+    "lower_one_sided": 0.06583530651956593,
+    "upper_one_sided": 0.09878840159617591
+   },
+   "upper_crossing_given_correct": {
+    "num": 1732,
+    "den": 3654,
+    "est": 0.47400109469074986,
+    "ci95": [
+     0.4400344995336551,
+     0.5084644628897453
+    ],
+    "lower_one_sided": 0.4457104987488781,
+    "upper_one_sided": 0.5028514989189338
+   },
+   "lower_crossing_given_wrong": {
+    "num": 524,
+    "den": 2617,
+    "est": 0.20022927015666794,
+    "ci95": [
+     0.1730016129924965,
+     0.2321856653810345
+    ],
+    "lower_one_sided": 0.1773488620649287,
+    "upper_one_sided": 0.22670773548412754
+   },
+   "crossing_share_of_decided": {
+    "num": 2566,
+    "den": 6271,
+    "est": 0.40918513793653327,
+    "ci95": [
+     0.3849998101414339,
+     0.4346495977774897
+    ],
+    "lower_one_sided": 0.38870326278231665,
+    "upper_one_sided": 0.43071281340993894
+   },
+   "crossing_share_of_correct": {
+    "num": 1832,
+    "den": 3654,
+    "est": 0.5013683634373289,
+    "ci95": [
+     0.4694254996281941,
+     0.5334488717532505
+    ],
+    "lower_one_sided": 0.4749777805598907,
+    "upper_one_sided": 0.5284086520861363
+   },
+   "crossing_share_of_wrong": {
+    "num": 734,
+    "den": 2617,
+    "est": 0.2804738249904471,
+    "ci95": [
+     0.25282163055435547,
+     0.31086080288422185
+    ],
+    "lower_one_sided": 0.25707988832078,
+    "upper_one_sided": 0.3059332338333767
+   },
+   "censored": {
+    "all_chains": 3753,
+    "all_chains_at_the_cap": 57,
+    "all_chains_at_their_natural_end": 3696,
+    "decided": 3705,
+    "decided_at_the_cap": 9,
+    "decided_at_their_natural_end": 3696,
+    "correct": 1822,
+    "wrong": 1883,
+    "share_of_all_chains": 0.58640625
+   },
+   "crossed_at_the_cap": 102,
+   "bounds": {
+    "history_posterior": 0.2,
+    "class_conditional": 0.25
+   }
+  },
+  "0.1": {
+   "delta": 0.1,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 104,
+    "den": 1286,
+    "est": 0.08087091757387248,
+    "ci95": [
+     0.0623480296787034,
+     0.105277887213753
+    ],
+    "lower_one_sided": 0.06502196236415111,
+    "upper_one_sided": 0.10102054977286147
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 69,
+    "den": 1013,
+    "est": 0.06811451135241856,
+    "ci95": [
+     0.048048029161914585,
+     0.09694835685709835
+    ],
+    "lower_one_sided": 0.05103150293940728,
+    "upper_one_sided": 0.09177802684129399
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 35,
+    "den": 273,
+    "est": 0.1282051282051282,
+    "ci95": [
+     0.0865145837977766,
+     0.18101178664768225
+    ],
+    "lower_one_sided": 0.0931899641577061,
+    "upper_one_sided": 0.17142857142857143
+   },
+   "lower_crossing_given_correct": {
+    "num": 35,
+    "den": 3654,
+    "est": 0.009578544061302681,
+    "ci95": [
+     0.006400559508016802,
+     0.013877080727316346
+    ],
+    "lower_one_sided": 0.006838506049447659,
+    "upper_one_sided": 0.013096862210095497
+   },
+   "upper_crossing_given_wrong": {
+    "num": 69,
+    "den": 2617,
+    "est": 0.026366068016813144,
+    "ci95": [
+     0.018405751384620674,
+     0.03835796360126072
+    ],
+    "lower_one_sided": 0.01956372977510038,
+    "upper_one_sided": 0.03605266379576528
+   },
+   "upper_crossing_given_correct": {
+    "num": 944,
+    "den": 3654,
+    "est": 0.2583470169677066,
+    "ci95": [
+     0.22912409103359296,
+     0.2911403920154722
+    ],
+    "lower_one_sided": 0.23361840428937566,
+    "upper_one_sided": 0.2858262910515911
+   },
+   "lower_crossing_given_wrong": {
+    "num": 238,
+    "den": 2617,
+    "est": 0.09094382881161635,
+    "ci95": [
+     0.07393105495387774,
+     0.11200257142281787
+    ],
+    "lower_one_sided": 0.0764853968005961,
+    "upper_one_sided": 0.1083693644187765
+   },
+   "crossing_share_of_decided": {
+    "num": 1286,
+    "den": 6271,
+    "est": 0.20507096156912774,
+    "ci95": [
+     0.18480666651142094,
+     0.22745348259352427
+    ],
+    "lower_one_sided": 0.1879926964787137,
+    "upper_one_sided": 0.22357168901222516
+   },
+   "crossing_share_of_correct": {
+    "num": 979,
+    "den": 3654,
+    "est": 0.26792556102900933,
+    "ci95": [
+     0.23919396894295264,
+     0.30004971260034646
+    ],
+    "lower_one_sided": 0.24360412586925018,
+    "upper_one_sided": 0.29482090136264716
+   },
+   "crossing_share_of_wrong": {
+    "num": 307,
+    "den": 2617,
+    "est": 0.1173098968284295,
+    "ci95": [
+     0.09904368057716703,
+     0.13867588483211593
+    ],
+    "lower_one_sided": 0.10197804711116207,
+    "upper_one_sided": 0.13497151195937276
+   },
+   "censored": {
+    "all_chains": 5058,
+    "all_chains_at_the_cap": 89,
+    "all_chains_at_their_natural_end": 4969,
+    "decided": 4985,
+    "decided_at_the_cap": 16,
+    "decided_at_their_natural_end": 4969,
+    "correct": 2675,
+    "wrong": 2310,
+    "share_of_all_chains": 0.7903125
+   },
+   "crossed_at_the_cap": 70,
+   "bounds": {
+    "history_posterior": 0.1,
+    "class_conditional": 0.11111111111111112
+   }
+  },
+  "0.05": {
+   "delta": 0.05,
+   "n_decided": 6271,
+   "n_correct": 3654,
+   "n_wrong": 2617,
+   "wrong_boundary_share_of_crossings": {
+    "num": 36,
+    "den": 586,
+    "est": 0.06143344709897611,
+    "ci95": [
+     0.04100946372239748,
+     0.08957952468007313
+    ],
+    "lower_one_sided": 0.043697478991596636,
+    "upper_one_sided": 0.08452276773125701
+   },
+   "wrong_share_of_upper_crossings": {
+    "num": 26,
+    "den": 449,
+    "est": 0.05790645879732739,
+    "ci95": [
+     0.03482587064676617,
+     0.09238434998474714
+    ],
+    "lower_one_sided": 0.03794642857142857,
+    "upper_one_sided": 0.0856413124736744
+   },
+   "wrong_share_of_lower_crossings": {
+    "num": 10,
+    "den": 137,
+    "est": 0.072992700729927,
+    "ci95": [
+     0.03355704697986577,
+     0.13740458015267176
+    ],
+    "lower_one_sided": 0.0390625,
+    "upper_one_sided": 0.125
+   },
+   "lower_crossing_given_correct": {
+    "num": 10,
+    "den": 3654,
+    "est": 0.002736726874657909,
+    "ci95": [
+     0.0013368391968123386,
+     0.005286753614838741
+    ],
+    "lower_one_sided": 0.0014551907599915411,
+    "upper_one_sided": 0.004766462840093946
+   },
+   "upper_crossing_given_wrong": {
+    "num": 26,
+    "den": 2617,
+    "est": 0.009935040122277417,
+    "ci95": [
+     0.005932517612161661,
+     0.016099431728355294
+    ],
+    "lower_one_sided": 0.006473724295506474,
+    "upper_one_sided": 0.014942200531518741
+   },
+   "upper_crossing_given_correct": {
+    "num": 423,
+    "den": 3654,
+    "est": 0.11576354679802955,
+    "ci95": [
+     0.09676953145402493,
+     0.13871347461921638
+    ],
+    "lower_one_sided": 0.0996272203294595,
+    "upper_one_sided": 0.13475315082015063
+   },
+   "lower_crossing_given_wrong": {
+    "num": 127,
+    "den": 2617,
+    "est": 0.04852884982804738,
+    "ci95": [
+     0.037136079963301254,
+     0.0641269571847879
+    ],
+    "lower_one_sided": 0.03883136094674556,
+    "upper_one_sided": 0.06161900104295569
+   },
+   "crossing_share_of_decided": {
+    "num": 586,
+    "den": 6271,
+    "est": 0.09344602136820283,
+    "ci95": [
+     0.08039989267942528,
+     0.1082529222683812
+    ],
+    "lower_one_sided": 0.0824347728999559,
+    "upper_one_sided": 0.10591603053435114
+   },
+   "crossing_share_of_correct": {
+    "num": 433,
+    "den": 3654,
+    "est": 0.11850027367268746,
+    "ci95": [
+     0.09953270642936898,
+     0.14122020912330727
+    ],
+    "lower_one_sided": 0.10243082482102507,
+    "upper_one_sided": 0.1375243665538932
+   },
+   "crossing_share_of_wrong": {
+    "num": 153,
+    "den": 2617,
+    "est": 0.058463889950324796,
+    "ci95": [
+     0.04650010674326211,
+     0.07434881867699832
+    ],
+    "lower_one_sided": 0.048393178553447734,
+    "upper_one_sided": 0.07164376561975204
+   },
+   "censored": {
+    "all_chains": 5777,
+    "all_chains_at_the_cap": 114,
+    "all_chains_at_their_natural_end": 5663,
+    "decided": 5685,
+    "decided_at_the_cap": 22,
+    "decided_at_their_natural_end": 5663,
+    "correct": 3221,
+    "wrong": 2464,
+    "share_of_all_chains": 0.90265625
+   },
+   "crossed_at_the_cap": 45,
+   "bounds": {
+    "history_posterior": 0.05,
+    "class_conditional": 0.052631578947368425
+   }
+  }
+ }
+}

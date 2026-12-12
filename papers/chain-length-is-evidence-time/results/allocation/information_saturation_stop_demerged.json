@@ -1,0 +1,1181 @@
+{
+  "n_cells": 3,
+  "grid_rows": [
+    {
+      "stratum": "all",
+      "n_eval_problems": 175,
+      "match_budget": 8,
+      "best_of_n_feasible_budget": 28,
+      "solved_infosat_at_match": 0.5885714285714285,
+      "solved_fixed_at_match": 0.5428571428571428,
+      "solved_infosat_at_bon_budget": 0.6285714285714286,
+      "solved_best_of_n_at_bon_budget": 0.5428571428571428,
+      "delta_infosat_minus_fixed": 0.04571428571428571,
+      "delta_infosat_minus_fixed_ci": [
+        0.017142857142857126,
+        0.07999999999999996
+      ],
+      "delta_infosat_minus_best_of_n": 0.08571428571428574,
+      "delta_infosat_minus_best_of_n_ci": [
+        0.039999999999999925,
+        0.13142857142857145
+      ],
+      "infosat_token_saving_vs_fixed_frac": -0.01476301476301467
+    },
+    {
+      "stratum": "gsm8k",
+      "n_eval_problems": 125,
+      "match_budget": 8,
+      "best_of_n_feasible_budget": 20,
+      "solved_infosat_at_match": 0.704,
+      "solved_fixed_at_match": 0.648,
+      "solved_infosat_at_bon_budget": 0.712,
+      "solved_best_of_n_at_bon_budget": 0.648,
+      "delta_infosat_minus_fixed": 0.05599999999999994,
+      "delta_infosat_minus_fixed_ci": [
+        0.015999999999999903,
+        0.10399999999999998
+      ],
+      "delta_infosat_minus_best_of_n": 0.06399999999999995,
+      "delta_infosat_minus_best_of_n_ci": [
+        0.01600000000000001,
+        0.12
+      ],
+      "infosat_token_saving_vs_fixed_frac": -0.041855203619909576
+    },
+    {
+      "stratum": "math",
+      "n_eval_problems": 50,
+      "match_budget": 10,
+      "best_of_n_feasible_budget": 40,
+      "solved_infosat_at_match": 0.36,
+      "solved_fixed_at_match": 0.38,
+      "solved_infosat_at_bon_budget": 0.38,
+      "solved_best_of_n_at_bon_budget": 0.38,
+      "delta_infosat_minus_fixed": -0.020000000000000018,
+      "delta_infosat_minus_fixed_ci": [
+        -0.06,
+        0.0
+      ],
+      "delta_infosat_minus_best_of_n": 0.0,
+      "delta_infosat_minus_best_of_n_ci": [
+        0.0,
+        0.0
+      ],
+      "infosat_token_saving_vs_fixed_frac": 0.15399999999999991
+    }
+  ],
+  "budget_unit": "reasoning_steps",
+  "cells": {
+    "infosat_all": {
+      "stratum": "all",
+      "n_eval_problems": 175,
+      "n_heldout_problems": 175,
+      "tau_raw_prm": 0.75,
+      "mean_chain_len": 21.395714285714284,
+      "infosat_T_bar": 9,
+      "match_budget": 8,
+      "best_of_n_feasible_budget": 28,
+      "curves": {
+        "infosat": [
+          {
+            "budget": 4.0,
+            "solved_frac": 0.5657142857142857,
+            "mean_tokens": 3.954285714285714,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": 0.5771428571428572,
+            "mean_tokens": 5.885714285714286,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": 0.5885714285714285,
+            "mean_tokens": 7.462857142857143,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": 0.6114285714285714,
+            "mean_tokens": 8.537142857142857,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": 0.6057142857142858,
+            "mean_tokens": 9.308571428571428,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": 0.6,
+            "mean_tokens": 10.554285714285715,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.6057142857142858,
+            "mean_tokens": 11.611428571428572,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.6285714285714286,
+            "mean_tokens": 13.382857142857143,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.6228571428571429,
+            "mean_tokens": 15.268571428571429,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.6228571428571429,
+            "mean_tokens": 17.24,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.6285714285714286,
+            "mean_tokens": 18.805714285714284,
+            "feasible_frac": 1.0
+          }
+        ],
+        "fixed": [
+          {
+            "budget": 4.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 3.8057142857142856,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 5.617142857142857,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 7.354285714285714,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 8.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 8.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 8.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 8.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 8.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 8.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 8.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 8.2,
+            "feasible_frac": 1.0
+          }
+        ],
+        "raw_prm": [
+          {
+            "budget": 4.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 2.6342857142857143,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 3.342857142857143,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 3.942857142857143,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 4.434285714285714,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 4.857142857142857,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 5.565714285714286,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 6.097142857142857,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 6.7542857142857144,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 6.954285714285715,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 7.005714285714285,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 7.005714285714285,
+            "feasible_frac": 1.0
+          }
+        ],
+        "best_of_n": [
+          {
+            "budget": 4.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 23.251428571428573,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 23.251428571428573,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 44.22857142857143,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.6971428571428572,
+            "mean_tokens": 86.90857142857143,
+            "feasible_frac": 1.0
+          }
+        ],
+        "prm_best_of_n": [
+          {
+            "budget": 4.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 23.251428571428573,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.5428571428571428,
+            "mean_tokens": 23.251428571428573,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.6457142857142857,
+            "mean_tokens": 44.22857142857143,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.7142857142857143,
+            "mean_tokens": 86.90857142857143,
+            "feasible_frac": 1.0
+          }
+        ]
+      },
+      "solved_infosat_at_match": 0.5885714285714285,
+      "solved_fixed_at_match": 0.5428571428571428,
+      "solved_raw_prm_at_match": 0.5428571428571428,
+      "delta_infosat_minus_fixed": 0.04571428571428571,
+      "delta_infosat_minus_fixed_ci": [
+        0.017142857142857126,
+        0.07999999999999996
+      ],
+      "mean_tokens_infosat_at_match": 7.462857142857143,
+      "mean_tokens_fixed_at_match": 7.354285714285714,
+      "infosat_token_saving_vs_fixed_frac": -0.01476301476301467,
+      "solved_infosat_at_bon_budget": 0.6285714285714286,
+      "solved_best_of_n_at_bon_budget": 0.5428571428571428,
+      "delta_infosat_minus_best_of_n": 0.08571428571428574,
+      "delta_infosat_minus_best_of_n_ci": [
+        0.039999999999999925,
+        0.13142857142857145
+      ]
+    },
+    "infosat_gsm8k": {
+      "stratum": "gsm8k",
+      "n_eval_problems": 125,
+      "n_heldout_problems": 125,
+      "tau_raw_prm": 0.7,
+      "mean_chain_len": 17.24,
+      "infosat_T_bar": 9,
+      "match_budget": 8,
+      "best_of_n_feasible_budget": 20,
+      "curves": {
+        "infosat": [
+          {
+            "budget": 4.0,
+            "solved_frac": 0.688,
+            "mean_tokens": 3.912,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": 0.696,
+            "mean_tokens": 5.792,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": 0.704,
+            "mean_tokens": 7.368,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": 0.696,
+            "mean_tokens": 8.528,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": 0.696,
+            "mean_tokens": 9.384,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": 0.704,
+            "mean_tokens": 10.672,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.712,
+            "mean_tokens": 11.552,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.736,
+            "mean_tokens": 12.912,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.744,
+            "mean_tokens": 14.248,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.744,
+            "mean_tokens": 15.192,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.744,
+            "mean_tokens": 15.696,
+            "feasible_frac": 1.0
+          }
+        ],
+        "fixed": [
+          {
+            "budget": 4.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 3.704,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 5.44,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 7.072,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 7.848,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 7.848,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 7.848,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 7.848,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 7.848,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 7.848,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 7.848,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 7.848,
+            "feasible_frac": 1.0
+          }
+        ],
+        "raw_prm": [
+          {
+            "budget": 4.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 2.224,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 2.68,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 3.032,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 3.304,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 3.536,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 3.88,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 4.064,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 4.28,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 4.288,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 4.288,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 4.288,
+            "feasible_frac": 1.0
+          }
+        ],
+        "best_of_n": [
+          {
+            "budget": 4.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 16.696,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 16.696,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 34.92,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.712,
+            "mean_tokens": 51.256,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.8,
+            "mean_tokens": 86.416,
+            "feasible_frac": 1.0
+          }
+        ],
+        "prm_best_of_n": [
+          {
+            "budget": 4.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 16.696,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.648,
+            "mean_tokens": 16.696,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.696,
+            "mean_tokens": 34.92,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.744,
+            "mean_tokens": 51.256,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.736,
+            "mean_tokens": 86.416,
+            "feasible_frac": 1.0
+          }
+        ]
+      },
+      "solved_infosat_at_match": 0.704,
+      "solved_fixed_at_match": 0.648,
+      "solved_raw_prm_at_match": 0.648,
+      "delta_infosat_minus_fixed": 0.05599999999999994,
+      "delta_infosat_minus_fixed_ci": [
+        0.015999999999999903,
+        0.10399999999999998
+      ],
+      "mean_tokens_infosat_at_match": 7.368,
+      "mean_tokens_fixed_at_match": 7.072,
+      "infosat_token_saving_vs_fixed_frac": -0.041855203619909576,
+      "solved_infosat_at_bon_budget": 0.712,
+      "solved_best_of_n_at_bon_budget": 0.648,
+      "delta_infosat_minus_best_of_n": 0.06399999999999995,
+      "delta_infosat_minus_best_of_n_ci": [
+        0.01600000000000001,
+        0.12
+      ]
+    },
+    "infosat_math": {
+      "stratum": "math",
+      "n_eval_problems": 50,
+      "n_heldout_problems": 50,
+      "tau_raw_prm": 0.85,
+      "mean_chain_len": 33.43,
+      "infosat_T_bar": 10,
+      "match_budget": 10,
+      "best_of_n_feasible_budget": 40,
+      "curves": {
+        "infosat": [
+          {
+            "budget": 4.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 4.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 5.96,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": 0.36,
+            "mean_tokens": 7.42,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": 0.36,
+            "mean_tokens": 8.46,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": 0.36,
+            "mean_tokens": 9.16,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": 0.36,
+            "mean_tokens": 10.1,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.36,
+            "mean_tokens": 10.82,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 12.12,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 13.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 14.4,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 15.14,
+            "feasible_frac": 1.0
+          }
+        ],
+        "fixed": [
+          {
+            "budget": 4.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 4.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 6.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 8.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 10.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 10.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 10.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 10.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 10.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 10.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 10.0,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 10.0,
+            "feasible_frac": 1.0
+          }
+        ],
+        "raw_prm": [
+          {
+            "budget": 4.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 3.26,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 4.6,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 5.88,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 7.12,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 8.34,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 10.52,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 12.36,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 15.06,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 16.7,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 17.08,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 17.08,
+            "feasible_frac": 1.0
+          }
+        ],
+        "best_of_n": [
+          {
+            "budget": 4.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 34.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 34.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 66.46,
+            "feasible_frac": 1.0
+          }
+        ],
+        "prm_best_of_n": [
+          {
+            "budget": 4.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 6.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 8.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 10.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 12.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 16.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 20.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 28.0,
+            "solved_frac": NaN,
+            "mean_tokens": NaN,
+            "feasible_frac": 0.0
+          },
+          {
+            "budget": 40.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 34.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 60.0,
+            "solved_frac": 0.38,
+            "mean_tokens": 34.2,
+            "feasible_frac": 1.0
+          },
+          {
+            "budget": 100.0,
+            "solved_frac": 0.48,
+            "mean_tokens": 66.46,
+            "feasible_frac": 1.0
+          }
+        ]
+      },
+      "solved_infosat_at_match": 0.36,
+      "solved_fixed_at_match": 0.38,
+      "solved_raw_prm_at_match": 0.38,
+      "delta_infosat_minus_fixed": -0.020000000000000018,
+      "delta_infosat_minus_fixed_ci": [
+        -0.06,
+        0.0
+      ],
+      "mean_tokens_infosat_at_match": 8.46,
+      "mean_tokens_fixed_at_match": 10.0,
+      "infosat_token_saving_vs_fixed_frac": 0.15399999999999991,
+      "solved_infosat_at_bon_budget": 0.38,
+      "solved_best_of_n_at_bon_budget": 0.38,
+      "delta_infosat_minus_best_of_n": 0.0,
+      "delta_infosat_minus_best_of_n_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

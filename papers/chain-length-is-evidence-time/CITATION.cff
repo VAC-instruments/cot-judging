@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Judging chains of thought before they end (reproduction code)"
+type: software
+authors:
+  - family-names: Balsubramani
+    given-names: Akshay
+license: MIT
+repository-code: "https://github.com/VAC-instruments/cot-judging/tree/main/papers/chain-length-is-evidence-time"
+preferred-citation:
+  type: article
+  title: "Judging chains of thought before they end"
+  authors:
+    - family-names: Balsubramani
+      given-names: Akshay
+  year: 2026
+  status: preprint
+  journal: "arXiv preprint arXiv:2612.06454"
+  doi: "10.48550/arXiv.2612.06454"
+  url: "https://arxiv.org/abs/2612.06454"

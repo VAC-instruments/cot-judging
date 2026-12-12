@@ -1,0 +1,62 @@
+{
+ "answer_at_the_stop": {
+  "_in": "sec:exp-certificate",
+  "evidence_stop_policy_smaller_scorer": {
+   "accuracy": {
+    "value": 0.15328125,
+    "ci": [
+     0.14120946740724014,
+     0.16562103422912117
+    ]
+   },
+   "mean_steps": {
+    "_in": [
+     "sec:exp-certificate",
+     "two-prm-paired-sufficiency"
+    ],
+    "value": 5.153125
+   }
+  },
+  "evidence_stop_policy_larger_scorer": {
+   "accuracy": {
+    "value": 0.248125,
+    "ci": [
+     0.23215348958855733,
+     0.2667960292340175
+    ]
+   },
+   "mean_steps": {
+    "_in": [
+     "sec:exp-certificate",
+     "two-prm-paired-sufficiency"
+    ],
+    "value": 5.88296875
+   }
+  },
+  "natural_end": {
+   "accuracy": 0.48671875,
+   "mean_steps": 11.29203125
+  }
+ },
+ "certificate_and_answer": {
+  "_in": "sec:exp-certificate",
+  "evidence_stop_policy_accuracy_smaller_and_larger_scorer": [
+   0.15328125,
+   0.248125
+  ],
+  "natural_end_accuracy": 0.48671875
+ },
+ "natural_end_under_the_decided_label": {
+  "_in": [
+   "sec:exp-certificate",
+   "sec:supp-stop-readings"
+  ],
+  "natural_end_right_share_under_the_decided_label": {
+   "at": [
+    "natural end",
+    "same end"
+   ],
+   "value": 0.582682187848828
+  }
+ }
+}

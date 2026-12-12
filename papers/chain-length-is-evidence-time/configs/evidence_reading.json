@@ -1,0 +1,10 @@
+{
+ "gsm8k_test_problems": {
+  "value": 1319,
+  "about": "The number of problems in the GSM8K test split, from which each seed's problems were drawn."
+ },
+ "problems_drawn_per_seed": {
+  "value": 200,
+  "about": "The number of test problems drawn for each seed, without replacement, by numpy's default_rng seeded with the seed. Problem k of a seed is the k-th problem of its draw, and its row in the test split is its cluster in the bootstrap."
+ }
+}

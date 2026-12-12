@@ -1,0 +1,130 @@
+{
+ "_in": "sec:intro",
+ "chain_identity": {
+  "at": "take one real chain",
+  "dataset": "GSM8K",
+  "generator": "Qwen2.5-1.5B",
+  "scorer": "Skywork 1.5B (prm_a)",
+  "seed": 0,
+  "problem_idx": 0,
+  "chain_idx": 0,
+  "n_steps": 15,
+  "gold_answer": "52"
+ },
+ "boundary_A_at_delta_0p05": {
+  "at": "log 19 =",
+  "value": 2.9444389791664403,
+  "delta": 0.05
+ },
+ "step1_grade": {
+  "at": "grades its first step",
+  "value": 0.8469578427551038
+ },
+ "step2_grade": {
+  "at": "and its second",
+  "value": 0.9099070060380482
+ },
+ "step1_logodds": {
+  "at": "log-odds",
+  "value": 1.7109375000000004
+ },
+ "step2_logodds": {
+  "at": "log-odds",
+  "value": 2.3125
+ },
+ "running_evidence_at_step2": {
+  "at": "stands at",
+  "value": 4.0234375
+ },
+ "raw_stop_step": {
+  "at": "called correct at step",
+  "value": 2,
+  "of_steps": 15
+ },
+ "raw_stop_verdict": {
+  "at": "so the chain is called",
+  "value": "correct",
+  "sign": 1
+ },
+ "forced_answer_at_stop": {
+  "at": "the model says",
+  "value": "11"
+ },
+ "natural_end_answer": {
+  "at": "its correct answer,",
+  "value": "52"
+ },
+ "first_step_natural_answer_appears": {
+  "at": [
+   "only at step",
+   "first appears at step"
+  ],
+  "value": 14
+ },
+ "decided_label": {
+  "at": "and the chain is labelled",
+  "value": "correct",
+  "label_new": true,
+  "label_v2": true,
+  "n_tokens": 234
+ },
+ "four_scorers": {
+  "at": "the first step alone clears the boundary",
+  "value": {
+   "prm_a": {
+    "name": "Skywork 1.5B",
+    "step1_logodds": 1.7109375000000004,
+    "stop_step": 2,
+    "certifies": true,
+    "S_end": 18.173828125,
+    "verdict": 1
+   },
+   "prm_b": {
+    "name": "Skywork 7B",
+    "step1_logodds": 0.2910156250000002,
+    "stop_step": null,
+    "certifies": false,
+    "S_end": 0.13940429687500133,
+    "verdict": null
+   },
+   "qwen_prm": {
+    "name": "Qwen2.5-Math-PRM-7B",
+    "step1_logodds": 7.656398947959028,
+    "stop_step": 1,
+    "certifies": true,
+    "S_end": 123.62948477851162,
+    "verdict": 1
+   },
+   "shepherd": {
+    "name": "Math-Shepherd 7B",
+    "step1_logodds": 5.500008522744187,
+    "stop_step": 1,
+    "certifies": true,
+    "S_end": 77.37503298588412,
+    "verdict": 1
+   }
+  },
+  "stop_steps_in_name_order": [
+   2,
+   null,
+   1,
+   1
+  ]
+ },
+ "recalibration_overstatement": {
+  "at": "raw summed log-odds overstate calibrated evidence (slopes from calibrate_then_stop.json)",
+  "slope_range_all_scorers": [
+   0.07,
+   0.18
+  ],
+  "slope_range_skywork_1p5b": [
+   0.136,
+   0.157
+  ],
+  "overstatement_factor_range": [
+   5,
+   14
+  ],
+  "source": "results/problem_folds/calibrate_then_stop.json"
+ }
+}

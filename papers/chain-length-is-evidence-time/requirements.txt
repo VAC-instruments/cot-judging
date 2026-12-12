@@ -1,0 +1,25 @@
+# Everything the notebooks need. The folder is cloned and run as it stands, so it ships requirements.txt and no
+# pyproject.toml.
+#
+# Pinned to the versions of the notebook runner (Python 3.12), so a rerun on a Linux x86 host with AVX2 and FMA writes
+# the same bytes as the recorded runs (notebooks/OUTPUTS.json).
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.9
+scikit-learn==1.8.0
+# Loaded by these packages in the recorded runs; pinned to match them. fontTools subsets the fonts embedded in the
+# figures.
+cycler==0.12.1
+defusedxml==0.7.1
+fonttools==4.66.0
+joblib==1.5.3
+kiwisolver==1.5.1
+pandas==2.3.3
+pillow==12.3.0
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+pytz==2026.4
+threadpoolctl==3.7.0
+
+# Only needed to open the notebooks as notebooks; the .py sources run as scripts.
+#   pip install "jupytext==1.19.6" "notebook"

@@ -1,0 +1,42 @@
+{
+ "seed_bootstrap_quantiles_of_tie_order_readings": {
+  "value": [0.025, 0.975],
+  "about": "The lower and upper quantiles of the resampled seed means that bound the bootstrap interval over population draws of each tie-order reading. The bars of the first panel of the change-point figure are these intervals."
+ },
+ "saturation_stop_bootstrap_percentiles": {
+  "value": [2.5, 97.5],
+  "about": "The lower and upper percentiles, in percent, of the resampled paired differences that bound the bootstrap intervals of the InfoSat stop against fixed-length and best-of-N reasoning."
+ },
+ "two_scorer_bca_tail_levels": {
+  "value": [0.025, 0.975],
+  "about": "The lower and upper tail levels of the bias-corrected and accelerated bootstrap intervals over problems in the reading of two scorers on the same chains, the interval of the transport slope among them."
+ },
+ "two_scale_sampling_temperature": {
+  "value": 0.8,
+  "about": "The sampling temperature with which the chains of both generators were drawn in the generation run of the cached panel, at two model scales."
+ },
+ "two_scale_sampling_top_p": {
+  "value": 0.95,
+  "about": "The nucleus sampling threshold with which the chains of both generators were drawn in the generation run of the cached panel, at two model scales."
+ },
+ "two_scale_larger_generator_repetition_penalty": {
+  "value": 1.05,
+  "about": "The repetition penalty with which the chains of the larger generator, Qwen2.5-7B-Instruct, were drawn in the generation run of the cached panel, at two model scales. The run set only the temperature and the nucleus threshold, so the penalty is that model's default generation setting in the Hugging Face transformers library, which applied as the chains were drawn. No stored file of the run records it."
+ },
+ "confidence_targets_on_real_chains": {
+  "value": [0.2, 0.1, 0.05],
+  "about": "The confidence targets at which the paper reads its stop on real chains, on raw and on recalibrated scores. The evidence reading sets them as its error levels (DELTAS in notebooks/evidence_reading.py). The sweep of the target on real chains starts at the tightest."
+ },
+ "confidence_target_sweep_grid": {
+  "value": [0.05, 0.01, 0.001, 0.0001],
+  "about": "The confidence targets at which the sweep of the target on real chains reads the stop, from the loosest to the tightest. The stored summary of the sweep records the same grid (deltas in results/allocation/confidence_target_sweep.json). Its loosest target is the tightest of the targets at which the paper reads its stop on real chains."
+ },
+ "allocation_raw_score_confidence_target": {
+  "value": 0.05,
+  "about": "The confidence target at which the allocation studies on the cached panel read the stop on raw scores. The stop fires once a chain's summed step evidence reaches the log of one minus the target over the target. The stored summary of the metering study on the cached panel's 350 problems records the target and the boundary (delta and A in the cards of cells.preflight_card in results/allocation/metering_reliability_demerged.json)."
+ },
+ "allocation_recalibrated_confidence_target": {
+  "value": 0.2,
+  "about": "The confidence target at which the allocation studies on the cached panel read the stop through the held-out recalibration of the step log-odds, fitted on one half of the problems and applied to the other. The stored censoring summary of that reading records its boundary, the log of one minus the target over the target (boundary_A in results/allocation/recalibrated_stop_censoring.json). The stored summary of the comparison of the level-crossing meter with the mean-rate meter on the cached panel names each of its readings by its scores and its target (results/allocation/levelcross_meter_separated_problems.json)."
+ }
+}

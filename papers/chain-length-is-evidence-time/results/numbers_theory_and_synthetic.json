@@ -1,0 +1,330 @@
+{
+ "asymmetric_boundaries": {
+  "_in": "asymmetric-diffusive-bachelier",
+  "gap_grid": [
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.3
+  ],
+  "boundary_ratio_grid": [
+   0.25,
+   0.5,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "mean_ratio_band": [
+   0.9,
+   1.1
+  ],
+  "error_probability_tolerance": 0.02,
+  "cost_split_band": [
+   0.7,
+   1.4
+  ],
+  "worst_mean_ratio_outside_band": 1.2554738876072138,
+  "symmetric_mean_ratio_range": [
+   0.9880130975427862,
+   1.070635082697008
+  ],
+  "mean_abs_ratio_departure_upper_boundary_smaller": 0.08916445938771059,
+  "mean_abs_ratio_departure_upper_boundary_larger": 0.05160330883980193
+ },
+ "calibration_band_inflations": {
+  "_in": "bernstein-pac-bayes-band",
+  "coverage_target": 0.95,
+  "coverage_minimum": 0.9,
+  "calibration_stage_band_coverage_n500": 0.82,
+  "rerun_band_coverage_n500": 0.79,
+  "mean_band_inflation_r_n50": 4.102446569412703,
+  "additive_inflation_factor_n50": 1.0294745311262952,
+  "median_t_post_n50": 173.81688167337393,
+  "additive_inflation_excess_n50": 0.0294745311262952,
+  "growth_laws_crossing_t_post_n50": {
+   "at": "growth laws cross at",
+   "value": 6.4718424367465825
+  },
+  "band_minus_additive_coverage_by_size": [
+   0.255,
+   0.08,
+   0.105,
+   0.175,
+   0.135,
+   0.105,
+   0.065,
+   0.015
+  ],
+  "mean_band_inflation_r_range_up_to_n100": [
+   1.9309349112454857,
+   5.404620244042635
+  ],
+  "max_band_coverage_beta_5_5_prior": 0.875,
+  "max_band_coverage_beta_1_1_prior": 0.77,
+  "beta_2_8_prior_mean": 0.2,
+  "true_correct_emission_probability": 0.65
+ },
+ "greedy_allocation": {
+  "_in": "ttc-knapsack-greedy-optimality",
+  "slope_log_gap_on_log_n": {
+   "light_beta28": 1.0109437879725434,
+   "pareto_beta1.2": 1.006602350856165,
+   "pareto_beta1.5": 1.003205941009856,
+   "pareto_beta2.0": 0.9987406821658739,
+   "pareto_beta3.0": 1.0842983195333817
+  },
+  "slope_log_gap_on_log_n_with_standard_error": {
+   "at": [
+    "sits at",
+    "standard error"
+   ],
+   "light_beta28": {
+    "slope": 1.0109437879725434,
+    "standard_error": 0.010734056911863408
+   },
+   "pareto_beta1.2": {
+    "slope": 1.006602350856165,
+    "standard_error": 0.02049632621227295
+   },
+   "pareto_beta1.5": {
+    "slope": 1.003205941009856,
+    "standard_error": 0.02750074326353502
+   },
+   "pareto_beta2.0": {
+    "slope": 0.9987406821658739,
+    "standard_error": 0.03919055297994704
+   },
+   "pareto_beta3.0": {
+    "slope": 1.0842983195333817,
+    "standard_error": 0.0960870649655965
+   }
+  },
+  "pareto_tail_exponents": [
+   1.2,
+   1.5,
+   2.0,
+   3.0
+  ],
+  "mean_greedy_margin_light_tail_by_n": {
+   "50": 0.95,
+   "100": 15.75,
+   "200": 52.05
+  },
+  "max_mean_greedy_margin_pareto_tails": 0.0,
+  "residuals_light_tail": {
+   "n_fit": 3.3336217008797853,
+   "n_log_n_fit": 395.2988771836964
+  },
+  "residuals_steepest_pareto_tail": {
+   "n_fit": 1.1547727272727275,
+   "n_log_n_fit": 1.2436075971041698
+  },
+  "log_n_growth_over_n_range": 1.7087352805422316,
+  "log_n_growth_over_upper_half": 1.2616480412956257,
+  "n_fit_constant_light_tail": 0.3309325513196481,
+  "n_fit_constant_range_pareto_tails": [
+   0.014363636363636363,
+   0.1859384164222874
+  ],
+  "max_slope_departure_from_one_all_tails": {
+   "at": [
+    "is within",
+    "sit within"
+   ],
+   "value": 0.08429831953338174,
+   "upper_bound_two_decimals": 0.09
+  },
+  "light_tail_populations_greedy_funds_strictly_more_by_n": {
+   "at": "beta(2,8) control:",
+   "populations": {
+    "50": 20,
+    "100": 20,
+    "200": 20
+   },
+   "greedy_funds_strictly_more": {
+    "50": 11,
+    "100": 20,
+    "200": 20
+   }
+  },
+  "light_tail_mean_share_funded_by_greedy": {
+   "at": "greedy funds",
+   "by_n": {
+    "50": 0.843,
+    "100": 0.8575,
+    "200": 0.85875
+   },
+   "smallest_and_largest": [
+    0.843,
+    0.85875
+   ]
+  }
+ },
+ "plugin_level_crossing": {
+  "_in": "plugin-level-crossing-stopping",
+  "initial_correct_emission_probability": 0.7,
+  "wrong_emission_probability": 0.5,
+  "correct_emission_floor": 0.501,
+  "decay_rates": [
+   0.0001,
+   0.0003,
+   0.0008
+  ],
+  "oracle_crossing_steps_smallest_error_level": {
+   "at": "Over the first",
+   "ordered_by_decay_rate": [
+    58,
+    62,
+    78
+   ]
+  },
+  "log_log_decay_exponents_of_rate": {
+   "at": "decay exponents of",
+   "ordered_by_decay_rate": [
+    0.017738789272065576,
+    0.05810530882251035,
+    0.21261280100691873
+   ]
+  },
+  "delta_ladder": [
+   0.2,
+   0.1,
+   0.05,
+   0.02,
+   0.01
+  ],
+  "coverage_target_by_delta": [
+   0.8,
+   0.9,
+   0.95,
+   0.98,
+   0.99
+  ],
+  "envelope_coverage_fastest_decay_delta_005_window_100": 0.932,
+  "posterior_exit_band": {
+   "at": [
+    "posterior first leaves",
+    "end of the chain, the $\\delta ="
+   ],
+   "value": [
+    0.05,
+    0.95
+   ]
+  }
+ },
+ "synthetic_partial_and_negative": {
+  "_in": "sec:synthetic-negatives",
+  "calibration_band_coverage_n500": 0.82,
+  "coverage_target": 0.95,
+  "decay_rates_with_undecided_chains": [
+   0.0005,
+   0.001
+  ],
+  "ratio_to_wald_with_undecided_chains": [
+   13.571560994052831,
+   214.5417543230155
+  ],
+  "emission_drop_that_closes_the_gap": 0.2,
+  "diffusive_gap_grid": [
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.3
+  ],
+  "max_brownian_minus_discrete_llr": 0.189231936310561,
+  "exact_mean_above_brownian_prediction": {
+   "at": "brownian prediction by",
+   "smallest_gap": 9.576845015180197,
+   "largest_gap": 1.0632046634312236
+  },
+  "calibration_coverage_minimum": {
+   "in": [
+    "sec:synthetic-negatives",
+    "fig:synthetic-summary"
+   ],
+   "value": 0.9
+  },
+  "gap_clip": [
+   0.02,
+   0.49
+  ],
+  "population_inverse_second_moment_range": [
+   136.34700992417183,
+   636.614589823512
+  ],
+  "population_mean_gap_range": [
+   0.07247329576613926,
+   0.1416499743843364
+  ]
+ },
+ "synthetic_summary_figure": {
+  "_in": "fig:synthetic-summary",
+  "coverage_target": 0.95,
+  "wilson_interval_level": 0.950004209703559,
+  "panel_d_square_gap_factor": {
+   "at": "drawn at",
+   "value": 1.04
+  }
+ },
+ "asymmetric_boundaries_exact_walk": {
+  "_in": "asymmetric-diffusive-bachelier",
+  "cost_minimizing_ratio_over_predicted_split": {
+   "at": [
+    "exact cost-minimizing ratio",
+    "continuous scale"
+   ],
+   "false_acceptance_cost_1_false_rejection_cost_1": 0.36757823514714605,
+   "false_acceptance_cost_1_false_rejection_cost_5": 0.536847246657756,
+   "false_acceptance_cost_1_false_rejection_cost_10": 0.6026198874236959
+  },
+  "cost_minimizing_ratio_over_predicted_split_where_false_acceptance_costs_more": {
+   "at": "exact optimum lies at",
+   "false_acceptance_cost_5_false_rejection_cost_1": 0.704328433285892,
+   "false_acceptance_cost_10_false_rejection_cost_1": 0.9513590941399374
+  },
+  "step_toward_upper_boundary_at_largest_drift": {
+   "at": "step toward $a_+$",
+   "value": 0.47000362924573563
+  },
+  "overshoot_at_largest_drift_smallest_ratio": {
+   "at": "ends past $a_+",
+   "upper_boundary": 1.1777755916665757,
+   "mean_overshoot_past_upper_boundary": 0.2592025896135437,
+   "overshoot_share_of_upper_boundary": 0.22007807892059209
+  },
+  "largest_exact_mean_over_closed_form_outside_band": {
+   "at": "ratios up to",
+   "value": 1.2069136309129647
+  },
+  "exact_mean_over_corrected_closed_form_range": {
+   "at": "exact mean lies between",
+   "value": [
+    0.9476659257913425,
+    1.039760848084447
+   ]
+  }
+ },
+ "plugin_rule_continued_to_long_cap": {
+  "_in": "plugin-level-crossing-stopping",
+  "largest_window_spread_of_mean_regret": {
+   "at": "windows differ by",
+   "value": 1.2639999999999958
+  },
+  "largest_share_not_stopped_by_cap": {
+   "at": "have not stopped by step",
+   "value": 0.18200000000000005
+  }
+ },
+ "asymmetric_boundaries_exact_walk_printed_range": {
+  "_in": "asymmetric-diffusive-bachelier",
+  "exact_mean_over_corrected_closed_form_range_rounded_outward": {
+   "at": "exact mean lies between",
+   "value": [
+    0.94,
+    1.04
+   ]
+  }
+ }
+}
