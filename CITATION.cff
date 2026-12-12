@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "cot-judging: the repository for the paper 'Judging chains of thought before they end'"
+type: software
+authors:
+  - family-names: Balsubramani
+    given-names: Akshay
+repository-code: "https://github.com/VAC-instruments/cot-judging"
+keywords:
+  - large language models
+  - chain of thought
+  - process reward models
+  - test-time compute
+  - sequential testing
+  - optimal stopping
+preferred-citation:
+  type: article
+  title: "Judging chains of thought before they end"
+  authors:
+    - family-names: Balsubramani
+      given-names: Akshay
+  year: 2026
+  status: preprint
+  journal: "arXiv preprint arXiv:2612.06454"
+  doi: "10.48550/arXiv.2612.06454"
+  url: "https://arxiv.org/abs/2612.06454"
