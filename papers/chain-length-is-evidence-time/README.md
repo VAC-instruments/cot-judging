@@ -110,7 +110,7 @@ The paper includes every table below except the three `budgeting_value_*` tables
 | `synthetic_binary_stage.tex` | Binary reward model: stopping step against Wald's prediction and the Pinsker bound | 5 | `synthetic/` |
 | `synthetic_multiclass_stage.tex` | Multi-class reward model: stopping step against its bound | 5 | `synthetic/` |
 | `synthetic_depth_decay_stage.tex` | Depth decay: stopping step against the realized mean rate | 5 | `synthetic/` |
-| `synthetic_online_allocation_stage.tex` | Online allocation: regret of the two-phase allocator against uniform | 5 | `allocation/tie_rule_readings.json`, written by `0_tie_rule_readings` |
+| `synthetic_online_allocation_stage.tex` | Online allocation: solved count of the two-phase allocator minus that of fixed-uniform allocation | 5 | `allocation/tie_rule_readings.json`, written by `0_tie_rule_readings` |
 | `synthetic_calibration_band_stage.tex` | The calibration band: predicted and empirical chain lengths, coverage | 5 | `synthetic/` |
 | `synthetic_nonstationary_stage.tex` | Non-stationary populations: drift-blind against drift-aware regret | 5 | `allocation/tie_rule_readings.json`, written by `0_tie_rule_readings` |
 | `synthetic_diffusive_limit_stage.tex` | Diffusive limit: stopping step against Wald, the discrete refinement and the Brownian limit | 5 | `synthetic/` |
