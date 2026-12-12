@@ -63,13 +63,15 @@ by_problem: dict[int, list[dict[str, Any]]] = {}
 for c in chains:
     by_problem.setdefault(c["pid"], []).append(c)
 pids = sorted(by_problem)
-print(f"chains: {len(chains)}, problems: {len(pids)}")
+print(f"chains: {len(chains)}, problem draws: {len(pids)}")
 
 # %% [markdown]
 # ## The forced lengths
 #
-# The answer at length $t$ is the forced answer for $t < n$ and the chain's own answer for $t \ge n$. Forced answers
-# exist at every step up to the last forced step and at none beyond it. The checks below confirm this chain by chain.
+# The answer at length $t$ is the forced answer at the steps that have one, 1 to $\min(n-1, 16)$, and the chain's own
+# answer for $t \ge n$. A stop at step $n-1$ with no forced answer takes the chain's own answer, and a stop at a step
+# from 17 to $n-2$, where no answer was generated, counts as wrong. Forced answers exist at every step up to the last
+# forced step and at no later step. The checks below confirm this chain by chain.
 
 # %%
 LAST_FORCED_STEP = max(t for c in chains for t in c["forced"])
@@ -172,9 +174,10 @@ out: dict[str, Any] = {
 # ## The answer at the stop
 #
 # A scorer's cumulative stop fires at the first step where the cumulative log-odds of its step scores reach the
-# boundary $\log(0.95/0.05)$ in absolute value, or at the chain's last scored step if they never do. The policy forces
-# the answer at the stop, and the loader's `correct_at` scores that answer. The policy's accuracy and mean length come
-# with intervals over problems. The natural accuracy and the mean natural length of the same chains are written beside
+# boundary $\log(0.95/0.05)$ in absolute value, or at the chain's last scored step if they never do. The policy takes
+# the answer forced at the stop where one was generated, and the chain's own answer at a stop at step $n-1$ or later;
+# `correct_at` scores a stop at a step from 17 to $n-2$ as wrong. The policy's accuracy and mean length come with
+# intervals over problems. The natural accuracy and the mean natural length of the same chains are written beside
 # them.
 
 # %%

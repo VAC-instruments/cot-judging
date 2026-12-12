@@ -37,7 +37,7 @@
     "censored_share": 0.4857142857142857
   },
   "problems_without_up_crossing": {
-    "note": "problems keyed by their first chain's cell (merged GSM8K keys hold two cells)",
+    "note": "problems by the generator configuration of their chains",
     "c1_qwen7b_gsm8k": {
       "n": 150,
       "share_without_up": 0.046666666666666634

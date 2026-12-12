@@ -21,15 +21,15 @@ generator on the dense log-odds reward.
 
 | Path | Contents |
 | --- | --- |
-| `notebooks/` | The 32 notebooks (jupytext `.py` sources, with the executed `.ipynb` beside each) and the plotting and table modules that they import. `0_length_dial_analysis` computes the accuracy of the answer forced where each scorer's stop fires and of the chain's own answer at its natural end. `0_problem_fold_reading` refits the evidence reading of the four-scorer chains on folds of problems. `0_tie_rule_readings` recomputes the readings of a simulation rerun from its per-cell rows. The self-test reproduces six reference values of the evidence reading on stored chains. Notebooks 1, 1b, 3, 4, 5 and 6b draw the figures and write the tables. The 22 numbers notebooks (`numbers_*`) write numbers at full precision, each tagged with the name of its analysis |
+| `notebooks/` | The 32 notebooks (jupytext `.py` sources, with the executed `.ipynb` beside each) and the plotting and table modules that they import. `0_length_dial_analysis` computes the accuracy of the answer forced where each scorer's stop fires and of the chain's own answer at its natural end. `0_problem_fold_reading` refits the evidence reading of the four-scorer chains on folds of problems. `0_tie_rule_readings` recomputes the readings of a simulation rerun from its per-cell rows. The self-test reproduces six reference rows of the evidence reading on stored chains. Notebooks 1, 1b, 3, 4, 5 and 6b draw the figures and write the tables. The 22 numbers notebooks (`numbers_*`) write numbers at full precision, each tagged with the name of its analysis |
 | `results/` | The stored results: analysis summaries and per-chain records, grouped by study. `notebooks/OUTPUTS.json` names the files read by each notebook |
-| `configs/` | Settings absent from the stored results, each with a short description, for `0_problem_fold_reading`, `0_tie_rule_readings`, the self-test and five of the numbers notebooks |
+| `configs/` | Settings of the runs, each with a short description (most are absent from the stored results, and the rest are checked against them), for `0_problem_fold_reading`, `0_tie_rule_readings`, the self-test and five of the numbers notebooks |
 | `data/` | A note on the data: nothing needs to be downloaded |
 | `figures/` | Every figure written by the notebooks, 13 in all. The paper includes 12 of them, under these file names |
 | `tables/` | Every results table written by the notebooks, as a LaTeX `tabular` fragment, 24 in all. The paper includes 21 of them |
 | `notebooks/OUTPUTS.json` | The record of each notebook run: SHA-256 hashes of its source, executed copy, inputs and outputs, and the Python and package versions of its environment |
 | `reproduce/` | One script, `synthetic_stages.py`, recomputes a stored result from its own simulated chains. It names the file it reproduces and writes to the system's temporary folder unless given an output path |
-| `smoke_test.py` | Checks the chain statistics against closed-form answers |
+| `smoke_test.py` | Checks the chain statistics against closed-form answers, and the answer normalization against fixed cases |
 | `tests/` | `test_smoke.py`, which runs `smoke_test.py` under pytest |
 
 The notebooks read the stored results and the settings in `configs/`. They sample no model and train nothing, so

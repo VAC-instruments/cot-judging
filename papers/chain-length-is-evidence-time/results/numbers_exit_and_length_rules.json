@@ -47,15 +47,9 @@
   "natural_end_accuracy": 0.48671875
  },
  "natural_end_under_the_decided_label": {
-  "_in": [
-   "sec:exp-certificate",
-   "sec:supp-stop-readings"
-  ],
+  "_in": "sec:supp-stop-readings",
   "natural_end_right_share_under_the_decided_label": {
-   "at": [
-    "natural end",
-    "same end"
-   ],
+   "at": "natural end",
    "value": 0.582682187848828
   }
  }

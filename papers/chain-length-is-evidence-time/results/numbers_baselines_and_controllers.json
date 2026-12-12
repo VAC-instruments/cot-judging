@@ -64,7 +64,7 @@
    "at": [
     "full re-probing loses",
     "by the BCa estimate,",
-    "problem-level interval of"
+    "by the BCa estimate, $-0.056$ with interval"
    ],
    "estimate": -0.055702285714285725,
    "difference_of_arm_means": -0.05904761904761896,
@@ -230,7 +230,7 @@
    "value": 0.6904104732723911
   }
  },
- "restated_in_the_live_loop_and_compute_frontier": {
+ "restated_in_the_live_loop_appendix": {
   "_in": "sec:exp-realm",
   "live_loop_tokens": {
    "_in": [

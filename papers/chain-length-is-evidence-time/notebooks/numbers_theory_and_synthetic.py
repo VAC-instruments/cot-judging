@@ -168,8 +168,8 @@ print(f"{len(outside)} of {len(rows)} configurations outside the band")
 # The two inflations follow different growth laws: that of the multiplicative band, r T_post, grows as T_post squared,
 # and that of the additive form, (f - 1) T_post, as the square root of T_post. Scaled at the median T_post of the
 # Beta(2, 8), n = 50 configuration, with r its mean inflation and f its additive inflation factor, the two laws cross
-# at T_post = median T_post ((f - 1) / r)^(2/3). The text prints the median T_post, r and the excess f - 1, taken on
-# the stored decimals.
+# at T_post = median T_post ((f - 1) / r)^(2/3). The text prints the range of the median T_post, r and the additive
+# inflation factor f; the crossing is not printed.
 
 # %%
 band = load("theory_checks", "bernstein_pac_bayes_band.json")
@@ -204,7 +204,7 @@ numbers["calibration_band_inflations"] = {
     "additive_inflation_factor_n50": by_cell[("Beta28", 50)]["rigorous_inflation_factor"],
     "median_t_post_n50": cell_50["T_post_median"],
     "additive_inflation_excess_n50": exact_diff(cell_50["rigorous_inflation_factor"], 1.0),
-    "growth_laws_crossing_t_post_n50": {"at": "growth laws cross at", "value": growth_laws_cross},
+    "growth_laws_crossing_t_post_n50": {"value": growth_laws_cross},
     "band_minus_additive_coverage_by_size": [exact_diff(r["coverage_taylor"], r["coverage_rigorous"]) for r in skewed],
     "mean_band_inflation_r_range_up_to_n100": [min(r["r_taylor_mean"] for r in small_sizes),
                                               max(r["r_taylor_mean"] for r in small_sizes)],
@@ -303,7 +303,7 @@ numbers["greedy_allocation"] = {
     "max_slope_departure_from_one_all_tails": {"at": ["is within", "sit within"], "value": widest_departure,
                                                "upper_bound_two_decimals": math.ceil(100 * widest_departure) / 100},
     "light_tail_populations_greedy_funds_strictly_more_by_n": {
-        "at": "beta(2,8) control:",
+        "at": "strict dominance appears only on the beta(2,8) regime:",
         "populations": populations_light,
         "greedy_funds_strictly_more": strictly_more_light,
     },

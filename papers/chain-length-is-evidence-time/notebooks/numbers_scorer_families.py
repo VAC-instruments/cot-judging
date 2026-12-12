@@ -136,7 +136,7 @@ two_scorer_numbers = {
     "error_levels": {"_in": "two-prm-paired-sufficiency", "value": [float(k) for k in LEVELS]},
     "sampling_settings": {"at": ["temperature", "top-$p$"], "temperature": temperature, "top_p": top_p},
     "mean_stopping_step_at_first_level": {"at": "stops at a mean of", **scorer_pair(FIRST, "mean_T")},
-    "censored_share_at_last_level": {"at": "censored shares are", **scorer_pair(LAST, "censored_frac")},
+    "censored_share_at_last_level": scorer_pair(LAST, "censored_frac"),
     "chain_average_rate": {"at": "chain-average rates are", **scorer_pair(FIRST, "mean_K_full")},
     "larger_scorer_evidence_by_depth": {
         "at": "larger scorer's rises from",
@@ -149,7 +149,6 @@ two_scorer_numbers = {
         "yardstick": prefix[FIRST][2]["paired_slope"]["mean"],
     },
     "residual_larger_scorer_four_step_prefix_at_first_level": {
-        "at": "residual scorer effect is",
         "value": prefix[FIRST][0]["prm_indicator"],
         "ci": prefix[FIRST][1]["prm_indicator"]["ci95"],
         "yardstick": prefix[FIRST][2]["prm_indicator"]["mean"],
@@ -324,7 +323,7 @@ rate_section_numbers = {
         "value": prefix[LAST][2]["prm_indicator"]["mean"],
     },
     "kendall_concordance_of_stopping_time_with_prefix_rate": {
-        "at": ["kendall concordance of", "falling to"],
+        "at": "kendall concordance of",
         "value": kendall[FIRST]["est"],
         "ci": kendall[FIRST]["ci95"],
         "value_at_last_level": kendall[LAST]["est"],

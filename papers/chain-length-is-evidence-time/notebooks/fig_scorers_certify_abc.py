@@ -2,13 +2,12 @@
 
 Panel (a) spans the top row; panels (b) and (c) share the bottom row.
 
-Each panel draws the reading that the paper's printed numbers about it use. The module plots stored values and fits
-nothing.
+Each panel draws the reading used by the paper's printed numbers for that panel. The module plots stored values and
+fits nothing.
 (a) The raw-score reading. Evidence per step by depth, E|xi_t|, where xi_t = log(p_t / (1 - p_t)) is the log-odds of
     the raw score p_t of step t, for four public reward models scoring the same 6,400 chains, at steps 1 to 12, over
     the chains alive at each step, with the bootstrap interval over problems as a band.
-    File: results/shared_chains/scorer_families_analysis.json, `profiles[s]` (`t`, `mean`, `lo`, `hi`); these
-    profiles equal part `old` of results/reanalysis/scorer_families_analysis.json.
+    File: results/shared_chains/scorer_families_analysis.json, `profiles[s]` (`t`, `mean`, `lo`, `hi`).
 (b) The raw-score reading. The residual effect of the larger of the two Skywork scorers on log mean chain length
     when the rate is read on a prefix of tau = 2, 3, 4, 5 or 8 steps and on the whole chain, with its bootstrap
     interval over problems, beside the exact-identity yardstick (mean and 2 standard deviations across its six
@@ -16,7 +15,7 @@ nothing.
     File: results/shared_chains/two_scorer_profile.json, `early_rate_tests[tau].prm_indicator` and
     `chain_average_test.prm_indicator` (`estimate`, `lo`, `hi`), and `matched_control_early_rate[k].prm_indicator`
     (`mean`, `sd`, `n`), where k = 1000000 is the whole chain.
-(c) The evidence reading (part `new`). Verdict accuracy on the chains with a decided label against the mean stopping
+(c) The evidence reading. Verdict accuracy on the chains with a decided label against the mean stopping
     step over all 6,400 chains at delta = 0.05, for the stop on the raw scores (open markers) and the stop on the
     recalibrated walk fitted on held-out folds of problems (filled markers), with the majority class over the decided
     chains (dotted line).

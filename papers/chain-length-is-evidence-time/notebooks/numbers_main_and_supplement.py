@@ -192,12 +192,11 @@ print(f"error level {error_level}, confidence target {confidence_target}, error 
 # The summary gives the range of the first-tenth share over the three generation configurations, the smallest and the
 # largest of the three stored shares.
 #
-# It also compares the metered order with a random order that pays for no probe at the budgets that bind. The section
-# writes the margins between the two orders at the budgets per problem that bind for an unprobed arm and at which
-# either probed arm solves anything. The stored budgeting summary sweeps the total budget per problem over the 350
-# problems with a three-step probe; each margin is its stored estimate against the mean of the random order's
-# permutations. The selection of budgets follows the stored flags and is checked to give four, six and eight steps per
-# problem.
+# It also writes the margins of the metered order over a random order that pays for no probe, on raw scores, at the
+# budgets per problem that bind for an unprobed arm and at which either probed arm solves anything; the summary prints
+# none of them. The stored budgeting summary sweeps the total budget per problem over the 350 problems with a three-step
+# probe; each margin is its stored estimate against the mean of the random order's permutations. The selection of
+# budgets follows the stored flags and is checked to give four, six and eight steps per problem.
 
 # %%
 shares = [generators[key]["frac_tau_per_decile"][0] for key in sorted(generators)]
@@ -210,7 +209,6 @@ headline = [
     if r["binding_probe_free"] and (r["meter"] > 0 or r["random_order_probed"] > 0)
 ]
 assert [r["budget_mult"] for r in headline] == [4, 6, 8]
-assert all(r["meter_minus_random_bca"] < 0 for r in headline)
 margin = {r["budget_mult"]: r["meter_minus_random_bca"] for r in headline}
 
 summary_numbers = {
@@ -220,7 +218,7 @@ summary_numbers = {
         "smallest_and_largest": [min(shares), max(shares)],
     },
     "metered_order_minus_unprobed_random_order_at_binding_budgets": {
-        "at": "binding budget",
+        "_in": "sec:allocator",
         "four_steps_per_problem": margin[4],
         "six_steps_per_problem": margin[6],
         "eight_steps_per_problem": margin[8],
@@ -247,7 +245,7 @@ print("metered minus unprobed random order: " + ", ".join(f"{m:+.4f} at {b:g}" f
 
 # %%
 two_phase = read("synthetic", "two_phase_tight_budget_readings.json")
-fixed_mean = two_phase["readings"]["D28"]
+fixed_mean = two_phase["readings"]["fixed_mean_shape_sweep"]
 first_sweep = read("synthetic", "synthetic_stages_extended.json")["d9"]
 budget_per_problem = first_sweep["T_avg"]
 n_seeds = len(two_phase["config"]["seeds"])

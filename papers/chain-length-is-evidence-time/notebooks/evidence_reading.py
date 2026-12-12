@@ -5,8 +5,9 @@ turns these scores into a recalibrated log-odds path, stops each chain when the 
 and puts problem-level bootstrap bounds on the error of the stopped verdicts.
 
 - Recalibration: logit pi_t = b0 + b1 * sum_{s<=t} logit p_s + b2 * t, an unpenalised (C = 1e8) logistic regression
-  of each chain's final-answer label on all steps of the labelled chains of one seed, applied to the other seed's
-  chains, and the reverse. Scores are clipped to [P_CLIP, 1 - P_CLIP] before the logit.
+  of each chain's final-answer label on all steps of the labelled chains of one fold, applied to the other fold's
+  chains, and the reverse; the loader sets a chain's fold to its seed, and `problem_folds` assigns folds by problem.
+  Scores are clipped to [P_CLIP, 1 - P_CLIP] before the logit.
 - Stop: at error level delta the band is (-A, A) with A = log((1 - delta) / delta). A chain stops at the first step
   with |logit pi_t| >= A - TOL, and its verdict is the sign of logit pi_t there. A chain that ends inside the band is
   censored, and its verdict is the sign of its last logit.
@@ -311,8 +312,8 @@ def load_four_scorer_chains(results_dir: Path, *, test_problems: int, problems_p
     Reads `shared_chains/four_scorer_chains.jsonl.gz` and `shared_chains/four_scorer_labels.jsonl.gz` under
     `results_dir`. Each seed's problems are a draw of `problems_per_seed` of the `test_problems` GSM8K test problems
     (`draw_indices`); problem k of a seed is the k-th problem of its draw. `p` maps each scorer to its step scores.
-    `y_v3` and `y_v2` say whether the final answer is correct under the third and second versions of the answer
-    checker (None where it could not decide). fold = seed; cluster = the problem's GSM8K test row, so a problem that
+    `y_v3` says whether the final answer is correct under the labels in `label_new` (None where the label is
+    undecided). fold = seed; cluster = the problem's GSM8K test row, so a problem that
     both seeds drew is one cluster.
     """
     shared = Path(results_dir) / "shared_chains"
@@ -334,7 +335,7 @@ def load_four_scorer_chains(results_dir: Path, *, test_problems: int, problems_p
                 raise ValueError(msg)
             chains.append({"src": SOURCE, "seed": seed, "fold": seed, "problem": prob, "chain": ci,
                            "gsm_row": draws[seed][prob], "cluster": f"gsm8k_row{draws[seed][prob]}",
-                           "n": n, "p": p, "y_v3": lab["label_new"], "y_v2": lab["label_v2"],
+                           "n": n, "p": p, "y_v3": lab["label_new"],
                            "capped": bool(lab["capped"]), "n_tokens": int(lab["n_tokens"]),
                            "completion": t.get("completion")})
     return chains

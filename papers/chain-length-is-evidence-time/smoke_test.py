@@ -9,7 +9,8 @@ run:
    |S_T| = T * xi and the stopped evidence rate |S_T| / T = xi.
 3. The per-step Bernoulli relative entropy to the indifference point 1/2 is p log(2p) + (1 - p) log(2(1 - p)),
    which is 0 at p = 1/2.
-4. Numeric answer normalization reads '15.', '42.00' and '1,200' as 15, 42 and 1200.
+4. Numeric answer normalization reads '15.', '42.00', '1,200' and '0.50' as 15, 42, 1200 and 0.5, and a chain
+   whose numeric answer '15.' meets the gold '15' is labeled correct.
 
 Run it from this directory: ``python smoke_test.py``. Exit status 0 means every check passed.
 """
@@ -57,8 +58,8 @@ def main() -> int:
     for raw, want in (("15.", "15"), ("42.00", "42"), ("1,200", "1200"), ("0.50", "0.5")):
         got = chain_labels.norm_num(raw)
         check(f"normalize {raw!r}", got == want, f"{got!r}")
-    check("relabel a numeric answer", chain_labels.relabel({"pred": "15.", "gold": "15", "final_correct": False}),
-          "'15.' against gold '15' is correct")
+    got = chain_labels.relabel({"pred": "15.", "gold": "15", "final_correct": False})
+    check("relabel a numeric answer", got is True, f"'15.' against gold '15': {got}")
 
     print(f"{len(failures)} failure(s)")
     return 1 if failures else 0

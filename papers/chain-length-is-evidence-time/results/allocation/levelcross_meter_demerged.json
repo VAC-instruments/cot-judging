@@ -310,8 +310,7 @@
           ],
           "ratio_low_to_high_saturation": 0.5320093381824611
         }
-      },
-      "interpretation": "A front-loaded Q_t with a flat K_t reconciles the front-loading observation with the uniform-redistribution reading: Q_t is the posterior Jensen gap and collapses once the posterior saturates, while K_t is the drift rate and stays put. It predicts that the profile-fitting arm of Stage 2 gains nothing."
+      }
     },
     "stage2_m5_k1": {
       "m": 5,
@@ -2448,6 +2447,6 @@
       "right_censoring_share_of_unsolvable": 0.0
     }
   },
-  "ci_method": "hand-rolled BCa (bias-correction + jackknife acceleration), resampled at the PROBLEM level; head-to-head differences PAIRED",
+  "ci_method": "BCa bootstrap interval (bias correction and jackknife acceleration), resampled over problems; head-to-head differences paired",
   "cumulative_statistic_note": "S_KL is the literal cumulative-information process and is rank-identical to the mean rate on an untruncated fixed-length probe; S_LLR is the signed log-likelihood-ratio partial sum, the quantity the boundary is stated on. Both are reported."
 }

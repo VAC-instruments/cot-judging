@@ -19,7 +19,6 @@
       "solves_per_step_funded": 0.09844559585492228
     },
     "ks_solve_cost": 0.4013157894736842,
-    "separated": true,
     "harder_segment": "gsm8k",
     "harder_by_yield": "gsm8k",
     "harder_by_conditional_cost": "gsm8k",

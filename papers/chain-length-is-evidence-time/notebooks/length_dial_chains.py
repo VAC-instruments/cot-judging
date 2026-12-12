@@ -1,6 +1,6 @@
 """Loader for the forced-answer chains: forced answers at every length, the natural answer and the scorers' stops.
 
-Each chain has the answer forced at every length t below its natural end, its own answer, and the per-step
+Each chain has the answer forced at every length t from 1 to min(n - 1, 16), its own answer, and the per-step
 scores of the Skywork 1.5B and 7B reward models. Correctness is recomputed from the stored answer strings under
 the numeric normalization ('52.' and '80.00' count as 52 and 80) for the natural answer and every forced answer.
 ``correct_at(c, t)`` is the accuracy of the answer emitted at length t.

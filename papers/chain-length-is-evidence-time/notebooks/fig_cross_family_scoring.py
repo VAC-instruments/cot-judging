@@ -1,8 +1,8 @@
 """Figure: the fine-tuned policies scored by reward models of other families.
 
-Terminal score and prefix evidence rate of each training arm's held-out chains at the first and last checkpoint,
-under the Qwen2.5-Math and Math-Shepherd process reward models and, for the terminal score, the two Skywork scorers
-of the training run, with the seed range at the last checkpoint. Pure plotter over
+Terminal score and prefix evidence rate of the greedy held-out chains of the dense, progress and outcome arms at the
+first and last checkpoint, under the Qwen2.5-Math and Math-Shepherd process reward models and, for the terminal
+score, the two Skywork scorers of the training run, with the seed range at the last checkpoint. Pure plotter over
 results/training/cross_family_scoring.json and results/training/dense_reward_four_arm_analysis.json (the seed ranges
 of the two Skywork scorers).
 """
@@ -29,8 +29,7 @@ STYLE_KEY = {"qwen_prm": "qwen-prm-7b", "shepherd": "math-shepherd-7b", "skywork
 ROLE = {"skywork_1p5b": " (training)", "skywork_7b": " (held out)"}
 
 # Two lines each, so the labels of neighboring arms stay apart at print size.
-ARM_LABEL = {"dense": "dense log-odds\nreward", "progress": "progress\nreward", "outcome": "outcome\nonly",
-             "terminal": "terminal\nbonus"}
+ARM_LABEL = {"dense": "dense log-odds\nreward", "progress": "progress\nreward", "outcome": "outcome\nonly"}
 
 
 def _figure(out: dict[str, Any], by_arm: dict[str, Any], path: Path) -> Path:

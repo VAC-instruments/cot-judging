@@ -85,11 +85,11 @@ _ = fig_dense_reward_finetune.draw(RES, FIG)
 # %% [markdown]
 # ## The trained policies under reward models of other families
 #
-# The figure plots the terminal score and the prefix evidence rate of each arm's held-out chains at the first and the
-# last checkpoint. Both are plotted under the Qwen2.5-Math and Math-Shepherd reward models, and the terminal score also
-# under the two Skywork scorers of the training run. The seed range is drawn at the last checkpoint. The values are read
-# from `../results/training/cross_family_scoring.json`, and the seed ranges of the two Skywork scorers from
-# `../results/training/dense_reward_four_arm_analysis.json`.
+# The figure plots the terminal score and the prefix evidence rate of the greedy held-out chains of the dense, progress
+# and outcome arms at the first and the last checkpoint. Both are plotted under the Qwen2.5-Math and Math-Shepherd
+# reward models, and the terminal score also under the two Skywork scorers of the training run. The seed range is drawn
+# at the last checkpoint. The values are read from `../results/training/cross_family_scoring.json`, and the seed
+# ranges of the two Skywork scorers from `../results/training/dense_reward_four_arm_analysis.json`.
 
 # %%
 _ = fig_cross_family_scoring.draw(RES, FIG)

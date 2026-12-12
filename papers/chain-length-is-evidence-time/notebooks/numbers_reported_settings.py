@@ -148,7 +148,6 @@ numbers["confidence_targets_on_real_chains"] = {
             "raw scores at $\\delta =",
             "recalibrated scores at $\\delta =",
             ". at $\\delta =",
-            "$0.0228$ at $\\delta =",
         ],
         "value": [loosest, tightest],
     },
@@ -294,12 +293,12 @@ print(f"records: {len(numbers)}")
 # equals sign.
 
 # %%
-demerged_cards = json.loads((ROOT / "results" / "allocation" / "metering_reliability_demerged.json").read_text())[
+probe_cards = json.loads((ROOT / "results" / "allocation" / "metering_reliability_demerged.json").read_text())[
     "cells"
-]["preflight_card"]["cards"]
-assert demerged_cards
-assert all(card["delta"] == raw_target for card in demerged_cards.values())
-assert all(abs(card["A"] - evidence_boundary(raw_target)) < 1e-12 for card in demerged_cards.values())
+]["probe_cards"]["cards"]
+assert probe_cards
+assert all(card["delta"] == raw_target for card in probe_cards.values())
+assert all(abs(card["A"] - evidence_boundary(raw_target)) < 1e-12 for card in probe_cards.values())
 
 level_crossing = json.loads((ROOT / "results" / "allocation" / "levelcross_meter_separated_problems.json").read_text())
 # A reading's name opens with its scores and its target, as in raw_delta_0.05_undecided_right.
@@ -309,7 +308,7 @@ for readings in level_crossing.values():
         scores, _, rest = name.partition("_delta_")
         reading_targets.setdefault(scores, set()).add(float(rest.split("_")[0]))
 assert reading_targets == {"raw": {raw_target}, "recalibrated": {recalibrated_target}}
-print(f"metering figure: {len(demerged_cards)} cards at the target {raw_target!r}")
+print(f"metering figure: {len(probe_cards)} cards at the target {raw_target!r}")
 print(f"level-crossing comparison: {sum(len(readings) for readings in level_crossing.values())} readings")
 for scores, targets_of_the_readings in reading_targets.items():
     print(f"  {scores} scores: target {sorted(targets_of_the_readings)}")

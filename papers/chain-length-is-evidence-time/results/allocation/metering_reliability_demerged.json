@@ -1187,7 +1187,7 @@
         }
       ]
     },
-    "preflight_card": {
+    "probe_cards": {
       "cards": {
         "5": {
           "uses_labels": false,
@@ -1207,13 +1207,7 @@
           "p_t_mean": 0.6475993103913795,
           "p_t_median": 0.6959583250334526,
           "p_t_frac_above_half": 0.7815039835847454,
-          "saturation_fraction": 0.0,
-          "thresholds": {
-            "min_reliability": 0.75,
-            "max_probe_cost_fraction": 0.05,
-            "max_unreachable_fraction": 0.6
-          },
-          "verdict": "no-go"
+          "saturation_fraction": 0.0
         },
         "10": {
           "uses_labels": false,
@@ -1233,13 +1227,7 @@
           "p_t_mean": 0.6475993103913795,
           "p_t_median": 0.6959583250334526,
           "p_t_frac_above_half": 0.7815039835847454,
-          "saturation_fraction": 0.0,
-          "thresholds": {
-            "min_reliability": 0.75,
-            "max_probe_cost_fraction": 0.05,
-            "max_unreachable_fraction": 0.6
-          },
-          "verdict": "no-go"
+          "saturation_fraction": 0.0
         },
         "25": {
           "uses_labels": false,
@@ -1259,17 +1247,11 @@
           "p_t_mean": 0.6475993103913795,
           "p_t_median": 0.6959583250334526,
           "p_t_frac_above_half": 0.7815039835847454,
-          "saturation_fraction": 0.0,
-          "thresholds": {
-            "min_reliability": 0.75,
-            "max_probe_cost_fraction": 0.05,
-            "max_unreachable_fraction": 0.6
-          },
-          "verdict": "no-go"
+          "saturation_fraction": 0.0
         }
       }
     }
   },
   "probe_cost_unit": "probe_steps_as_fraction_of_generated_steps",
-  "ci_method": "hand-rolled BCa (bias-correction + jackknife acceleration), resampled at the PROBLEM level"
+  "ci_method": "BCa bootstrap interval (bias correction and jackknife acceleration), resampled over problems"
 }

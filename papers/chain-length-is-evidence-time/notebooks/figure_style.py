@@ -1,7 +1,7 @@
 """Shared style for the paper's figures, so the figure set reads as one visual system.
 
 Figures are drawn at the size they print (the article text block is 6.5 in wide) with 8 pt text, a serif face
-close to the body font, the Okabe-Ito palette, one colour per reward model and one colour per policy across every
+close to the body font, the Okabe-Ito palette, one color per reward model and one color per policy across every
 figure. ``save`` writes a PDF with no creation date, so a rerun writes the same bytes.
 """
 from __future__ import annotations
@@ -86,11 +86,6 @@ def apply() -> None:
         "savefig.pad_inches": 0.02,
         "pdf.fonttype": 42,
     })
-
-
-def apply_default() -> None:
-    """Matplotlib's own defaults, for the appendix figures drawn in that style."""
-    mpl.rcdefaults()
 
 
 def panel_label(ax, letter: str) -> None:

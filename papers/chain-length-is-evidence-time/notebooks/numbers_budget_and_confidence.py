@@ -60,7 +60,7 @@ def close(a: float, b: float, rel: float = 1e-9) -> bool:
 # The budget sweep over the whole panel gives, at each budget, the mean solved fraction of the allocator and of the
 # random priority order (a mean over permutations), and their stored difference. At twelve steps per problem the
 # margin is computed here from the two unrounded arm means and checked against the stored difference. Rounding each
-# mean to three decimals first, as the table prints them, would give a smaller third decimal; the value below is not
+# mean to three decimals first, as the table prints them, gives the same third decimal; the value below is not
 # rounded.
 
 # %%

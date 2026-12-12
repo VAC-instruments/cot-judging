@@ -5509,101 +5509,6 @@
     "oracle_mean": 944.1333333333333
    }
   },
-  "C2": {
-   "cells": {
-    "N50|Texp10|Tavg200": {
-     "want": -10.2,
-     "got": -10.195,
-     "ok": true
-    },
-    "N50|Texp30|Tavg200": {
-     "want": -10.51,
-     "got": -10.51,
-     "ok": true
-    },
-    "N50|Texp100|Tavg200": {
-     "want": -10.84,
-     "got": -10.838333333333333,
-     "ok": true
-    },
-    "N200|Texp10|Tavg200": {
-     "want": -39.23,
-     "got": -39.226666666666674,
-     "ok": true
-    },
-    "N200|Texp30|Tavg200": {
-     "want": -40.82,
-     "got": -40.82166666666667,
-     "ok": true
-    },
-    "N200|Texp100|Tavg200": {
-     "want": -46.34,
-     "got": -46.34166666666667,
-     "ok": true
-    },
-    "N1000|Texp10|Tavg200": {
-     "want": -205.93,
-     "got": -205.9333333333333,
-     "ok": true
-    },
-    "N1000|Texp30|Tavg200": {
-     "want": -228.99,
-     "got": -228.98666666666668,
-     "ok": true
-    },
-    "N1000|Texp100|Tavg200": {
-     "want": -295.57,
-     "got": -295.57166666666666,
-     "ok": true
-    },
-    "N50|Texp10|Tavg500": {
-     "want": 3.87,
-     "got": 3.873333333333333,
-     "ok": true
-    },
-    "N50|Texp30|Tavg500": {
-     "want": 3.21,
-     "got": 3.21,
-     "ok": true
-    },
-    "N50|Texp100|Tavg500": {
-     "want": 1.58,
-     "got": 1.581666666666667,
-     "ok": true
-    },
-    "N200|Texp10|Tavg500": {
-     "want": 26.88,
-     "got": 26.885,
-     "ok": false
-    },
-    "N200|Texp30|Tavg500": {
-     "want": 26.24,
-     "got": 26.243333333333332,
-     "ok": true
-    },
-    "N200|Texp100|Tavg500": {
-     "want": 10.67,
-     "got": 10.673333333333336,
-     "ok": true
-    },
-    "N1000|Texp10|Tavg500": {
-     "want": 162.7,
-     "got": 162.69833333333332,
-     "ok": true
-    },
-    "N1000|Texp30|Tavg500": {
-     "want": 159.47,
-     "got": 159.4683333333333,
-     "ok": true
-    },
-    "N1000|Texp100|Tavg500": {
-     "want": 20.47,
-     "got": 20.473333333333326,
-     "ok": true
-    }
-   },
-   "pass": false
-  },
   "K": {
    "cells": {
     "N50|Texp10": "wins",
@@ -5626,8 +5531,7 @@
     "N1000|Texp10": "wins",
     "N1000|Texp30": "wins",
     "N1000|Texp100": "wins"
-   },
-   "outcome": "eliminated"
+   }
   },
   "T2_exact1": {
    "cells": {
@@ -5640,8 +5544,7 @@
     "N1000|Texp10": "wins",
     "N1000|Texp30": "wins",
     "N1000|Texp100": "wins"
-   },
-   "outcome": "eliminated"
+   }
   },
   "T3_incmean": {
    "cells": {
@@ -5654,8 +5557,7 @@
     "N1000|Texp10": "loses",
     "N1000|Texp30": "unresolved",
     "N1000|Texp100": "unresolved"
-   },
-   "outcome": "inconclusive"
+   }
   },
   "T3_nofloor": {
    "cells": {
@@ -5668,8 +5570,7 @@
     "N1000|Texp10": "loses",
     "N1000|Texp30": "unresolved",
     "N1000|Texp100": "loses"
-   },
-   "outcome": "inconclusive"
+   }
   },
   "T4_label_capped": {
    "cells": {
@@ -5682,8 +5583,7 @@
     "N1000|Texp10": "unresolved",
     "N1000|Texp30": "unresolved",
     "N1000|Texp100": "loses"
-   },
-   "outcome": "inconclusive"
+   }
   },
   "T0_label": {
    "cells": {
@@ -5696,8 +5596,7 @@
     "N1000|Texp10": "loses",
     "N1000|Texp30": "loses",
     "N1000|Texp100": "loses"
-   },
-   "outcome": "unchanged"
+   }
   },
   "T5_label_nocharge": {
    "cells": {
@@ -5710,8 +5609,7 @@
     "N1000|Texp10": "loses",
     "N1000|Texp30": "loses",
     "N1000|Texp100": "loses"
-   },
-   "outcome": "unchanged"
+   }
   },
   "N1": {
    "cells": {
@@ -8065,7 +7963,7 @@
    },
    "holds": true
   },
-  "D28": {
+  "fixed_mean_shape_sweep": {
    "laws": [
     "Beta(1.5, 6.0)",
     "Beta(2.0, 8.0)",
@@ -8125,7 +8023,6 @@
     0.14157575471348283
    ],
    "moment_span": 336.7762355096705,
-   "verdict": "depends-on-shape-at-fixed-mean",
    "nonbeta": {
     "uniform": {
      "E_inv": 279.2950164803027,

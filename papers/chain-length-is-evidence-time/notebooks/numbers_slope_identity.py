@@ -98,12 +98,9 @@ assert close(simulated["A"], canonical["A"])
 # %%
 synthetic_numbers = {
     "_in": "sec:exp-d1",
-    "gap_grid_ends": {"at": "six-point grid", "value": [min(gaps), max(gaps)]},
-    "closed_form_slope_on_the_grid": {
-        "at": ["six-point grid", "closed form"],
-        "value": canonical["slope_wald_closed_form"],
-    },
-    "exact_mean_stopping_time_slope": {"at": "exact mean stopping times", "value": canonical["slope_exact"]},
+    "gap_grid_ends": {"value": [min(gaps), max(gaps)]},
+    "closed_form_slope_on_the_grid": {"value": canonical["slope_wald_closed_form"]},
+    "exact_mean_stopping_time_slope": {"value": canonical["slope_exact"]},
     "simulated_slope_against_the_gap": {"at": "\\hat s_\\Delta", "value": simulated["slope_log_T_vs_log_Delta"]},
     "simulated_slope_against_the_rate": {"at": "\\hat s_K", "value": simulated["slope_log_T_vs_log_K"]},
 }

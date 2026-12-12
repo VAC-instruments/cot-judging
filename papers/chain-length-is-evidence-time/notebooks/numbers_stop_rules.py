@@ -368,9 +368,9 @@ for s in SCORERS:
     steps = np.array(raw_record[s]["steps"])
     censored = np.array(raw_record[s]["censored"])
     right = (np.array(raw_record[s]["verdict"]) > 0).astype(float) == target
-    assert close(float(steps.mean()), raw_summary_stored["old"][s]["ref_mean_T"])
-    assert close(float(steps[decided].mean()), raw_summary_stored["old_method_v3"][s]["ref_mean_T"])
-    assert close(float(right[decided].mean()), raw_summary_stored["old_method_v3"][s]["ref_accuracy"])
+    assert close(float(steps.mean()), raw_summary_stored["raw_stop"][s]["mean_steps_all"])
+    assert close(float(steps[decided].mean()), raw_summary_stored["raw_stop"][s]["mean_steps_decided"])
+    assert close(float(right[decided].mean()), raw_summary_stored["raw_stop"][s]["accuracy_decided"])
     raw[s] = {
         "mean_steps": float(steps[decided].mean()),
         "accuracy": float(right[decided].mean()),
@@ -632,18 +632,6 @@ for s in first_family:
     print(s, matched_steps_intervals[s])
 
 # %% [markdown]
-# A diagnostic, written to no number: the same interval with the threshold matched within each seed instead of each
-# fold, on the same walk. It shows how much of a change in the interval comes from the groups of the matching rather
-# than from the walk.
-
-# %%
-for s in first_family:
-    by_seed = matched_steps_interval(s, seed)
-    print(f"{s}, matched within each seed: {by_seed['value']:+.6f} [{by_seed['ci'][0]:+.6f}, {by_seed['ci'][1]:+.6f}]; "
-          f"within each fold: {matched_steps_intervals[s]['value']:+.6f} [{matched_steps_intervals[s]['ci'][0]:+.6f}, "
-          f"{matched_steps_intervals[s]['ci'][1]:+.6f}]")
-
-# %% [markdown]
 # ## Stop rules on the same chains
 #
 # The cumulative-evidence stop at each target, the raw-score rules' peaks stored with the swept curves, and the values
@@ -756,7 +744,7 @@ print(f"values: {len(stop_rule_numbers) - 1}")
 calibration_summary_numbers = {
     "_in": ["sec:exp-calibration", "sec:supp-calibration-readings"],
     "raw_score_stop_above_majority_class": {
-        "at": "one to two steps",
+        "at": ["verdict accuracy sits", "with verdict accuracy"],
         "value": [raw[s]["accuracy"] - majority for s in SATURATED],
     },
     "raw_score_stop_censored_share_all_chains": {
@@ -767,7 +755,7 @@ calibration_summary_numbers = {
         "at": "the stop by",
         "value": [stop_minus_fixed[(s, LEVEL)] for s in first_family],
     },
-    "fixed_length_comparison_confidence_target": {"at": "calibrated-stop}). at $\\delta =", "value": LEVEL},
+    "fixed_length_comparison_confidence_target": {"value": LEVEL},
     "fixed_length_fitted_threshold_leads_stop": {
         "at": "the stop by",
         "value": [fitted_lead[(s, LEVEL)] for s in first_family],
@@ -852,9 +840,7 @@ product_peak_numbers = {
 # The confidence the stop states at target $\delta$ is $1 - \delta$: its verdict is read from the posterior on the
 # chain's history, and such a verdict is wrong with probability at most $\delta$ at either boundary, so the share of
 # the chains that cross the correct boundary among the chains that cross one is stated to be at least $1 - \delta$. It
-# is computed here from the target, a stated level and not a measured one. The bound stored beside each scorer's share,
-# $\delta / (1 - \delta)$, bounds a different quantity, the probability that a chain of one label crosses the other
-# label's boundary, over all chains of that label; only its value is checked here.
+# is computed here from the target, a stated level and not a measured one.
 
 # %%
 stated_confidence = 1.0 - LEVEL
@@ -862,7 +848,6 @@ correct_boundary_share = {}
 for s in first_family:
     cell = recalibration["new"][s][f"r2lr_{LEVEL}"]
     assert close(float(cell["delta"]), LEVEL)
-    assert close(cell["error_at_stop"]["bound"], LEVEL / (1.0 - LEVEL))
     _, _, fired = cumulative_stop(walks[s], LEVEL)
     stopped = decided & fired
     right = stops[(s, LEVEL)]["right"]

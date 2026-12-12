@@ -77,7 +77,10 @@
    "sec:supp-calibration-readings"
   ],
   "raw_stop_above_majority_class": {
-   "at": "one to two steps,",
+   "at": [
+    "verdict accuracy sits",
+    "with verdict accuracy"
+   ],
    "qwen": 0.08164567054696215,
    "math_shepherd": 0.09950566097911018
   },
@@ -135,7 +138,7 @@
  "real_chain_findings_summary": {
   "_in": "sec:eval-real-summary",
   "raw_stop_above_majority_class": {
-   "at": "one to two steps,",
+   "at": "steps on average,",
    "qwen": 0.08164567054696215,
    "math_shepherd": 0.09950566097911018
   },

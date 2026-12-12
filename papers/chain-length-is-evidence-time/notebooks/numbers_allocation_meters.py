@@ -22,20 +22,20 @@
 #
 # It reads the stored summaries `../results/allocation/metering_reliability_demerged.json`,
 # `../results/allocation/levelcross_meter_demerged.json` and `../results/allocation/rate_to_cost_demerged.json` (the 350
-# separated problems, on raw scores), `../results/allocation/levelcross_meter_separated_problems.json` and
-# `../results/allocation/metering_and_transfer_full_count.json` (the 350 separated problems, each committed chain counted
-# in full), the held-out readings of `../results/allocation/reanalysis_independent_port.json`, and one setting of the
-# run not stored in those summaries from `../configs/allocation_meters.json`, whose entry describes the setting in plain
-# words. Most values are stored values or parameters of the run. The rest is arithmetic on stored values: the
-# reliability of a probe as long as one split half, and correlations divided by the square root of a probe's reliability
-# (the disattenuated correlations). The same arithmetic gives the budget per problem at which the whole panel's bill
-# (every solvable problem funded, plus exploration) fits, and the paired difference largest in magnitude over three
-# meters. It also gives the smallest and largest of a set of stored values where the text prints a range, and two
-# bounds rounded outward at two decimals.
+# problems of the cached panel, on raw scores), `../results/allocation/levelcross_meter_separated_problems.json` and
+# `../results/allocation/metering_and_transfer_full_count.json` (the 350 problems of the cached panel, each committed
+# chain counted in full), the held-out readings of `../results/allocation/reanalysis_independent_port.json`, and one
+# setting of the run not stored in those summaries from `../configs/allocation_meters.json`, whose entry describes the
+# setting in plain words. Most values are stored values or parameters of the run. The rest is arithmetic on stored
+# values: the reliability of a probe as long as one split half, and correlations divided by the square root of a probe's
+# reliability (the disattenuated correlations). The same arithmetic gives the budget per problem at which the whole
+# panel's bill (every solvable problem funded, plus exploration) fits, and the paired difference largest in magnitude
+# over three meters. It also gives the smallest and largest of a set of stored values where the text prints a range, and
+# two bounds rounded outward at two decimals.
 #
-# Each value is written with the label of the part of the paper that reports its analysis (`_in`) and the words just
-# before the number (`at`), so that it is compared only with the number printed there. The output is
-# `../results/numbers_allocation_meters.json`. It runs on a CPU in a few seconds.
+# Each value is written with the label of the part of the paper that reports its analysis (`_in`). A value the paper
+# prints also has the words just before the number (`at`), so that it is compared only with the number printed there.
+# The output is `../results/numbers_allocation_meters.json`. It runs on a CPU in a few seconds.
 
 # %% [markdown]
 # Before the first run, install the pinned packages from this directory: `pip install -r ../requirements.txt`.
@@ -100,9 +100,10 @@ for key, entry in config.items():
 # A disattenuated correlation is the magnitude of the ten-step correlation over the square root of the ten-step
 # reliability.
 #
-# The summary read here counts the 350 separated problems one by one. Two numbers are bounds: the largest loss in
+# The summary read here covers the 350 problems of the cached panel. Two numbers are bounds: the largest loss in
 # magnitude the paired interval admits, and how close the disattenuated disjoint estimates come to the full-chain rate.
-# Each is the stored value rounded outward at two decimals, so that the rounded value is still a bound.
+# Each is the stored value rounded outward at two decimals, so that the rounded value is still a bound. The paper
+# prints neither bound in this form.
 
 # %%
 metering = load("metering_reliability_demerged.json")
@@ -193,7 +194,7 @@ metering_numbers = {
         "value": [abs(two_withheld["curve"][shortest]["rho"]), abs(two_withheld["curve"][longest]["rho"])],
     },
     "two_chains_withheld_paired_interval": {"at": "probe minus full-chain rate", "value": two_withheld["excess_ci"]},
-    "two_chains_withheld_largest_loss_admitted": {"at": "a loss of up to", "value": rounded_outward(largest_loss, 2)},
+    "two_chains_withheld_largest_loss_admitted": {"value": rounded_outward(largest_loss, 2)},
     "same_chain_ten_step_correlation": {"at": "$10$-step rank correlation rises to", "value": same_rho10},
     "same_chain_excess_over_full_chain": {
         "at": "excess over the full-chain rate of",
@@ -201,22 +202,19 @@ metering_numbers = {
         "ci": same_chain_arm["excess_ci"],
     },
     "same_chain_against_ceiling": {
-        "at": ["excluding zero", "divided by"],
         "correlation": same_rho10,
         "ceiling": ceiling10,
     },
-    "same_chain_disattenuated": {"at": "divided by", "value": abs(same_rho10) / math.sqrt(r10)},
+    "same_chain_disattenuated": {"value": abs(same_rho10) / math.sqrt(r10)},
     "full_chain_rate_correlation_magnitudes": {
         "at": "full-chain rate",
         "same_chains": abs(same_chain_arm["true_K"]["rho"]),
         "one_two_four_chains_withheld": withheld_full_chain,
     },
     "withheld_disattenuated_one_two_four_chains": {
-        "at": "estimates disattenuate to",
         "value": withheld_disattenuated,
     },
     "withheld_disattenuated_largest_gap_to_full_chain_rate": {
-        "at": "chains withheld for the probe",
         "value": rounded_outward(largest_gap, 2),
     },
     "label_free_card_at_ten_steps": {
@@ -346,14 +344,14 @@ levelcross_numbers = {
 print(f"probe cells at the main error level: {len(probe)}, values: {len(levelcross_numbers) - 1}")
 
 # %% [markdown]
-# ### The same meters on the 350 separated problems
+# ### The same meters with each committed chain counted in full
 #
 # The summary `../results/allocation/levelcross_meter_separated_problems.json` contains the four meters read on the 350
-# separated problems, with each committed chain counted in full, at a five-step and a ten-step probe. Each cell is one
-# reading and one probe depth: raw scores at an error level of 0.05, or the held-out recalibration at an error level of
-# 0.2, with undecided chains counted wrong or counted correct. `S_LLR_over_A` is the signed cumulative statistic with the
-# recalibration's intercept and `S_LLR_over_A_nob0` the same statistic without the intercept; `channel_B` gives each
-# meter's area under the curve for the problems no withheld chain solves.
+# problems of the cached panel, with each committed chain counted in full, at a five-step and a ten-step probe. Each
+# cell is one reading and one probe depth: raw scores at an error level of 0.05, or the held-out recalibration at an
+# error level of 0.2, with undecided chains counted wrong or counted correct. `S_LLR_over_A` is the signed cumulative
+# statistic with the recalibration's intercept and `S_LLR_over_A_nob0` the same statistic without the intercept;
+# `channel_B` gives each meter's area under the curve for the problems no withheld chain solves.
 #
 # Each range printed in the text is written as its smallest and largest stored values. Two ranges are written here,
 # each pooled over the three model-and-subject groups under the recalibration, at both probe depths and both label
@@ -370,20 +368,20 @@ raw_correct_five = cells_by_reading["raw_delta_0.05_undecided_right|m5"]["channe
 cost_advantages = [cell[s]["d_abs_rho"][0] for cell in recalibrated for s in ("crossing_rate", "S_LLR_over_A")]
 with_intercept_areas = [cell["channel_B"]["S_LLR_over_A"]["auc_unrecoverable"] for cell in recalibrated]
 
-levelcross_numbers["separated_problems_recalibrated_cost_advantage_range"] = {
+levelcross_numbers["recalibrated_cost_advantage_range"] = {
     "at": "cost better than the mean rate",
     "value": [min(cost_advantages), max(cost_advantages)],
 }
-levelcross_numbers["separated_problems_solvability_undecided_counted_correct_five_step_probe"] = {
+levelcross_numbers["solvability_undecided_counted_correct_five_step_probe"] = {
     "at": "chains counted correct",
     "signed_cumulative_area": raw_correct_five["S_LLR_over_A"]["auc_solvable_harness_convention"],
     "mean_rate_area": raw_correct_five["mean_rate"]["auc_solvable_harness_convention"],
 }
-levelcross_numbers["separated_problems_unrecoverable_area_with_intercept_range"] = {
+levelcross_numbers["unrecoverable_area_with_intercept_range"] = {
     "at": "signed cumulative statistic",
     "value": [min(with_intercept_areas), max(with_intercept_areas)],
 }
-print(f"values on the separated problems: 3, values in the group: {len(levelcross_numbers) - 1}")
+print(f"values with each committed chain counted in full: 3, values in the group: {len(levelcross_numbers) - 1}")
 
 # %% [markdown]
 # ## The probe's rate against cost, and where the budget binds
@@ -421,69 +419,68 @@ assert headline["budget_mult"] < release < first_free["budget_mult"]
 rate_numbers = {
     "_in": ["sec:metering-bindingness", "sec:supp-allocator-readings", "ledgeralloc-ttc-allocation", "sec:allocator"],
     "controller_cost_solvable_two_probe_chains": {
-        "at": ["three-step probe", "among the solvable problems at"],
+        "at": "at Spearman",
         "value": two["rows"]["infosat_solvable"]["rho"],
     },
-    "solvability_two_probe_chains": {"at": "rate ranks solvability at", "value": two["rows"]["solvability_channel"]["rho"]},
-    "controller_cost_solvable_same_chain": {"at": "controller cost rises to", "value": same_solvable["rho"]},
+    "solvability_two_probe_chains": {"value": two["rows"]["solvability_channel"]["rho"]},
+    "controller_cost_solvable_same_chain": {"at": "the same-chain value,", "value": same_solvable["rho"]},
     "controller_cost_solvable_one_two_four_probe_chains": {
-        "at": ["it falls to", "the correlation is"],
         "value": [r["rho"] for r in solvable],
     },
-    "shared_prefix_inflation_one_two_four_probe_chains": {"at": "shared prefix is thus", "value": inflation},
+    "shared_prefix_inflation_one_two_four_probe_chains": {"value": inflation},
     "three_step_probe": {
-        "at": "three-step probe has reliability",
         "reliability": two["reliability_at_T_exp"],
         "ceiling": two["sqrt_R"],
     },
     "same_chain_disattenuation": {
-        "at": "so the same-chain",
         "correlation": same_solvable["rho"],
         "disattenuated": same_solvable["rho"] / same_chain["sqrt_R"],
     },
     "disattenuated_one_two_four_probe_chains": {
-        "at": "estimates disattenuate to",
         "value": [r["disattenuated_rho"] for r in solvable],
     },
     "whole_panel_release": {
-        "at": "constraint releases at",
+        "at": "and at",
         "bill_to_fund_every_solvable_problem": panel["bill_to_fund_all_solvable"],
         "exploration_steps": panel["exploration_cost_total"],
         "steps_per_problem": release,
     },
     "resampled_subsets": {
-        "at": "twelve resampled",
+        "at": "averaged over",
         "count": panel["n_seed_subsets"],
         "share_of_problems": run["resampled_subset_fraction"],
     },
-    "worst_subset_release_steps_per_problem": {"at": "the worst subset's,", "value": panel["bindingness_point_BoverN"]},
-    "margin_over_random_order_at_headline_budget": {"at": "has shrunk to", "value": headline["ledger_minus_random_bca"]},
-    "oracle_solved_fraction_at_first_free_budget": {"at": "difficulty oracle's", "value": first_free["oracle"]},
+    "worst_subset_release_steps_per_problem": {"value": panel["bindingness_point_BoverN"]},
+    "margin_over_random_order_at_headline_budget": {
+        "at": "over the random order is",
+        "value": headline["ledger_minus_random_bca"],
+    },
+    "oracle_solved_fraction_at_first_free_budget": {"value": first_free["oracle"]},
     "margin_over_random_order_whole_panel_binding_budgets": {
-        "at": "of the random order, is",
         "budgets_per_problem": [r["budget_mult"] for r in lower],
         "value": [r["ledger_minus_random_bca"] for r in lower],
     },
     "margin_over_random_order_subset_mean_binding_budgets": {
-        "at": "differ by",
         "value": [r["ledger_minus_random"] for r in lower],
     },
     "margin_intervals_binding_budgets": {
-        "at": "accelerated intervals of",
         "value": [r["ledger_minus_random_bca_ci"] for r in lower],
     },
-    "margin_interval_at_headline_budget": {"at": "the same interval is", "value": headline["ledger_minus_random_bca_ci"]},
+    "margin_interval_at_headline_budget": {
+        "at": "over the random order is",
+        "value": headline["ledger_minus_random_bca_ci"],
+    },
 }
 print(f"budgets: {len(grid)} ({len(binding)} binding), values: {len(rate_numbers) - 1}")
 
 # %% [markdown]
-# ### The same checks on the 350 separated problems, each committed chain counted in full
+# ### The same checks with each committed chain counted in full
 #
-# The summary `../results/allocation/metering_and_transfer_full_count.json` gives, for the 350 separated problems with
-# each committed chain counted in full as cost, a reading under the held-out recalibration at an error level of 0.2:
-# the three-step probe's reliability `R3`, its square root, and the same-chain rank correlation with cost (estimate
-# first, then its interval), with undecided chains counted wrong or counted correct. A disattenuated correlation is
-# that correlation over the square root of the reliability.
+# The summary `../results/allocation/metering_and_transfer_full_count.json` gives, for the 350 problems of the cached
+# panel with each committed chain counted in full as cost, a reading under the held-out recalibration at an error level
+# of 0.2: the three-step probe's reliability `R3`, its square root, and the same-chain rank correlation with cost
+# (estimate first, then its interval), with undecided chains counted wrong or counted correct. A disattenuated
+# correlation is that correlation over the square root of the reliability.
 
 # %%
 full_count = json.loads((RES / "allocation" / "metering_and_transfer_full_count.json").read_text())
@@ -494,15 +491,14 @@ assert close(held_out_wrong["R3"], held_out_right["R3"])
 assert all(close(math.sqrt(c["R3"]), c["sqrtR3"]) for c in (held_out_wrong, held_out_right))
 assert all(close(abs(c["same_chain_rho"][0]) / c["sqrtR3"], c["disatt_same"]) for c in (held_out_wrong, held_out_right))
 
-rate_numbers["held_out_three_step_probe_reliability"] = {"at": "$R(3)$ is", "value": held_out_wrong["R3"]}
+rate_numbers["held_out_three_step_probe_reliability"] = {"value": held_out_wrong["R3"]}
 rate_numbers["held_out_same_chain_full_count"] = {
-    "at": ["same-chain correlations", "undecided chains counted wrong", "them counted correct"],
     "correlation_undecided_wrong": held_out_wrong["same_chain_rho"][0],
     "correlation_undecided_right": held_out_right["same_chain_rho"][0],
     "disattenuated_undecided_wrong": held_out_wrong["same_chain_rho"][0] / held_out_wrong["sqrtR3"],
     "disattenuated_undecided_right": held_out_right["same_chain_rho"][0] / held_out_right["sqrtR3"],
 }
-print(f"values on the separated problems: 2, values in the group: {len(rate_numbers) - 1}")
+print(f"values with each committed chain counted in full: 2, values in the group: {len(rate_numbers) - 1}")
 
 # %% [markdown]
 # ### The ten-step probe under the held-out recalibration
@@ -538,11 +534,11 @@ print({name: [round(x, 6) for x in cell["m10_ci"]] + [cell["n_solvable"]] for na
 # %% [markdown]
 # ## The pooled areas of the statistics free of the intercept
 #
-# One more range on the 350 separated problems is printed in the text. It is read under the held-out recalibration at an
-# error level of 0.2, with undecided chains counted wrong. Its values are areas under the curve for the problems
-# unsolvable on their withheld chains, pooled over the three model-and-subject groups. Two statistics free of the
-# recalibration's intercept are read, the mean rate and `S_LLR_over_A_nob0`, each at the five-step and the ten-step
-# probe. The smallest and the largest of these four areas are written as one entry.
+# One more range on the 350 problems of the cached panel is printed in the text. It is read under the held-out
+# recalibration at an error level of 0.2, with undecided chains counted wrong. Its values are areas under the curve for
+# the problems unsolvable on their withheld chains, pooled over the three model-and-subject groups. Two statistics free
+# of the recalibration's intercept are read, the mean rate and `S_LLR_over_A_nob0`, each at the five-step and the
+# ten-step probe. The smallest and the largest of these four areas are written as one entry.
 
 # %%
 wrong_labels = [v for k, v in cells_by_reading.items() if k.startswith("recalibrated_delta_0.2_undecided_wrong|")]
@@ -552,11 +548,11 @@ pooled_free_areas = [
 ]
 print("pooled areas free of the intercept, undecided counted wrong:", [round(x, 6) for x in pooled_free_areas])
 
-levelcross_numbers["separated_problems_unsolvable_area_without_intercept_pooled_range"] = {
+levelcross_numbers["unsolvable_area_without_intercept_pooled_range"] = {
     "at": "withheld chains at an area under the curve",
     "value": [min(pooled_free_areas), max(pooled_free_areas)],
 }
-print(f"values on the separated problems: 1, values in the group: {len(levelcross_numbers) - 1}")
+print(f"values with each committed chain counted in full: 1, values in the group: {len(levelcross_numbers) - 1}")
 
 # %% [markdown]
 # ## Writing the numbers

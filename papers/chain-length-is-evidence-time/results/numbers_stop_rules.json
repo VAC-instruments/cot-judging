@@ -227,7 +227,10 @@
    "sec:supp-calibration-readings"
   ],
   "raw_score_stop_above_majority_class": {
-   "at": "one to two steps",
+   "at": [
+    "verdict accuracy sits",
+    "with verdict accuracy"
+   ],
    "value": [
     0.08164567054696215,
     0.10030298198054532
@@ -248,7 +251,6 @@
    ]
   },
   "fixed_length_comparison_confidence_target": {
-   "at": "calibrated-stop}). at $\\delta =",
    "value": 0.05
   },
   "fixed_length_fitted_threshold_leads_stop": {

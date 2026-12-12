@@ -30,8 +30,8 @@ The stored file has four stages:
     probability is `p_c(t) = max(0.501, 0.70 - alpha (t - 1))`, and the update uses `p_c(t)`. For `alpha` in
     (0, 0.0001, 0.0002, 0.0005, 0.001), 200 chains each (seeds 31 to 230, cap 100,000 steps). A row gives the
     stopping-step statistics; `bar_K_mean`, the mean over chains of the information per step up to the stop;
-    `T_iid_pred = A / K(0)` and `T_pred_using_realized_bar_K = A / bar_K_mean`, each with its ratio to the mean
-    stopping step; and `S_inf_theoretical`, the information `KL(Bern(0.70 - alpha t) || Bern(0.50))` summed from
+    `T_iid_pred = A / K(0)` and `T_pred_using_realized_bar_K = A / bar_K_mean`, with the ratio of the mean
+    stopping step to each; and `S_inf_theoretical`, the information `KL(Bern(0.70 - alpha t) || Bern(0.50))` summed from
     `t = 0` to `int((0.70 - 0.50) / alpha)`, the steps before `p_c` reaches 0.50 (infinite at alpha 0). The flag
     `saturating_regime` marks `S_inf < 1.5 A`.
   * D5, a step budget spread over problems (`d5_run`). For `N` in (50, 200, 1000) problems and population seeds
@@ -52,25 +52,23 @@ The stored file has four stages:
     mean over seeds of `1 / (mean gap)^2`, not a mean of `1 / Delta_i^2`. `sqrt_NB_predict` is `sqrt(N B)`.
 
 Most problems tie at the floor of the two-phase lower bound, `KL(Bern(0.501) || Bern(0.5))`, so the order among tied
-problems decides which of them are funded. That order comes from numpy's default `argsort`. The order it gives to
-ties depends on the numpy build and the CPU; `d5_two_phase` also offers fixed tie rules. On the x86-64 Linux machine
-checked (numpy 2.4.4, AVX-512), the default `argsort` is vectorized, and the two-phase counts at `T_avg` 200 and 500
-differ from the stored ones, as do the means, regrets and standard errors computed from them. With numpy's dispatched
-CPU features turned off, the same machine reproduces every stored count. To turn them off, set
-`NPY_DISABLE_CPU_FEATURES` to the features that `numpy._core._multiarray_umath.__cpu_dispatch__` lists and the CPU
-supports (`X86_V3,X86_V4,AVX512_ICL` there). Then 23 values still differ in their last bits, each by less than 1e-15
-in relative terms: two `Q_sum_mean` values and three fitted slopes and intercepts of D1, and 18 `Delta_max` values
-of D5.
+problems decides which of them are funded. The stored run took that order from the default `argsort` of numpy 2.1.3 on
+arm64; `d5_two_phase` also offers fixed tie rules. Where numpy dispatches a vectorized `argsort`, set
+`NPY_DISABLE_CPU_FEATURES` to the features listed by `numpy._core._multiarray_umath.__cpu_dispatch__` and supported by
+the CPU (`X86_V3,X86_V4,AVX512_ICL` on the x86-64 machine checked, with AVX-512 and numpy 2.4.4). With that setting,
+that machine reproduces every stored count, and every other value but the wall-clock times agrees with the stored file
+to a relative 1e-15.
 
 Five more stages run from their own functions, with their own settings. They are not in the stored file.
 
-  * D6 (`d6_run`): from `n` observations at `p_c = 0.65` and a Beta(2, 8) prior on `p_c`, the stopping step predicted
-    from the posterior and a PAC-Bayes band, against fresh chains, for `n` in (10, 50, 100, 500).
+  * D6 (`d6_run`): from `n` observations at `p_c = 0.65` and a Beta(2, 8) prior on `p_c`, the plug-in stopping step of
+    the posterior and the band `T_band`, an ad hoc inflation of the plug-in, against fresh chains, for `n` in (10, 50,
+    100, 500).
   * D7 (`d7_run`): half the problems come from one gap population and half from another (benign: Beta(2, 8), then
     Beta(3, 5); harsh: Beta(2, 8), then Beta(2, 30)). One two-phase run over all problems with the whole budget is
     compared with two runs, one on each half with half the budget.
-  * D8 (`d8_run`): the mean stopping step at gaps (0.05, 0.10, 0.15, 0.20, 0.30) against `A / K`, the
-    Wald-Bartlett form `(A / K) tanh(A K / var)`, with `var` the variance of a step's log-likelihood ratio, and the
+  * D8 (`d8_run`): the mean stopping step at gaps (0.05, 0.10, 0.15, 0.20, 0.30) against `A / K`,
+    Wald's approximation `(A / K) tanh(A K / var)`, with `var` the variance of a step's log-likelihood ratio, and the
     Brownian limit `(A / 2) tanh(A / 2) / Delta^2`.
   * D9 (`d9_run`): the D5 comparison at `N = 200`, `T_avg = 500` and `T_exp = 30` over five gap populations, with a
     least-squares line of the two-phase regret against `sqrt(N B E[Delta^-2])`.
@@ -110,7 +108,8 @@ import numpy as np
 _HERE = Path(__file__).resolve().parent
 
 DEFAULT_OUT: Path = Path(tempfile.gettempdir()) / "synthetic_stages.json"
-# The stored file, which a run with the command line's defaults reproduces.
+# The stored file, reproduced by a run with the command line's defaults wherever numpy's `argsort` gives ties
+# the stored order (see the module docstring).
 STORED_OUT: Path = _HERE.parent / "results" / "synthetic" / "synthetic_stages.json"
 # The stages `run_all` runs, in the order of the output's keys. D10 runs from its own function.
 STAGES: tuple[str, ...] = ("d1", "d2", "d3", "d5", "d6", "d7", "d8", "d9")
@@ -331,7 +330,8 @@ def d2_sweep(
             if r["correct"]:
                 n_correct += 1
         Ts = np.array(Ts, dtype=float)
-        # Theoretical: T* <= (log N + log delta^-1) / K_min + O(1)
+        # Theorem: E[T*] <= (log N + log delta^-1) / K_min + O(sqrt((log N + log delta^-1) log N) / K_min).
+        # `bound` is the leading term.
         bound = (math.log(N) + math.log(1.0 / (1.0 - delta_target))) / K_min
         wald_only = A / K_min  # binary-only term, for reference
         summary.append({
@@ -416,9 +416,10 @@ def d3_sweep(
     if alphas is None:
         # With p_correct_0 = 0.70 and p_wrong = 0.50, K_0 = 0.082. The information left before p_c reaches 0.50 is
         # S_inf = sum_t KL(Bern(0.70 - alpha t) || Bern(0.50)), about 2 (0.20)^3 / (3 alpha) = 0.0053 / alpha, since
-        # the KL term is about 2 (p - 0.5)^2. S_inf falls below A = log 19 = 2.94 for alpha above about 0.0018, where
-        # a chain can run out of information before it crosses. Every alpha of this grid is below that level: S_inf
-        # at alpha 0.001 is 5.46. The row's flag saturating_regime marks S_inf < 1.5 A.
+        # the KL term is about 2 (p - 0.5)^2. S_inf falls below A = log 19 = 2.94 for alpha above about 0.0018.
+        # Every alpha of this grid is below that level (S_inf at alpha 0.001 is 5.46), yet at alpha 0.0005 and 0.001
+        # some chains are still undecided when the gap closes near t = 0.2 / alpha and run to the step cap (1 and 21
+        # of 200 in the stored run). The row's flag saturating_regime marks S_inf < 1.5 A.
         alphas = [0.0, 0.0001, 0.0002, 0.0005, 0.001]
     A = math.log(delta_target / (1 - delta_target))
     summary = []
@@ -513,9 +514,10 @@ def d5_oracle_static(
     Deltas: np.ndarray, B: int, delta_target: float, p_wrong: float = 0.5, max_T: int = 100_000, seed_base: int = 0
 ) -> D5Result:
     """Oracle that knows {Delta_i}: greedy on T_i^* = A/K_i, ascending.
-    A problem counts as solved iff its SPRT terminates at the correct
-    boundary within the remaining budget; if max_T is hit, it does not
-    count as solved (and the budget is consumed up to remaining).
+    A problem counts as solved iff its SPRT stops at the correct boundary
+    within the remaining budget. A chain still undecided at its cap,
+    min(max_T, remaining budget), does not count; the charge is its steps
+    up to the cap.
     """
     A = math.log(delta_target / (1 - delta_target))
     Ts_required = []
@@ -599,9 +601,10 @@ def d5_two_phase(
     Most problems tie at the LCB floor kl_bern(p_wrong + 1e-3, p_wrong), so the
     order inside a tie group decides which of them are funded. ``tie_break``
     sets that order:
-      None      np.argsort(-K_lcb), numpy's default sort, as every stored stage
-                ran. Its tie order is arbitrary and differs between numpy
-                builds and platforms.
+      None      np.argsort(-K_lcb), numpy's default sort, the rule of every
+                stage of this script and of its stored outputs,
+                results/synthetic/synthetic_stages*.json. Its tie order is
+                arbitrary and differs between numpy builds and platforms.
       "stable"  ties in index order.
       "random"  ties in a uniformly random order drawn from ``tie_rng``.
       callable  ``tie_break(K_lcb)`` returns the order; it must be a
@@ -609,8 +612,8 @@ def d5_two_phase(
     ``solve_one`` replaces ``_sprt_solve_one`` in phase 2 (same arguments, same
     results), so a caller can share chain simulations across calls. Phase 1 and
     its random draws are the same under every option. The defaults reproduce
-    the stored stages where numpy's default argsort orders ties as it did in
-    the stored run, as numpy's generic sort does (see the module docstring).
+    the stored stages wherever numpy's default argsort gives ties the stored
+    order (see the module docstring).
     """
     N = len(Deltas)
     K_lcb = np.zeros(N)
@@ -734,7 +737,7 @@ def d5_run(
 
 
 # ---------------------------------------------------------------------------
-# D6: PAC-Bayes calibration
+# D6: Chain length under a calibration posterior
 #
 # A calibration set of n reward observations gives the posterior
 # nu_n = Beta(alpha + sum y, beta + sum (1-y)) on the reward probability p_c of
@@ -743,7 +746,7 @@ def d5_run(
 #   - Wald's T_star = A / K at the true p_c;
 #   - T_post_mean = A / (2 max(E_nu[Delta], 0.005)^2) and
 #     T_post_secmom = A / (2 E_nu[Delta^2]);
-#   - the PAC-Bayes band
+#   - the band, an ad hoc inflation of T_post_secmom,
 #     T_band = A / (2 E_nu[Delta^2]) * (1 + (KL/n) / (2 E_nu[Delta^2])),
 #     the first-order expansion of A / (2 E_nu[Delta^2] - KL/n), with
 #     KL = KL(nu_n || prior).
@@ -769,14 +772,13 @@ def d6_run(
     base_seed: int = 0,
 ) -> dict:
     """For each calibration size n in n_calibs, sample n PRM observations,
-    form the Beta posterior on p_c, compute the PAC-Bayes-predicted T*, and
+    form the Beta posterior on p_c, compute the plug-ins and the band T_band, and
     run a fresh chain to compare.
 
-    The chain-length predictive is heavy-tailed at small n because the
-    posterior mass on Delta near 0 makes 1/Delta^2 unbounded under nu_n.
-    We report median + 90th-percentile in addition to the mean; the
-    median is the robust point estimate, the 90th-percentile is a
-    one-sided PAC-Bayes-style band.
+    The posterior-mean chain length is infinite at every n: the posterior
+    on p_c keeps positive density at Delta = 0, where 1/Delta^2 is not
+    integrable. We report the median and the 90th percentile in addition
+    to the mean; the median is the robust point estimate.
     """
     if n_calibs is None:
         n_calibs = [10, 50, 100, 500]
@@ -814,7 +816,7 @@ def d6_run(
                   - (a_post + b_post - alpha_prior - beta_prior)
                     * digamma(a_post + b_post))
             kl_per_n = float(kl) / n_calib
-            # PAC-Bayes band:
+            # The band, an ad hoc inflation of T_post_secmom:
             # T_band = A * (1 + KL/n / (2 E[Delta^2])) / (2 E[Delta^2]),
             # the first-order expansion of A / (2 E[Delta^2] - KL/n), defined
             # for every KL/n.
@@ -894,7 +896,7 @@ def d7_run(
         drift_regimes = [
             # benign drift: easier post-shift
             {"name": "benign", "pre": (2.0, 8.0), "post": (3.0, 5.0)},
-            # harsh drift: harder post-shift (post-shift mean Delta ~ 0.06)
+            # harsh drift: harder post-shift (post-shift mean Delta about 0.034)
             {"name": "harsh", "pre": (2.0, 8.0), "post": (2.0, 30.0)},
         ]
     results = []
@@ -1006,8 +1008,8 @@ def d8_run(
     if Deltas is None:
         Deltas = [0.05, 0.10, 0.15, 0.20, 0.30]
     A = math.log(delta_target / (1 - delta_target))
-    # Brownian first-passage prediction (Wald-Bartlett identity for
-    # symmetric SPRT with two boundaries at +/- A): under H_correct with
+    # Brownian first-passage prediction (Wald's expected-sample-size formula
+    # for a symmetric SPRT with two boundaries at +/- A): under H_correct with
     # cumulative LLR drift mu_step = K and step-variance sigma^2_step,
     # the expected time to leave (-A, A) is
     #   E[tau] = (A / mu) * (1 - exp(-2*A*mu/sigma^2))
@@ -1035,7 +1037,7 @@ def d8_run(
         Ts_arr = np.array(Ts, dtype=float)
         K = kl_bern(p_c, p_wrong)
         wald_pred = A / max(K, 1e-12)
-        # Wald-Bartlett (symmetric SPRT, drift mu, variance sigma^2):
+        # Wald's approximation (symmetric SPRT, drift mu, variance sigma^2):
         # use the discrete-LLR variance estimate sigma_step^2 evaluated
         # at the true model. For Bernoulli LLR increment Y_t with values
         # log(p_c/p_w) (prob p_c) and log((1-p_c)/(1-p_w)) (prob 1-p_c),
@@ -1088,9 +1090,9 @@ def d8_run(
 # ---------------------------------------------------------------------------
 # D9: Population-shape sensitivity (sweep Beta family)
 #
-# Re-runs D5 across (alpha, beta) pairs at fixed (N, T_avg, T_exp), to test
-# whether the sqrt(NB * E[Delta^{-2}]) regret scaling holds beyond the
-# Beta(2, 8) population. E[Delta^{-2}] is estimated from each population's
+# Re-runs D5 across (alpha, beta) pairs at fixed (N, T_avg, T_exp) and
+# regresses the two-phase solved-count regret on sqrt(NB * E[Delta^{-2}]), the
+# rate expression of the excess-spend bound. E[Delta^{-2}] is estimated from each population's
 # samples, with the gaps clipped below at 0.001. One least-squares line of the
 # mean two-phase regret against sqrt(NB * E[Delta^{-2}]) is fitted across the
 # populations (slope and intercept 0 when no mean regret is positive).
@@ -1144,7 +1146,7 @@ def d9_run(
             })
         regrets_two_phase = np.array(regrets_two_phase, dtype=float)
         E_inv_mean = float(np.mean(Ts_required_means))
-        # Theoretical scaling: regret ~ sqrt(NB * E[Delta^{-2}])
+        # Regressor: sqrt(NB * E[Delta^{-2}]), the rate expression of the excess-spend bound
         sqrt_predict = math.sqrt(N * B * E_inv_mean)
         rows.append({
             "alpha_p": alpha_p, "beta_p": beta_p,
@@ -1303,7 +1305,7 @@ def run_stages(
                 f"regret_two_phase={s['regret_two_phase_mean']:.2f}"
             )
     if "d6" in stages:
-        print("[D6] PAC-Bayes calibration uncertainty sweep ...")
+        print("[D6] Calibration-posterior sweep ...")
         payload["d6"] = d6_run(delta_target=delta_target)
         for s in payload["d6"]["summary"]:
             print(
@@ -1392,7 +1394,7 @@ def plot_d1(d1: dict, out_dir: Path) -> None:
     ax = axes[0]
     ax.errorbar(Deltas, Tmeans, yerr=Tses, fmt="o-", label="empirical $\\bar{T}$", capsize=3)
     ax.plot(Deltas, walds, "s--", label=r"Wald $A/K(p_c\|p_w)$")
-    ax.plot(Deltas, pinskers, "x:", label=r"Pinsker $A/(2\Delta^2)$")
+    ax.plot(Deltas, pinskers, "x:", label=r"Pinsker $\log\delta^{-1}/(2\Delta^2)$")
     ax.set_xlabel(r"$\Delta = p_c - 1/2$")
     ax.set_ylabel(r"$T^\star$")
     ax.set_xscale("log")
@@ -1452,7 +1454,7 @@ def plot_d3(d3: dict, out_dir: Path) -> None:
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.5))
     ax = axes[0]
     ax.errorbar(alphas, Tmeans, yerr=Tses, fmt="o-", label=r"empirical $\bar T$", capsize=3)
-    ax.plot(alphas, realized_preds, "s--", label=r"$\log\delta^{-1}/\bar K_T$ (realized)")
+    ax.plot(alphas, realized_preds, "s--", label=r"$A/\bar K_T$ (realized)")
     ax.set_xlabel(r"PRM decay rate $\alpha$ ($p_c(t) = p_c(0) - \alpha t$)")
     ax.set_ylabel(r"$T^\star$")
     ax.legend(fontsize=9)
@@ -1461,7 +1463,7 @@ def plot_d3(d3: dict, out_dir: Path) -> None:
     ax.scatter(bar_Ks, Tmeans, marker="o")
     K_grid = np.linspace(bar_Ks.min(), bar_Ks.max(), 50)
     A = math.log(0.95 / 0.05)
-    ax.plot(K_grid, A / K_grid, "k--", label=r"$T = \log\delta^{-1}/\bar K$")
+    ax.plot(K_grid, A / K_grid, "k--", label=r"$T = A/\bar K$")
     ax.set_xlabel(r"realized $\bar K_T$")
     ax.set_ylabel(r"$T^\star$")
     ax.set_xscale("log")
@@ -1523,7 +1525,7 @@ def plot_d5(d5: dict, out_dir: Path) -> None:
                 label=f"pooled fit: slope={slope_reg:.3g}")
     ax.set_xlabel(r"$\sqrt{NB}$")
     ax.set_ylabel("Regret to oracle")
-    ax.set_title(r"Regret vs $\sqrt{NB}$ (theory: $\widetilde O(\sqrt{NB})$)")
+    ax.set_title(r"Regret vs $\sqrt{NB}$")
     ax.legend(fontsize=9)
     ax.grid(True, ls=":", alpha=0.5)
     fig.tight_layout()
@@ -1546,13 +1548,13 @@ def plot_d6(d6: dict, out_dir: Path) -> None:
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.5))
     ax = axes[0]
     ax.semilogx(n_calibs, T_post_med, "o-", label="$T^\\star$ posterior-median")
-    ax.semilogx(n_calibs, T_band_med, "s--", label="$T_\\mathrm{band}$ median (PAC-Bayes)")
+    ax.semilogx(n_calibs, T_band_med, "s--", label="$T_\\mathrm{band}$ median")
     ax.semilogx(n_calibs, T_band_p90, "^:", label="$T_\\mathrm{band}$ 90th percentile")
     ax.semilogx(n_calibs, T_emp_med, "x-", label="empirical $T$ (median)")
     ax.axhline(T_oracle, color="grey", ls=":", label=f"$T^\\star$ oracle = {T_oracle:.1f}")
     ax.set_xlabel("Calibration set size $n$")
     ax.set_ylabel("Predicted $T^\\star$")
-    ax.set_title(r"PAC-Bayes chain length vs calibration set size")
+    ax.set_title(r"Chain length vs calibration set size")
     ax.set_yscale("log")
     ax.legend(fontsize=8)
     ax.grid(True, which="both", ls=":", alpha=0.5)
@@ -1562,7 +1564,7 @@ def plot_d6(d6: dict, out_dir: Path) -> None:
     ax.set_xlabel("Calibration set size $n$")
     ax.set_ylabel("Coverage")
     ax.set_ylim(0.5, 1.02)
-    ax.set_title("PAC-Bayes band coverage")
+    ax.set_title("Coverage of the band $T_\\mathrm{band}$")
     ax.legend(fontsize=9)
     ax.grid(True, which="both", ls=":", alpha=0.5)
     fig.tight_layout()
@@ -1639,7 +1641,7 @@ def plot_d8(d8: dict, out_dir: Path) -> None:
                 label=r"empirical $\bar T$")
     ax.plot(Deltas, walds, "^:", label=r"Wald $A/K$", alpha=0.6)
     ax.plot(Deltas, wald_bartlett, "s--",
-            label=r"Wald-Bartlett $\frac{A}{K}\tanh\!\frac{AK}{\sigma^2}$")
+            label=r"Wald $\frac{A}{K}\tanh\!\frac{AK}{\sigma^2}$")
     ax.plot(Deltas, brownian, "x:",
             label=r"Brownian limit $\frac{A}{2\Delta^2}\tanh\frac{A}{2}$")
     ax.set_xscale("log")
@@ -1694,10 +1696,10 @@ def plot_d9(d9: dict, out_dir: Path) -> None:
         x_grid = np.linspace(sqrts.min(), sqrts.max(), 50)
         ax.plot(x_grid, intercept + slope * x_grid, "k--", alpha=0.5,
                 label=f"linear fit: slope={slope:.3g}")
-    ax.set_xlabel(r"$\sqrt{NB \cdot \mathbb{E}_{\mathcal{P}}[\Delta_i^{-2}]}$")
+    ax.set_xlabel(r"$\sqrt{NB \cdot \widehat{\mathbb{E}}_N[\Delta_i^{-2}]}$")
     ax.set_ylabel("Two-phase regret to oracle")
     ax.set_title(
-        rf"Regret vs $\sqrt{{NB\,\mathbb{{E}}[\Delta^{{-2}}]}}$ "
+        rf"Regret vs $\sqrt{{NB\,\widehat{{\mathbb{{E}}}}_N[\Delta^{{-2}}]}}$ "
         rf"(N={d9['N']}, $T_\mathrm{{avg}}$={d9['T_avg']})"
     )
     ax.legend(fontsize=8, loc="best")
@@ -1708,11 +1710,11 @@ def plot_d9(d9: dict, out_dir: Path) -> None:
     for i, lbl in enumerate(labels):
         ax.annotate(lbl, (Delta_means[i], regrets[i]), fontsize=8,
                     textcoords="offset points", xytext=(5, 5))
-    ax.set_xlabel(r"$\mathbb{E}_{\mathcal{P}}[\Delta_i]$")
+    ax.set_xlabel(r"$\widehat{\mathbb{E}}_N[\Delta_i]$")
     ax.set_ylabel("Two-phase regret")
     ax.set_title("Regret vs population mean gap")
     ax.grid(True, ls=":", alpha=0.5)
-    fig.suptitle("Population-shape sensitivity of the regret bound", fontsize=11)
+    fig.suptitle("Population-shape sensitivity of the realized regret", fontsize=11)
     fig.tight_layout()
     fig.savefig(out_dir / "population_shape_sensitivity.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
@@ -1751,12 +1753,13 @@ def plot_all(payload: dict, out_dir: Path | None = None) -> None:
 #
 # Tests the paper's adversarial bound: under a Wasserstein-1 perturbation of
 # radius epsilon of the nominal binary reward model, with Lipschitz constant
-# L, the worst-case chain length scales as A_delta / (K_nom - 2 L * epsilon).
+# L, the worst-case expected chain length is at most a bound with leading
+# term A_delta / (K_nom - 2 L * epsilon).
 # The translation along the LLR direction is the extreme point of the ball:
 # the correct chain's reward probability moves down by epsilon, and the
 # chains run the test with the nominal p_correct and p_wrong (the observer
 # does not know the perturbed value). Only correct chains are simulated, so
-# the wrong-chain probability p_wrong + epsilon (p_obs_w) is not used.
+# the stage leaves p_wrong at its nominal value.
 #
 # Reference: p_correct = 0.65, p_wrong = 0.50  ->  K_nom ~= 0.0457,
 # L ~= 1/(p_correct (1-p_correct)) ~= 4.40, critical radius K_nom/(2L)
@@ -1835,7 +1838,8 @@ def d10_run(
         # The extreme point: p_c moves down by eps. Moving p_w up by eps does not enter below.
         p_obs_c = p_correct_nom - eps
         # Realized per-step LLR drift under the adversarial truth:
-        # K^r = E_{Y~p_obs_c}[log(p_nom_c/p_nom_w) over the LLR]
+        # K^r = E_{Y ~ Bern(p_obs_c)}[LLR(Y)], with LLR(1) = log(p_c/p_w) and
+        # LLR(0) = log((1-p_c)/(1-p_w)) at the nominal pair
         K_real = (
             p_obs_c * math.log(p_correct_nom / p_wrong_nom)
             + (1.0 - p_obs_c) * math.log((1.0 - p_correct_nom) / (1.0 - p_wrong_nom))
@@ -1892,7 +1896,8 @@ def d10_run(
             "err_rate": n_wrong / max(n_chains, 1),
         })
 
-    # Fit slope of (1/T_mean) vs eps; the bound predicts slope = -2L/A
+    # Fit the slope of 1/T_mean against eps. The inverse of the bound's leading term,
+    # (K_nom - 2 L eps) / A, has slope -2L/A.
     eps_arr = np.array([e["eps"] for e in per_eps])
     inv_T = np.array([1.0 / e["T_mean"] for e in per_eps])
     slope_inv, intercept_inv = np.polyfit(eps_arr, inv_T, 1)
@@ -1917,52 +1922,6 @@ def d10_run(
             "slope_rel_err": float((slope_inv - predicted_slope_inv) / predicted_slope_inv),
         },
     }
-
-
-def plot_d10(d10: dict, out_dir: Path) -> None:
-    """D10: the mean chain length and its inverse against eps, with the first-order bound."""
-    import matplotlib.pyplot as plt
-    per_eps = d10["per_eps"]
-    eps = np.array([e["eps"] for e in per_eps])
-    T_mean = np.array([e["T_mean"] for e in per_eps])
-    T_ci_lo = np.array([e["T_ci_lo"] for e in per_eps])
-    T_ci_hi = np.array([e["T_ci_hi"] for e in per_eps])
-    T_bound = np.array([e["T_bound_first_order"] for e in per_eps])
-
-    fig, axes = plt.subplots(1, 2, figsize=(11, 4))
-    ax = axes[0]
-    ax.errorbar(eps, T_mean, yerr=[T_mean - T_ci_lo, T_ci_hi - T_mean],
-                fmt="o-", color="#0072B2", label=r"empirical $\bar T(\varepsilon)$",
-                capsize=3)
-    ax.plot(eps, T_bound, "s--", color="#D55E00",
-            label=r"bound $A_\delta/(K^\circ - 2L\varepsilon)$")
-    ax.set_xlabel(r"Wasserstein radius $\varepsilon$")
-    ax.set_ylabel("expected chain length")
-    ax.set_yscale("log")
-    ax.grid(True, alpha=0.3)
-    ax.legend(loc="upper left", fontsize=9)
-    ax.set_title("Chain length vs adversarial budget")
-
-    ax = axes[1]
-    inv_T = 1.0 / T_mean
-    inv_T_bound = 1.0 / T_bound
-    ax.plot(eps, inv_T, "o-", color="#0072B2", label=r"empirical $1/\bar T$")
-    ax.plot(eps, inv_T_bound, "s--", color="#D55E00",
-            label=r"bound $(K^\circ - 2L\varepsilon)/A_\delta$")
-    fit = d10["fit"]
-    ax.plot(eps, fit["intercept_inv_T_vs_eps"] + fit["slope_inv_T_vs_eps"] * eps,
-            ":", color="#009E73",
-            label=f"linear fit (slope {fit['slope_inv_T_vs_eps']:.2f}, "
-                  f"predicted {fit['predicted_slope_inv_T_vs_eps']:.2f})")
-    ax.set_xlabel(r"Wasserstein radius $\varepsilon$")
-    ax.set_ylabel(r"$1/\bar T$")
-    ax.grid(True, alpha=0.3)
-    ax.legend(loc="upper right", fontsize=9)
-    ax.set_title("Inverse chain length is linear in $\\varepsilon$")
-    fig.tight_layout()
-    fig.savefig(out_dir / "adversarial_wasserstein_ball.pdf", bbox_inches="tight")
-    fig.savefig(out_dir / "adversarial_wasserstein_ball.png", dpi=150, bbox_inches="tight")
-    plt.close(fig)
 
 
 def main() -> None:

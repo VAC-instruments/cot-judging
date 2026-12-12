@@ -1,10 +1,10 @@
 """Figure: the confidence target on real chains, realized information at the stop over the boundary.
 
 Input: results/allocation/confidence_target_sweep.json (two reward-model scales x two seeds, 5,600 chains per
-combination; per-target ratio of realized information at stopping to A(delta), with bootstrap intervals, for all
-uncensored chains and for the constant cohort uncensored at every target; the positive-step statistic
-E[xi^2 | xi > 0] / (2 E[xi | xi > 0]) of the score increments, which is not the renewal-theory limit of the
-overshoot, since the steps take both signs).
+combination; per-target ratio of realized information at stopping to A(delta), with bootstrap intervals, for the
+uncensored chains that stop at the upper boundary, and for those among the chains uncensored at every target; the
+positive-step statistic E[xi^2 | xi > 0] / (2 E[xi | xi > 0]) of the score increments, which is not the
+renewal-theory limit of the overshoot, since the steps take both signs).
 """
 from __future__ import annotations
 

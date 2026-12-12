@@ -95,7 +95,6 @@
    ]
   },
   "two_chains_withheld_largest_loss_admitted": {
-   "at": "a loss of up to",
    "value": 0.13
   },
   "same_chain_ten_step_correlation": {
@@ -111,15 +110,10 @@
    ]
   },
   "same_chain_against_ceiling": {
-   "at": [
-    "excluding zero",
-    "divided by"
-   ],
    "correlation": -0.8282264303551485,
    "ceiling": 0.8888999539298083
   },
   "same_chain_disattenuated": {
-   "at": "divided by",
    "value": 0.9317431356516295
   },
   "full_chain_rate_correlation_magnitudes": {
@@ -132,7 +126,6 @@
    ]
   },
   "withheld_disattenuated_one_two_four_chains": {
-   "at": "estimates disattenuate to",
    "value": [
     0.5529795345794797,
     0.5809688261744677,
@@ -140,7 +133,6 @@
    ]
   },
   "withheld_disattenuated_largest_gap_to_full_chain_rate": {
-   "at": "chains withheld for the probe",
    "value": 0.04
   },
   "label_free_card_at_ten_steps": {
@@ -274,26 +266,26 @@
    ],
    "realised": 0.43999999999999995
   },
-  "separated_problems_recalibrated_cost_advantage_range": {
+  "recalibrated_cost_advantage_range": {
    "at": "cost better than the mean rate",
    "value": [
     0.37659346267616367,
     0.48613450420387255
    ]
   },
-  "separated_problems_solvability_undecided_counted_correct_five_step_probe": {
+  "solvability_undecided_counted_correct_five_step_probe": {
    "at": "chains counted correct",
    "signed_cumulative_area": 0.7232446643983916,
    "mean_rate_area": 0.6340086606866687
   },
-  "separated_problems_unrecoverable_area_with_intercept_range": {
+  "unrecoverable_area_with_intercept_range": {
    "at": "signed cumulative statistic",
    "value": [
     0.8031122031122031,
     0.84659388932599
    ]
   },
-  "separated_problems_unsolvable_area_without_intercept_pooled_range": {
+  "unsolvable_area_without_intercept_pooled_range": {
    "at": "withheld chains at an area under the curve",
    "value": [
     0.6514987714987714,
@@ -309,25 +301,17 @@
    "sec:allocator"
   ],
   "controller_cost_solvable_two_probe_chains": {
-   "at": [
-    "three-step probe",
-    "among the solvable problems at"
-   ],
+   "at": "at Spearman",
    "value": -0.4122943965861916
   },
   "solvability_two_probe_chains": {
-   "at": "rate ranks solvability at",
    "value": 0.12577754126660415
   },
   "controller_cost_solvable_same_chain": {
-   "at": "controller cost rises to",
+   "at": "the same-chain value,",
    "value": -0.6986121042281201
   },
   "controller_cost_solvable_one_two_four_probe_chains": {
-   "at": [
-    "it falls to",
-    "the correlation is"
-   ],
    "value": [
     -0.4245575986616373,
     -0.4122943965861916,
@@ -335,7 +319,6 @@
    ]
   },
   "shared_prefix_inflation_one_two_four_probe_chains": {
-   "at": "shared prefix is thus",
    "value": [
     0.27405450556648286,
     0.28631770764192854,
@@ -343,17 +326,14 @@
    ]
   },
   "three_step_probe": {
-   "at": "three-step probe has reliability",
    "reliability": 0.5304162878309485,
    "ceiling": 0.7282968404647575
   },
   "same_chain_disattenuation": {
-   "at": "so the same-chain",
    "correlation": -0.6986121042281201,
    "disattenuated": -0.9592408828552733
   },
   "disattenuated_one_two_four_probe_chains": {
-   "at": "estimates disattenuate to",
    "value": [
     -0.5829458197164619,
     -0.5661076276578226,
@@ -361,30 +341,27 @@
    ]
   },
   "whole_panel_release": {
-   "at": "constraint releases at",
+   "at": "and at",
    "bill_to_fund_every_solvable_problem": 3139,
    "exploration_steps": 1073,
    "steps_per_problem": 12.034285714285714
   },
   "resampled_subsets": {
-   "at": "twelve resampled",
+   "at": "averaged over",
    "count": 12,
    "share_of_problems": 0.8
   },
   "worst_subset_release_steps_per_problem": {
-   "at": "the worst subset's,",
    "value": 12.961428571428574
   },
   "margin_over_random_order_at_headline_budget": {
-   "at": "has shrunk to",
+   "at": "over the random order is",
    "value": 0.0019047619047619646
   },
   "oracle_solved_fraction_at_first_free_budget": {
-   "at": "difficulty oracle's",
    "value": 0.5404761904761904
   },
   "margin_over_random_order_whole_panel_binding_budgets": {
-   "at": "of the random order, is",
    "budgets_per_problem": [
     4.0,
     6.0,
@@ -397,7 +374,6 @@
    ]
   },
   "margin_over_random_order_subset_mean_binding_budgets": {
-   "at": "differ by",
    "value": [
     0.05020238095238096,
     0.10716964285714276,
@@ -405,7 +381,6 @@
    ]
   },
   "margin_intervals_binding_budgets": {
-   "at": "accelerated intervals of",
    "value": [
     [
      0.025714285714285717,
@@ -422,22 +397,16 @@
    ]
   },
   "margin_interval_at_headline_budget": {
-   "at": "the same interval is",
+   "at": "over the random order is",
    "value": [
     0.0,
     0.057874044964575246
    ]
   },
   "held_out_three_step_probe_reliability": {
-   "at": "$R(3)$ is",
    "value": 0.6041840591280235
   },
   "held_out_same_chain_full_count": {
-   "at": [
-    "same-chain correlations",
-    "undecided chains counted wrong",
-    "them counted correct"
-   ],
    "correlation_undecided_wrong": -0.0770832155788102,
    "correlation_undecided_right": -0.03641811935659199,
    "disattenuated_undecided_wrong": -0.09916883057499032,

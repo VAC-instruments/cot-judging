@@ -1,4 +1,4 @@
-"""Figure: four readings on real chains in which a measurement meets the accounting that predicts it.
+"""Figure: each panel measures one instrument on real chains against a reference from the evidence ledger.
 
 Inputs, one per panel:
 - (a) results/shared_chains/four_scorer_chains.jsonl.gz and four_scorer_labels.jsonl.gz: the summed raw step log-odds
@@ -11,10 +11,11 @@ Inputs, one per panel:
   correlations with realized cost of a probe read on two set-aside chains and of the rate over all of a problem's
   chains (dashed line). The dotted curve is sqrt(R(m)), the probe's label-free fidelity to the rate.
 - (c) results/allocation/budgeting_value_under_shift_demerged.json: the allocation sweep at a three-step probe over the
-  350 problems of the cached panel, with the budget slack of the unprobed arms and of the arm that pays for the probe.
-  The two vertical lines are the budgets at which each slack reaches zero.
-- (d) results/training/dense_reward_reanalysis.json: the training scorer's terminal score (solid) and greedy accuracy
-  (dotted) by reward and checkpoint, seed means, with each reward's emitted tokens per chain at step 200.
+  350 problems of the cached panel, with the budget slack of the unprobed orders and of the orders that pay for the
+  probe. The two vertical lines are the budgets at which each slack reaches zero.
+- (d) results/training/dense_reward_reanalysis.json: the training scorer's terminal score (solid; dashed for the
+  terminal bonus) and greedy accuracy (dotted) by reward and checkpoint, seed means, with each reward's emitted
+  tokens per chain at step 200.
 """
 from __future__ import annotations
 
@@ -135,7 +136,7 @@ def evidence_walks(res: Path) -> dict:
 
 
 def dense_rows(res: Path) -> dict:
-    """Terminal score, greedy accuracy and emitted tokens by arm at the first and last checkpoint."""
+    """Terminal score, greedy accuracy and emitted tokens by arm at each checkpoint."""
     lv = terminal_score(res)
     out = {}
     for a in ARMS:
@@ -168,7 +169,7 @@ def draw_v2(res: Path, figdir: Path) -> Path:
     ws = wc["S"][:WALK_STEP_CAP]
     ax_a.plot(np.arange(1, len(ws) + 1), ws, "-", color="black", lw=1.6, zorder=5)
     ax_a.plot(wc["T"], wc["S"][wc["T"] - 1], "o", color="black", ms=4.5, zorder=6)
-    # The annotations name the bold line, so the legend keys only the two label colors and stays clear of it.
+    # The annotations name the bold line, so the legend keys only the two label colors and leaves the bold line clear.
     ax_a.annotate(f"worked chain stops at step {wc['T']}:\nforced answer “{wc['forced_at_stop']}” (wrong)",
                   xy=(wc["T"], wc["S"][wc["T"] - 1]), xytext=(4.6, -9.0), fontsize=7, ha="left", va="center",
                   bbox=bbox, zorder=7, arrowprops=dict(arrowstyle="->", lw=0.6, color="black"))
@@ -197,7 +198,7 @@ def draw_v2(res: Path, figdir: Path) -> Path:
     ax_b.text(60, 0.84, "fidelity to the rate $\\sqrt{R(m)}$", color=st.OKABE_ITO["grey"], fontsize=7.5, va="top",
               ha="right")
     ax_b.axhline(att["rho_k"], color="black", lw=0.8, ls="--")
-    # The label sits above the highest interval, so no error bar crosses it.
+    # The label sits above the highest interval, clear of every error bar.
     top = max(r["hi"] for r in att["rows"])
     ax_b.text(60, top + 0.02, "full rate over all a problem's chains", color="black", fontsize=7.5,
               va="bottom", ha="right")

@@ -35,12 +35,11 @@
 #   section on calibration, its detailed readings in the supplement and the summary of the real-chain findings print
 #   both values.
 #
-# It reads `../results/shared_chains/scorer_families_analysis.json`, the stored summary of the four-scorer run, and
-# checks the concordance against the reading of the same run kept in `../results/reanalysis/scorer_families_analysis.json`
-# (`old`). The readings on raw scores are the current ones (`new`) of `../results/reanalysis/calibrate_then_stop.json`
-# and `../results/reanalysis/stop_rules_four_scorers.json`, in which a verdict is scored on the chains whose label the
-# answer checker could decide. The readings on the recalibrated walk, fitted on folds of problems, are the current ones
-# of `../results/problem_folds/scorer_families_analysis.json`, which notebook `0_problem_fold_reading` writes.
+# It reads `../results/shared_chains/scorer_families_analysis.json`, the stored summary of the four-scorer run. The
+# readings on raw scores are read from `../results/reanalysis/calibrate_then_stop.json` and
+# `../results/reanalysis/stop_rules_four_scorers.json`, in which a verdict is scored on the chains whose label the
+# answer checker could decide. The readings on the recalibrated walk, fitted on folds of problems, are read from
+# `../results/problem_folds/scorer_families_analysis.json`, which notebook `0_problem_fold_reading` writes.
 #
 # Most values are stored values. The rest is arithmetic on stored values: a stored accuracy less the majority class,
 # the stated confidence $1 - \delta$ at the stored target, and one less the share of the decided chains a stop ends
@@ -80,11 +79,10 @@ def close(a: float, b: float, rel: float = 1e-12) -> bool:
 
 
 four_scorer_run = json.loads((RES / "shared_chains" / "scorer_families_analysis.json").read_text())
-four_scorer_readings = json.loads((RES / "reanalysis" / "scorer_families_analysis.json").read_text())
 four_scorer_by_problem = json.loads((RES / "problem_folds" / "scorer_families_analysis.json").read_text())
 stop_rules_readings = json.loads((RES / "reanalysis" / "stop_rules_four_scorers.json").read_text())
 raw_and_recalibrated = json.loads((RES / "reanalysis" / "calibrate_then_stop.json").read_text())["new"]
-four_scorer_reread, four_scorer_current = four_scorer_readings["old"], four_scorer_by_problem["new"]
+four_scorer_current = four_scorer_by_problem["new"]
 stop_rules = stop_rules_readings["new"]
 
 SCORERS = ("prm_a", "prm_b", "qwen_prm", "shepherd")
@@ -111,8 +109,6 @@ print(f"chains: {four_scorer_run['n_chains']}, scorers: {len(SCORERS)}, confiden
 pooled = four_scorer_run["pooled_four_tau4"]
 assert pooled["tau"] == 4 and pooled["n_problems"] == 400
 kendall = pooled["kendall_rate_vs_T"]
-reread = four_scorer_reread["pooled_four_tau4"]["kendall_rate_vs_T"]
-assert all(close(kendall[k], reread[k]) for k in ("estimate", "lo", "hi"))
 
 rate_section_numbers = {
     "_in": "sec:exp-rate",

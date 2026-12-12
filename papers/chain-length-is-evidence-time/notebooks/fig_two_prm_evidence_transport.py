@@ -6,14 +6,13 @@ even-indexed chains of a problem and the stopping time from the odd-indexed ones
 problems stored at each step. The band spans the two scorers' median stopping steps.
 (b) Paired transport at the chain-average rate: the slope across problems of the log-ratio of stopping times on the
 odd chains on the log-ratio of the stopping times predicted from the rates on the even chains, min((A + o)/K, n) with
-overshoot o and censoring cap n, with its BCa 95% interval over the 400 problems, against the exact-identity yardstick
-(mean and 2 standard deviations over its matched worlds) and against slope 1, which the identity predicts. The reading
-stores this slope and not the 400 per-problem points, so the panel draws the slope.
+overshoot o and censoring cap n, with its BCa 95% interval over the 400 problem draws (371 distinct problems), against
+the exact-identity yardstick (mean and 2 standard deviations over its matched worlds) and against slope 1, which the
+identity predicts. The reading stores this slope and not the 400 per-draw points, so the panel draws the slope.
 (c) The residual effect of the larger scorer in log T* against the prefix horizon the rate is read at, with BCa 95%
-intervals over the 400 problems, beside the yardstick at the horizons where the reading stores one (tau = 3, 4, 5
-and the chain average).
-Pure plotter over the S4 reading, the one the paper's text reports: results/shared_chains/two_scorer_profile.json and
-results/shared_chains/two_scorer_analysis.json, byte copies of the analysis files the text was written from.
+intervals over the 400 problem draws (371 distinct problems), beside the yardstick at the horizons where the reading
+stores one (tau = 3, 4, 5 and the chain average).
+Pure plotter over results/shared_chains/two_scorer_profile.json and results/shared_chains/two_scorer_analysis.json.
 (a) `profile` and `real.{prm_a,prm_b}_median_T`; (b) `chain_average_test.paired_slope` and
 `matched_control_early_rate["1000000"].paired_slope`; (c) `early_rate_tests[tau].prm_indicator`,
 `chain_average_test.prm_indicator` and `matched_control_early_rate[tau].prm_indicator`.

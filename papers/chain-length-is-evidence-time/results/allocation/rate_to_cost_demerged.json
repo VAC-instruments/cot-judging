@@ -652,6 +652,6 @@
       "n_solvable": 38
     }
   },
-  "ci_method": "hand-rolled BCa (bias-correction + jackknife acceleration), resampled at the PROBLEM level",
+  "ci_method": "BCa bootstrap interval (bias correction and jackknife acceleration), resampled over problems",
   "slack_convention": "minimum over the 12 seed subsets; slack >= 0 certifies that no draw binds and no allocator is distinguishable"
 }

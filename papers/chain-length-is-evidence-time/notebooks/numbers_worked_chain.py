@@ -177,14 +177,13 @@ numbers = {
     "forced_answer_at_stop": {"at": "the model says", "value": forced_at_stop},
     "natural_end_answer": {"at": "its correct answer,", "value": natural},
     "first_step_natural_answer_appears": {"at": ["only at step", "first appears at step"], "value": first_natural_step},
-    "decided_label": {"at": "and the chain is labelled", "value": "correct" if bool(lab["label_new"]) else "wrong",
-                      "label_new": bool(lab["label_new"]), "label_v2": bool(lab["label_v2"]),
+    "decided_label": {"value": "correct" if bool(lab["label_new"]) else "wrong", "label_new": bool(lab["label_new"]),
                       "n_tokens": int(lab["n_tokens"])},
     "four_scorers": {"at": "the first step alone clears the boundary", "value": four,
                      "stop_steps_in_name_order": [four[k]["stop_step"] for k in
                                                   ("prm_a", "prm_b", "qwen_prm", "shepherd")]},
     "recalibration_overstatement": {
-        "at": "raw summed log-odds overstate calibrated evidence (slopes from calibrate_then_stop.json)",
+        "_in": "calibrated-stop",
         "slope_range_all_scorers": [0.07, 0.18], "slope_range_skywork_1p5b": [0.136, 0.157],
         "overstatement_factor_range": [5, 14], "source": "results/problem_folds/calibrate_then_stop.json"},
 }
@@ -203,9 +202,8 @@ print("raw stop at step %d of %d, verdict %s (sign %+d)"
       % (prm_a["T"], n_steps, "correct" if prm_a["verdict"] > 0 else "wrong", prm_a["verdict"]))
 print("forced answer at the stop (step %d) = %r ; chain's own answer = %r, first at step %s ; gold %s"
       % (prm_a["T"], forced_at_stop, natural, first_natural_step, gold))
-print("decided label: %s (label_new=%s, label_v2=%s, %d tokens)"
-      % ("correct" if bool(lab["label_new"]) else "wrong", bool(lab["label_new"]), bool(lab["label_v2"]),
-         int(lab["n_tokens"])))
+print("decided label: %s (label_new=%s, %d tokens)"
+      % ("correct" if bool(lab["label_new"]) else "wrong", bool(lab["label_new"]), int(lab["n_tokens"])))
 print("four scorers (step-1 log-odds; stop step):")
 for k in ("prm_a", "prm_b", "qwen_prm", "shepherd"):
     f = four[k]

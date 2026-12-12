@@ -25,9 +25,9 @@
 # at which the metered order still solves as many problems as an unprobed random order, computed from the stored
 # per-problem table.
 #
-# Each value is written with the label of the part of the paper that reports its analysis (`_in`) and with the words
-# just before the number (`at`), so that it is compared only with the number printed after those words. The output is
-# `../results/numbers_budgeting_selection_censoring.json`. It runs on a CPU in a few seconds.
+# Each value is written with the label of the part of the paper that reports its analysis (`_in`). A value the paper
+# prints also has the words just before the number (`at`), so that it is compared only with the number printed there.
+# The output is `../results/numbers_budgeting_selection_censoring.json`. It runs on a CPU in a few seconds.
 
 # %% [markdown]
 # Before the first run, install the pinned packages from this directory: `pip install -r ../requirements.txt`.
@@ -103,13 +103,9 @@ assert all(close(dual[t]["meter"] - dual[t]["meter_uncharged"], probe) for t in 
 
 budgeting_numbers = {
     "_in": "sec:allocator",
-    "probe_steps_per_problem": {"at": "the probe deployed here costs", "value": probe_per_problem},
-    "largest_reachable_solved_fraction": {
-        "at": "permutations, and",
-        "value": budgeting["dual_spend_to_target"]["all_max_reachable_frac"],
-    },
+    "probe_steps_per_problem": {"value": probe_per_problem},
+    "largest_reachable_solved_fraction": {"value": budgeting["dual_spend_to_target"]["all_max_reachable_frac"]},
     "ordering_saving_over_random_order_range_and_probe_total": {
-        "at": ["advantage over a random order is between", "against a probe of"],
         "smallest_and_largest_saving": [min(ordering_saving), max(ordering_saving)],
         "probe_total": probe,
     },
@@ -147,12 +143,12 @@ print(f"zero slack at {bill / n!r} and {(bill + probe) / n!r}; solvable share {s
 #
 # The paper reads the same panel of 350 problems with eight chains each under the held-out recalibration at the stop
 # of $\delta = 0.2$, and each committed chain is counted in full. A chain whose answer has no correctness label is
-# undecided; every value is given with undecided chains read as wrong and again read as right (the stored run's
+# undecided; most values are given with undecided chains read as wrong and again read as right (the stored run's
 # configurations `R20lo` and `R20hi`).
 #
 # The stored run summary `../results/allocation/repaired_panel_allocation_summary.json` gives, for each reading, the
 # bill to fund every solvable problem, the probe totals at one, two and three steps, the slack and uniform
-# allocation's solved fraction at each budget, and the arms at the budgets where every order ties. It also gives the
+# allocation's solved fraction at each budget, and the arms at 16, 24 and 40 steps per problem. It also gives the
 # margins of the metered order over a random order with and without the probe (each with its interval) and the spend
 # to reach four solved fractions. `repaired_panel_allocation_cells.jsonl` gives each cell's point values (the arms'
 # solved fractions and the random orders' means over 10,000 permutations), and `repaired_panel_problem_tables.json`
@@ -173,18 +169,18 @@ READINGS = {"undecided_read_wrong": WRONG, "undecided_read_right": RIGHT}
 BUDGETS = (4.0, 6.0, 8.0, 10.0, 12.0)  # budgets per problem at which every arm was run
 HEADLINE = (4.0, 6.0, 8.0)
 
-repaired = read("repaired_panel_allocation_summary.json")
-repaired_cells = [
+held_out_run = read("repaired_panel_allocation_summary.json")
+held_out_cells = [
     json.loads(line)
     for line in (RES / "allocation" / "repaired_panel_allocation_cells.jsonl").read_text().splitlines()
 ]
 problem_table = read("repaired_panel_problem_tables.json")
-assert repaired["configs"][:2] == [WRONG, RIGHT]
+assert held_out_run["configs"][:2] == [WRONG, RIGHT]
 
 
-def repaired_cell(config: str, group: str, mult: float, null: str, target: str | None = None) -> dict:
+def held_out_cell(config: str, group: str, mult: float, null: str, target: str | None = None) -> dict:
     key = (config, group, target, 3, mult, null)
-    return next(c for c in repaired_cells if (c["cfg"], c["group"], c["target"], c["m"], c["mult"], c["null"]) == key)
+    return next(c for c in held_out_cells if (c["cfg"], c["group"], c["target"], c["m"], c["mult"], c["null"]) == key)
 
 
 def outward(value: float, places: int, up: bool) -> float:
@@ -198,8 +194,8 @@ def per_reading(fn) -> dict:
     return {reading: fn(config) for reading, config in READINGS.items()}
 
 
-slack = per_reading(lambda c: repaired["slacks"][c])
-size = per_reading(lambda c: repaired["tables"][c])
+slack = per_reading(lambda c: held_out_run["slacks"][c])
+size = per_reading(lambda c: held_out_run["tables"][c])
 for reading, s in slack.items():
     count = size[reading]["n"]
     assert close(s["crossing_probe_free"], s["bill"] / count)
@@ -207,20 +203,20 @@ for reading, s in slack.items():
     assert close(s["probe_share_of_bill"], s["probe_total"] / s["bill"])
     assert s["probe_total"] == size[reading]["probe_total"]["3"]
 count = size["undecided_read_wrong"]["n"]
-beside = repaired["results"]["margins_against_random_orders"]["beside"]
+beside = held_out_run["results"]["margins_against_random_orders"]["beside"]
 
 
 def margin(config: str, mult: float, null: str) -> dict:
     stored = beside[f"{config}|{mult}|{null}"]
-    cell = repaired_cell(config, "real", mult, null)
+    cell = held_out_cell(config, "real", mult, null)
     assert all(close(stored[k], cell[k]) for k in ("theta", "lo", "hi"))
     return stored
 
 
-ties = {(row["cfg"], row["mult"]): row for row in repaired["ties"]["rows"]}
+ties = {(row["cfg"], row["mult"]): row for row in held_out_run["ties"]["rows"]}
 # The first budget tested at which no arm's budget binds: there every priority order funds every solvable problem.
 first_free = per_reading(
-    lambda c: min(float(m) for m, row in repaired["slacks"][c]["by_mult"].items() if row["slack_metered"] >= 0)
+    lambda c: min(float(m) for m, row in held_out_run["slacks"][c]["by_mult"].items() if row["slack_metered"] >= 0)
 )
 
 columns = {name: j for j, name in enumerate(problem_table["columns"])}
@@ -241,11 +237,11 @@ def break_even_per_problem(config: str) -> dict:
     cost = [row[columns["solve_cost"]] for row in rows]
     bound = [row[columns["lcb3"]] for row in rows]
     order = sorted(range(len(rows)), key=bound.__getitem__, reverse=True)  # highest bound first, ties in table order
-    assert sum(c for c, s in zip(cost, solvable, strict=True) if s) == repaired["slacks"][config]["bill"]
-    assert sum(row[columns["probe3"]] for row in rows) == repaired["slacks"][config]["probe_total"]
+    assert sum(c for c, s in zip(cost, solvable, strict=True) if s) == held_out_run["slacks"][config]["bill"]
+    assert sum(row[columns["probe3"]] for row in rows) == held_out_run["slacks"][config]["probe_total"]
     out = {}
     for mult in BUDGETS:
-        cell = repaired_cell(config, "real", mult, "un")["point"]
+        cell = held_out_cell(config, "real", mult, "un")["point"]
         budget = cell["budget"]
         assert budget == round(mult * len(rows))
         funded = greedy_count(order, cost, solvable, budget - cell["probe_total"])
@@ -256,88 +252,86 @@ def break_even_per_problem(config: str) -> dict:
     return out
 
 
-break_even_repaired = per_reading(break_even_per_problem)
+break_even_held_out = per_reading(break_even_per_problem)
 other_budgets = [m for m in BUDGETS if m != 4.0]
 
-spend = per_reading(lambda c: repaired["spend_to_reach_a_solved_fraction"][c]["3"])
+spend = per_reading(lambda c: held_out_run["spend_to_reach_a_solved_fraction"][c]["3"])
 solve_targets = sorted(float(t) for t in spend["undecided_read_wrong"]["targets"])
 for s in spend.values():
     for row in s["targets"].values():
         assert close(row["worth"], row["random_spend"] - (row["meter_spend_paid"] - s["probe_total"]))
+# The solved fractions at which the ordering saves steps under both readings of undecided chains.
+saving_targets = sorted(
+    float(t) for t in spend["undecided_read_wrong"]["targets"]
+    if all(s["targets"][t]["worth"] > 0 for s in spend.values())
+)
 # The probe's cost over the steps its ordering saves, at the solved fractions where it saves any; "at least" below.
 probe_over_saving = per_reading(
     lambda c: min(
-        repaired["spend_to_reach_a_solved_fraction"][c]["3"]["probe_total"] / row["worth"]
-        for row in repaired["spend_to_reach_a_solved_fraction"][c]["3"]["targets"].values()
+        held_out_run["spend_to_reach_a_solved_fraction"][c]["3"]["probe_total"] / row["worth"]
+        for row in held_out_run["spend_to_reach_a_solved_fraction"][c]["3"]["targets"].values()
         if row["worth"] > 0
     )
 )
 
 
 def at_twelve(config: str) -> dict:
-    p = repaired_cell(config, "real", 12.0, "un")["point"]
-    row = repaired["results"]["margins_at_twelve_steps_per_problem"]["rows"][config]
+    p = held_out_cell(config, "real", 12.0, "un")["point"]
+    row = held_out_run["results"]["margins_at_twelve_steps_per_problem"]["rows"][config]
     assert close(row["meter_minus_random"], p["arm_value"] - p["random_unprobed"])
     assert close(margin(config, 12.0, "pb")["theta"], p["arm_value"] - p["random_probed"])
     return {"metered_order": p["arm_value"], "probed_random_order": p["random_probed"], "unprobed_random_order": p["random_unprobed"]}
 
 
-repaired_numbers = {
+held_out_numbers = {
     "_in": ["sec:allocator", "sec:supp-allocator-readings"],
     "budget_per_problem_funding_every_solvable_problem": {
-        "at": ["two thresholds sit at", "lies a band", "panel's thresholds,", "thresholds of this reading,"],
+        "at": "the crossings sit at",
         **{r: {"without_the_probe": s["crossing_probe_free"], "with_the_probe": s["crossing_metered"]} for r, s in slack.items()},
     },
     "margin_over_probed_random_order": {
-        "at": ["beats a random one by", "solved fraction at"],
         **{r: [margin(c, m, "pb")["theta"] for m in HEADLINE] for r, c in READINGS.items()},
     },
     "margin_over_unprobed_random_order": {
-        "at": ["spend loses by", "the same budgets ("],
         **{r: [margin(c, m, "un")["theta"] for m in HEADLINE] for r, c in READINGS.items()},
     },
     "probe_share_of_bill": {
-        "at": ["steps against a bill of", "workload costs to solve ("],
         **{r: s["probe_share_of_bill"] for r, s in slack.items()},
     },
     "solvable_share": {
-        "at": "every unprobed order scores",
+        "at": "meet the oracle at",
         **{r: ties[(c, first_free[r])]["n_solvable_frac"] for r, c in READINGS.items()},
     },
     "break_even_steps_per_problem_range": {
-        "at": "that cost runs between",
-        **{r: [min(b.values()), max(b.values())] for r, b in break_even_repaired.items()},
+        **{r: [min(b.values()), max(b.values())] for r, b in break_even_held_out.items()},
     },
     "break_even_steps_per_problem_upper_bound": {
-        "at": ["would have to cost under", "most favorable budget"],
-        "at_four_steps_per_problem": outward(max(b[4.0] for b in break_even_repaired.values()), 1, up=True),
+        "at_four_steps_per_problem": outward(max(b[4.0] for b in break_even_held_out.values()), 1, up=True),
         "at_every_other_budget": outward(
-            max(b[m] for b in break_even_repaired.values() for m in other_budgets), 1, up=True
+            max(b[m] for b in break_even_held_out.values() for m in other_budgets), 1, up=True
         ),
     },
     "probe_steps_per_problem": {
-        "at": ["the probe costs", "three-step probe deployed here costs"],
         "value": slack["undecided_read_wrong"]["probe_total"] / count,
     },
     "two_step_probe_steps_per_problem": {
-        "at": "the two-step probe, at",
         "value": size["undecided_read_wrong"]["probe_total"]["2"] / count,
     },
-    "solved_fraction_targets": {"at": ["solved fractions of", "solve targets of"], "value": solve_targets},
+    "solved_fraction_targets": {"at": "solved fractions of", "value": solve_targets},
     "solved_fractions_at_twelve_steps_per_problem": {
-        "at": ["there the metered arm scores", "the same probe", "the unprobed random order ("],
         **per_reading(at_twelve),
     },
     "margins_at_twelve_steps_per_problem": {
-        "at": ["uniform allocation at that budget is", "unprobed random order reproduces"],
         **{
             r: {"over_uniform": row["meter_minus_uniform"], "unprobed_random_order_over_metered": -row["meter_minus_random"]}
-            for r, row in per_reading(lambda c: repaired["results"]["margins_at_twelve_steps_per_problem"]["rows"][c]).items()
+            for r, row in per_reading(
+                lambda c: held_out_run["results"]["margins_at_twelve_steps_per_problem"]["rows"][c]
+            ).items()
         },
     },
 }
 print(
-    f"problems: {count}, budgets with every arm: {len(BUDGETS)}, values: {len(repaired_numbers) - 1}"
+    f"problems: {count}, budgets with every arm: {len(BUDGETS)}, values: {len(held_out_numbers) - 1}"
 )
 
 # %% [markdown]
@@ -351,7 +345,7 @@ print(
 # %%
 
 
-def loss_beyond_release(config: str, mult: float) -> float:
+def margin_over_unprobed_at(config: str, mult: float) -> float:
     row = ties[(config, mult)]
     return row["arms"]["real"] - row["random_unprobed"]
 
@@ -375,18 +369,16 @@ restated_summary = {
         **{r: slack[r]["by_mult"][str(first_free[r])]["uniform"] for r in READINGS},
     },
     "margin_over_unprobed_random_order": {
-        "at": ["on this panel: by", "at those three ("],
         **{r: [margin(c, m, "un")["theta"] for m in HEADLINE] for r, c in READINGS.items()},
     },
     "margin_over_unprobed_random_order_at_sixteen_and_twenty_four_steps_per_problem": {
-        "at": ["loses by", "read right, by"],
-        "undecided_read_wrong": loss_beyond_release(WRONG, 16.0),
-        "undecided_read_right": [loss_beyond_release(RIGHT, 16.0), loss_beyond_release(RIGHT, 24.0)],
+        "undecided_read_wrong": margin_over_unprobed_at(WRONG, 16.0),
+        "undecided_read_right": [margin_over_unprobed_at(RIGHT, 16.0), margin_over_unprobed_at(RIGHT, 24.0)],
     },
     "probe_over_ordering_saving_lower_bound": {
-        "_in": ["sec:eval-real-summary", "sec:allocator"],
-        "at": ["at solved fractions of", "probe costs at least", "reaching that fraction ("],
-        "solved_fractions": solve_targets,
+        "_in": "sec:allocator",
+        "at": ["at solved fractions of", "probe costs at least"],
+        "solved_fractions": saving_targets,
         **{r: outward(v, 1, up=False) for r, v in probe_over_saving.items()},
     },
 }
@@ -412,7 +404,7 @@ restated_ledger = {
         },
     },
 }
-print(f"break-even per problem: {break_even_repaired}")
+print(f"break-even per problem: {break_even_held_out}")
 print(f"first budget where no arm binds: {first_free}")
 
 # %% [markdown]
@@ -422,9 +414,9 @@ print(f"first budget where no arm binds: {first_free}")
 numbers = {
     "value_of_ordering_under_a_budget": budgeting_numbers,
     "zero_slack_in_the_main_text": allocator_numbers,
-    "value_of_ordering_on_the_repaired_panel": repaired_numbers,
-    "repaired_panel_in_the_summary_of_real_chain_findings": restated_summary,
-    "repaired_panel_in_the_ledger_allocation_fragment": restated_ledger,
+    "value_of_ordering_under_the_held_out_recalibration": held_out_numbers,
+    "held_out_recalibration_in_the_summary_of_real_chain_findings": restated_summary,
+    "held_out_recalibration_in_the_ledger_allocation_fragment": restated_ledger,
 }
 OUT.write_text(json.dumps(numbers, indent=1) + "\n")
 print(f"groups: {len(numbers)}")

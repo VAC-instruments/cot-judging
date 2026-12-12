@@ -7,7 +7,7 @@
     at the change helps.
 (b, c) The real change-point on the 350 problems of the cached panel, probe depth 3: solved fraction against the re-probed
     fraction rho of the post-change segment, one line per budget per problem, with the unprobed random order at
-    equal total spend as a dotted line in the matching colour.
+    equal total spend as a dotted line in the matching color.
 Inputs: results/allocation/tie_rule_readings.json (written by 0_tie_rule_readings.py from the stored rows),
 results/allocation/changepoint_allocation_real_demerged.json.
 """

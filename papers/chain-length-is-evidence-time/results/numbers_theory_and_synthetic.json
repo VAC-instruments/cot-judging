@@ -43,7 +43,6 @@
   "median_t_post_n50": 173.81688167337393,
   "additive_inflation_excess_n50": 0.0294745311262952,
   "growth_laws_crossing_t_post_n50": {
-   "at": "growth laws cross at",
    "value": 6.4718424367465825
   },
   "band_minus_additive_coverage_by_size": [
@@ -136,7 +135,7 @@
    "upper_bound_two_decimals": 0.09
   },
   "light_tail_populations_greedy_funds_strictly_more_by_n": {
-   "at": "beta(2,8) control:",
+   "at": "strict dominance appears only on the beta(2,8) regime:",
    "populations": {
     "50": 20,
     "100": 20,

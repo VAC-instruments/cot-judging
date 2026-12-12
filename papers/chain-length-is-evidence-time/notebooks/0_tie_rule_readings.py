@@ -15,12 +15,12 @@
 # # Tie-rule readings: online allocation, populations that shift, and population shape
 #
 # The two-phase allocator spends a fixed number of exploration steps on every problem, then funds the problems in the
-# order of a lower confidence bound on their gaps. Many problems share the lowest value of that bound, so a tie rule
-# sets the order among them. The stored run repeated three synthetic stages under three tie rules: ties funded in a
+# order of a lower confidence bound on each rate. Many problems share the lowest value of that bound, so a tie rule
+# sets the order among them. The stored run computed three synthetic stages under three tie rules: ties funded in a
 # uniformly random order, drawn afresh 40 times for each population seed (`random`); ties funded in index order
-# (`stable`); and ties funded in the order that the earlier run's default sort gave them, replayed (`arm64`). The
+# (`stable`); and ties funded in the default order of the sort in numpy 2.1.3 on arm64, replayed (`arm64`). The
 # stages are online allocation (`D5`), populations that shift halfway through (`D7`) and the shape of the gap
-# population (`D9`). The run covered 15 primary population seeds and the 5 seeds of the earlier run.
+# population (`D9`). The run covered 20 population seeds: 15 primary seeds and the other five.
 #
 # This notebook computes the readings of that run from its stored rows, at full precision. It reads
 # `../results/allocation/tie_rule_rerun_cells.jsonl`, which has one row per stage, configuration, population seed

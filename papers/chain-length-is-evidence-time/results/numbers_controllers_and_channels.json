@@ -57,10 +57,9 @@
   "stop_against_fixed_length_undecided_labels_counted_wrong_in_the_main_text": {
    "_in": "sec:controller",
    "at": [
-    "$\\delta = 0.2$ it solves",
-    "$350$ problems against",
-    "the difference is",
-    "with interval"
+    "the stop solves",
+    "at matched budget, against",
+    "the difference is"
    ],
    "stop": 0.58,
    "fixed_length": 0.5542857142857143,
@@ -109,9 +108,9 @@
    "recalibrated_scores": 0.05709210941335896,
    "raw_scores": 0.08808849982190958
   },
-  "median_extra_steps_charged_on_raw_scores_in_the_main_text": {
+  "median_extra_steps_charged_on_raw_scores": {
    "_in": "infosat-controller-vs-fixed-length",
-   "at": "recalibrated scores at $\\delta = 0.2$",
+   "at": "the median increase is",
    "value": 0.08808849982190958
   }
  },
@@ -136,7 +135,7 @@
   },
   "budgets_whose_interval_excludes_zero": {
    "_in": "infosat-controller-vs-fixed-length",
-   "at": "the interval excludes zero at",
+   "at": "at every budget of the sweep, from",
    "value": [
     4,
     6,

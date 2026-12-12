@@ -1,19 +1,19 @@
 """Figure: fine-tuning with the dense log-odds reward against a progress reward, an outcome-only reward and a
 terminal bonus, under the evidence reading.
 
-Inputs: results/training/dense_reward_reanalysis.json (the re-analysis of the four arms: per arm, checkpoint and
-seed, on the greedy held-out chains) and results/training/dense_reward_reanalysis_independent_port.json (its
-independent port, which alone has the prefix rate on the first-four-steps recalibration).
+Inputs: results/training/dense_reward_reanalysis.json (the analysis of the four arms: per arm, checkpoint and seed,
+on the greedy held-out chains) and results/training/dense_reward_reanalysis_independent_port.json (the second
+implementation, which alone has the prefix rate on the first-four-steps recalibration).
 
 Each panel and its reading:
 - (a) greedy accuracy, scored against the gold answer on the chains whose label the answer checker could decide
-  (third label version; undecided chains set aside): ``levels[<arm>|<step>|greedy].acc``.
+  (undecided chains set aside): ``levels[<arm>|<step>|greedy].acc``.
 - (b) tokens per chain: ``levels[...].tokens`` (no label or reading enters).
 - (c) the cumulative stop of the 1.5B scorer at error level 0.2, read on the scorer recalibrated on each trained
-  policy's whole chains (per-generator two-parameter recalibration, cross-fitted by problem): the mean stopping
+  policy's whole chains (per-generator three-parameter recalibration, cross-fitted by problem): the mean stopping
   step over the chains the stop fires on, ``levels[...]["Tstop|P|0.2"]``.
 - (d) the evidence rate over the first four steps, read on the 1.5B scorer recalibrated on the first four steps of
-  each policy's chains: ``dense.readings.p.K4_Q.levels[<arm>|<step>]`` of the independent port.
+  each policy's chains: ``dense.readings.p.K4_Q.levels[<arm>|<step>]`` of the second implementation.
 - (e) change in the raw terminal score p_T from the first to the last checkpoint, under the training scorer
   (``levels[...].pT``), its 7B sibling (``levels[...].p7bT``) and two scorers of other families
   (``xfam.families[<scorer>].levels[<arm>|<step>].pT``); raw scores need no reading, and the terminal-bonus arm was

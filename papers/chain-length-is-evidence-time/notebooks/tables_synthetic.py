@@ -94,7 +94,8 @@ def depth_decay_stage(res: Path) -> str:
 
 
 def online_allocation_stage(res: Path) -> str:
-    """Online allocation: two-phase minus fixed-uniform solved-count regret, tie-averaged, with seed-bootstrap CIs."""
+    """Online allocation: two-phase solved count minus fixed-uniform solved count, tie-averaged, with seed-bootstrap
+    CIs."""
     _, _, tie = _load(res)
     cfg = {(c["N"], c["T_exp"], c["T_avg"]): c for c in tie["primary_further_seeds"]["random"]["D5"]["configs"]}
     out = TOP % "cccc"

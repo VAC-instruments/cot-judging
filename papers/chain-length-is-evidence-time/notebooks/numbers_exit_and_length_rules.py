@@ -82,16 +82,21 @@ def bracket(values: list[float]) -> dict:
     return {"value": values[0], "ci": values[1:]}
 
 
-AT_STOP_STEPS_IN = ["sec:exp-certificate", "two-prm-paired-sufficiency"]
 answer_at_stop_numbers = {
     "_in": "sec:exp-certificate",
     "evidence_stop_policy_smaller_scorer": {
         "accuracy": bracket(policy["prm_a"]["accuracy_bca"]),
-        "mean_steps": {"_in": AT_STOP_STEPS_IN, "value": policy["prm_a"]["mean_len_bca"][0]},
+        "mean_steps": {
+            "_in": ["sec:exp-certificate", "two-prm-paired-sufficiency"],
+            "value": policy["prm_a"]["mean_len_bca"][0],
+        },
     },
     "evidence_stop_policy_larger_scorer": {
         "accuracy": bracket(policy["prm_b"]["accuracy_bca"]),
-        "mean_steps": {"_in": AT_STOP_STEPS_IN, "value": policy["prm_b"]["mean_len_bca"][0]},
+        "mean_steps": {
+            "_in": ["sec:exp-certificate", "two-prm-paired-sufficiency"],
+            "value": policy["prm_b"]["mean_len_bca"][0],
+        },
     },
     "natural_end": {"accuracy": summary["natural_accuracy"], "mean_steps": policy["prm_a"]["natural_mean_len"]},
 }
@@ -139,9 +144,9 @@ print(f"decided chains: {decided_chains}, right at the natural end: {right_at_na
       f"share {natural_end_right_share:.6f}")
 
 decided_label_numbers = {
-    "_in": ["sec:exp-certificate", "sec:supp-stop-readings"],
+    "_in": "sec:supp-stop-readings",
     "natural_end_right_share_under_the_decided_label": {
-        "at": ["natural end", "same end"],
+        "at": "natural end",
         "value": natural_end_right_share,
     },
 }

@@ -31,11 +31,11 @@
 #    problem by problem at every budget of the sweep, with the exact McNemar test at a budget of 28 steps.
 #
 # It reads the independent re-derivation of the cached-panel re-analysis,
-# `../results/allocation/reanalysis_independent_port.json`. Its `configs` list names each reading: the grouping by key
-# or by problem, the score reading, the confidence target, the label count and the step charge. It also reads the
-# re-analysis under the full-chain charge `../results/allocation/reanalysis_full_chain_charge_demerged.json.gz`, the
-# stored summary of the InfoSat stop `../results/allocation/information_saturation_stop_demerged.json`,
-# and the stored chains of the panel `../results/shared_chains/real_panel_chains.jsonl.gz`.
+# `../results/allocation/reanalysis_independent_port.json`. Its `configs` list names each reading: the score reading,
+# the confidence target, the label count and the step charge. It also reads the re-analysis under the full-chain charge
+# `../results/allocation/reanalysis_full_chain_charge_demerged.json.gz`, the stored summary of the InfoSat stop
+# `../results/allocation/information_saturation_stop_demerged.json`, and the stored chains of the panel
+# `../results/shared_chains/real_panel_chains.jsonl.gz`.
 #
 # Every value is a stored value except the paired comparison at each budget on raw scores, recomputed from the stored
 # chains and checked against the stored summary at two budgets. Each value is written with the label of the part of the
@@ -85,16 +85,16 @@ results = port["results"]
 
 def reading_of(name: str) -> tuple:
     c = readings[name]
-    return c["grouping"], c["reading"], c["delta"], c["labels"], c["charge"]
+    return c["reading"], c["delta"], c["labels"], c["charge"]
 
 
 # Recalibrated scores at a confidence target of 0.2, every chain step charged, undecided labels counted wrong (lo) and
-# counted right (hi); raw scores at the run's own boundary, likewise by problem and with the full-chain charge.
+# counted right (hi); raw scores at the run's own boundary, with the full-chain charge.
 LO, HI, RAW, RAW_STOP_CHARGE = "R20lo", "R20hi", "DFlo", "D0"
-assert reading_of(LO) == ("demerged", "R2LR", 0.2, "v2lo", "full")
-assert reading_of(HI) == ("demerged", "R2LR", 0.2, "v2hi", "full")
-assert reading_of(RAW) == ("demerged", "R3", 0.05, "v2lo", "full")
-assert reading_of(RAW_STOP_CHARGE) == ("demerged", "R3", 0.05, "panel", "stop")
+assert reading_of(LO) == ("R2LR", 0.2, "v2lo", "full")
+assert reading_of(HI) == ("R2LR", 0.2, "v2hi", "full")
+assert reading_of(RAW) == ("R3", 0.05, "v2lo", "full")
+assert reading_of(RAW_STOP_CHARGE) == ("R3", 0.05, "panel", "stop")
 print({name: reading_of(name) for name in (LO, HI, RAW)})
 
 # %% [markdown]
@@ -198,7 +198,7 @@ controller_numbers = {
     },
     "stop_against_fixed_length_undecided_labels_counted_wrong_in_the_main_text": {
         "_in": "sec:controller",
-        "at": ["$\\delta = 0.2$ it solves", "$350$ problems against", "the difference is", "with interval"],
+        "at": ["the stop solves", "at matched budget, against", "the difference is"],
         **stop_against_fixed(full[LO]),
     },
     "stop_against_fixed_length_undecided_labels_counted_right": {
@@ -219,9 +219,9 @@ controller_numbers = {
         "recalibrated_scores": increase_recalibrated,
         "raw_scores": increase_raw,
     },
-    "median_extra_steps_charged_on_raw_scores_in_the_main_text": {
+    "median_extra_steps_charged_on_raw_scores": {
         "_in": "infosat-controller-vs-fixed-length",
-        "at": "recalibrated scores at $\\delta = 0.2$",
+        "at": "the median increase is",
         "value": increase_raw,
     },
 }
@@ -254,8 +254,8 @@ import numpy as np  # noqa: E402
 
 with gzip.open(RES / "allocation" / "reanalysis_full_chain_charge_demerged.json.gz") as fh:
     full_charge = json.load(fh)
-raw_censored = full_charge["corrections"]["censoring"]["all"]["censored_share"]
-assert close(raw_censored, results["M0"]["stop_profile"]["censored_share_all"])
+raw_censored = full_charge["breakdowns"]["censoring"]["all"]["censored_share"]
+assert close(raw_censored, results[RAW_STOP_CHARGE]["stop_profile"]["censored_share_all"])
 
 summary = read("allocation/information_saturation_stop_demerged.json")
 pooled = next(r for r in summary["grid_rows"] if r["stratum"] == "all")
@@ -402,7 +402,7 @@ raw_numbers = {
     },
     "budgets_whose_interval_excludes_zero": {
         "_in": "infosat-controller-vs-fixed-length",
-        "at": "the interval excludes zero at",
+        "at": "at every budget of the sweep, from",
         "value": interval_excludes_zero,
     },
     "evaluation_half_by_dataset": {

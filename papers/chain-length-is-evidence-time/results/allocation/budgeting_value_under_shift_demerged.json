@@ -2388,7 +2388,7 @@
       "clean_max_reachable_frac": 0.5428571428571428
     }
   },
-  "ci_method": "hand-rolled BCa (bias correction + jackknife acceleration), resampled at the PROBLEM level",
+  "ci_method": "BCa bootstrap interval (bias correction and jackknife acceleration), resampled over problems",
   "probe_charging": "every arm that probes pays for its probe out of the same budget; the oracles pay nothing and are unattainable",
   "slack_convention": "two slacks per cell -- probe-free for the arms that do not probe, metered for the arms that do"
 }

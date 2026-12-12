@@ -21,7 +21,7 @@
  },
  "two_scale_larger_generator_repetition_penalty": {
   "value": 1.05,
-  "about": "The repetition penalty with which the chains of the larger generator, Qwen2.5-7B-Instruct, were drawn in the generation run of the cached panel, at two model scales. The run set only the temperature and the nucleus threshold, so the penalty is that model's default generation setting in the Hugging Face transformers library, which applied as the chains were drawn. No stored file of the run records it."
+  "about": "The repetition penalty with which the chains of the larger generator, Qwen2.5-7B-Instruct, were drawn in the generation run of the cached panel, at two model scales. The run set only the temperature and the nucleus threshold, so the penalty is that model's default generation setting in the Hugging Face transformers library, which applied as the chains were drawn."
  },
  "confidence_targets_on_real_chains": {
   "value": [0.2, 0.1, 0.05],
@@ -33,7 +33,7 @@
  },
  "allocation_raw_score_confidence_target": {
   "value": 0.05,
-  "about": "The confidence target at which the allocation studies on the cached panel read the stop on raw scores. The stop fires once a chain's summed step evidence reaches the log of one minus the target over the target. The stored summary of the metering study on the cached panel's 350 problems records the target and the boundary (delta and A in the cards of cells.preflight_card in results/allocation/metering_reliability_demerged.json)."
+  "about": "The confidence target at which the allocation studies on the cached panel read the stop on raw scores. The stop fires once a chain's summed step evidence reaches the log of one minus the target over the target. The stored summary of the metering study on the cached panel's 350 problems records the target and the boundary (delta and A in the cards of cells.probe_cards in results/allocation/metering_reliability_demerged.json)."
  },
  "allocation_recalibrated_confidence_target": {
   "value": 0.2,

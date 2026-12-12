@@ -31,9 +31,9 @@
 # `../results/reanalysis/calibrate_then_stop.json`, `stop_rules_four_scorers_curves.json`,
 # `scorer_families_analysis.json` and `two_scorer_analysis.json`, leaf by leaf. Then the same estimators run with the
 # folds of problems, and their summaries are written to `../results/problem_folds/` under the stored names, with the
-# same layout. The later notebooks read them from there. The notebook also writes the stop's crossings and censoring
-# split by the chain's label (`calibration_denominators.json`), the fold assignment (`folds.json`) and the control's
-# verdict (`seed_fold_control.json`).
+# layout of their `new` and `majority_class_v3` blocks. The later notebooks read them from there. The notebook also
+# writes the stop's crossings and censoring split by the chain's label (`calibration_denominators.json`), the fold
+# assignment (`folds.json`) and the control's verdict (`seed_fold_control.json`).
 #
 # Every bootstrap interval uses 20,000 draws of the problems (the GSM8K test rows), as the stored summaries do, and
 # the exact-identity yardstick averages six simulated worlds. The notebook runs on a CPU in several minutes.

@@ -7,12 +7,12 @@ E|xi_t| at each of the first 12 steps, averaged over each problem's chains that 
 The reading stores no interval at a single step, so the panel draws none. (b) For each pair of scorers, the
 residual second-scorer effect at the tau = 4 prefix rate at delta = 0.2, over all chains, with its BCa 95% interval,
 against the exact-identity yardstick (mean and 2 standard deviations). (c) For each scorer's stop on the
-recalibrated walk at delta = 0.05, verdict accuracy on the chains where the stop fires, with its 95% interval,
-against the mean stopping step over all chains (a chain that ends before crossing counted at its length), and the
-confidence stated by the stop, 1 - delta: a verdict read from the posterior on the chain's history is wrong with
-probability at most delta at either boundary. Pure plotter over the evidence reading (part `new`) of
-results/problem_folds/scorer_families_analysis.json: `profiles` for (a), `pairs` at delta = 0.2 for (b) and
-`scorers` at delta = 0.05 for (c).
+recalibrated walk at delta = 0.05, verdict accuracy on the chains with a decided label where the stop fires, with
+its 95% interval, against the mean stopping step over all chains (a chain that ends before crossing counted at its
+length), and the confidence stated by the stop, 1 - delta: a verdict read from the posterior on the chain's history
+is wrong with probability at most delta at either boundary. Pure plotter over the evidence reading of
+results/problem_folds/scorer_families_analysis.json, stored under the key `new`: `profiles` for (a), `pairs` at
+delta = 0.2 for (b) and `scorers` at delta = 0.05 for (c).
 """
 
 from __future__ import annotations

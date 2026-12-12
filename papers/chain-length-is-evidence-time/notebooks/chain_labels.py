@@ -1,8 +1,9 @@
 """Chain-correctness labels recomputed from the stored answer strings.
 
-The stored per-chain flag compared answer strings literally, so a numerically correct answer written with a trailing
-period or decimal zeros ('15.', '42.00') against a gold '15' or '42' was labeled wrong. Every reading in these
-notebooks relabels from the stored prediction and gold strings under one numeric normalization instead.
+Where a chain's stored prediction and gold answer are both numeric, `relabel` compares them as numbers under one
+normalization, so '15.' or '42.00' matches a gold '15' or '42'. For every other chain it returns the stored per-chain
+flag. `two_scorer_chains.py` labels its chains with `relabel`; `length_dial_chains.py` compares each natural and
+forced answer with the gold answer under `norm_num`.
 """
 from __future__ import annotations
 

@@ -206,7 +206,7 @@ changepoint_numbers = {
         "no_reprobe": tie["drift_blind"]["solved_frac_mean"],
     },
     "full_minus_no_reprobe_competition_to_grade_school_at_eight_steps": {
-        "at": ["full re-probing loses", "by the BCa estimate,", "problem-level interval of"],
+        "at": ["full re-probing loses", "by the BCa estimate,", "by the BCa estimate, $-0.056$ with interval"],
         "estimate": paired["math->gsm8k"]["point"],
         "difference_of_arm_means": eight_steps["aware_minus_blind"],
         "ci": paired["math->gsm8k"]["ci"],
@@ -525,7 +525,7 @@ numbers = {
     "chains_and_increments_the_confidence_sweep_sets_aside": set_aside_numbers,
     "restated_in_the_appendix": restated_in_the_appendix,
     "restated_in_the_summary_of_the_real_chain_findings": restated_in_the_summary,
-    "restated_in_the_live_loop_and_compute_frontier": restated_in_the_main_text,
+    "restated_in_the_live_loop_appendix": restated_in_the_main_text,
     "restated_chain_lengths": restated_chain_lengths,
 }
 OUT.write_text(json.dumps(numbers, indent=1) + "\n")

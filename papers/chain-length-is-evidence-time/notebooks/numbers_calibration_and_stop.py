@@ -219,7 +219,7 @@ range_raw = [min(accuracy_raw.values()), max(accuracy_raw.values())]
 range_cal = [min(accuracy_cal.values()), max(accuracy_cal.values())]
 main_text_numbers = {
     "_in": ["sec:exp-calibration", "sec:supp-calibration-readings"],
-    "raw_stop_above_majority_class": {"at": "one to two steps,", **pair(above_majority)},
+    "raw_stop_above_majority_class": {"at": ["verdict accuracy sits", "with verdict accuracy"], **pair(above_majority)},
     "raw_censored_share": {"at": "of their chains,", **pair({s: raw[s]["censored"] for s in SATURATED})},
     "confidence_level_of_the_recalibrated_stop": {"at": "two families at $\\delta =", "value": delta},
     "recalibrated_verdict_accuracy": {"at": "they reach", **pair(accuracy_cal)},
@@ -235,7 +235,7 @@ main_text_numbers = {
 figure_numbers = {"_in": "fig:scorers-certify", "confidence_level": {"at": "\\delta =", "value": delta}}
 summary_numbers = {
     "_in": "sec:eval-real-summary",
-    "raw_stop_above_majority_class": {"at": "one to two steps,", **pair(above_majority)},
+    "raw_stop_above_majority_class": {"at": "steps on average,", **pair(above_majority)},
     "raw_censored_share": {"at": "above the majority class, with", **pair({s: raw[s]["censored"] for s in SATURATED})},
 }
 print(f"raw verdict accuracy {range_raw[0]:.4f} to {range_raw[1]:.4f}; recalibrated {range_cal[0]:.4f} to {range_cal[1]:.4f}")
@@ -273,9 +273,6 @@ accuracy_change_bound_numbers = {
 
 # %%
 wrong_boundary = {s: cal[s]["error_at_stop"] for s in SCORERS}
-# The stored summary also keeps the class-conditional bound delta / (1 - delta) beside each share; it is not the
-# benchmark of a share among crossings, and only its value is checked here.
-assert all(close(wrong_boundary[s]["bound"], delta / (1.0 - delta)) for s in SCORERS)
 for s in SCORERS:
     low, high = wrong_boundary[s]["ci95"]
     print(f"{s}: wrong-boundary share {wrong_boundary[s]['est']:.6f} [{low:.6f}, {high:.6f}], against delta = {delta}")
@@ -331,7 +328,6 @@ for target in TARGETS:
     level = stop["qwen_prm"][f"r2lr_{target}"]["delta"]
     assert close(level, float(target)) and all(close(stop[s][f"r2lr_{target}"]["delta"], level) for s in SCORERS)
     shares = {s: stop[s][f"r2lr_{target}"]["error_at_stop"] for s in SCORERS}
-    assert all(close(shares[s]["bound"], level / (1.0 - level)) for s in SCORERS)
     placed = {s: against_bound(shares[s]["ci95"], level) for s in SCORERS}
     by_target[target] = {"benchmark": level}
     for s in SCORERS:

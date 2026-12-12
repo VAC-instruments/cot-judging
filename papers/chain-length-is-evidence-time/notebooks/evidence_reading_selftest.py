@@ -19,7 +19,7 @@
 # problems. Its code is the module `evidence_reading.py` beside this notebook, imported by every notebook that reads
 # stored chains this way.
 #
-# This notebook checks the module against the values that the paper's analysis computed with the same reading. It
+# This notebook checks the module against reference values computed by the same reading with each seed as a fold. It
 # reads the 6,400 stored chains of one generator on GSM8K, two seeds of 200 problems with 16 chains each, scored step
 # by step by four process reward models (`../results/shared_chains/four_scorer_chains.jsonl.gz`), and their labels
 # (`../results/shared_chains/four_scorer_labels.jsonl.gz`). For the two Skywork reward models, 1.5B and 7B, it fits
@@ -35,7 +35,7 @@
 # module alone and compared with `../results/problem_folds/calibrate_then_stop.json`.
 #
 # The output is `../results/shared_chains/evidence_reading_selftest.json`: one row per reward model and error level,
-# with the values computed here, the values of the paper's analysis beside them and a verdict, and the same for the
+# with the values computed here, the reference values beside them and a verdict, and the same for the
 # reading with folds of problems. It runs on a CPU in under a minute.
 
 # %% [markdown]
@@ -94,10 +94,9 @@ print(f"bootstrap: {boot['B'].default} resamples of the problems, seed {boot['se
 # %% [markdown]
 # ## The chains
 #
-# One record per chain: its seed, problem and chain index, the step scores of the four reward models, and the labels
+# One record per chain: its seed, problem and chain index, the step scores of the four reward models, and the label
 # of its final answer. A chain's fold is its seed, and its cluster in the bootstrap is the GSM8K test row of its
-# problem. The reading uses the labels of the third version of the answer checker; a chain that the checker could
-# not decide enters no fit and no error.
+# problem. The reading uses the labels in `label_new`; a chain without a decided label enters no fit and no error.
 
 # %%
 chains = er.load_four_scorer_chains(RES, test_problems=TEST_PROBLEMS, problems_per_seed=PER_SEED)
@@ -149,9 +148,9 @@ for r in rows:
           f"{r['censored_share']:.4f}")
 
 # %% [markdown]
-# ## The values of the paper's analysis
+# ## The reference values
 #
-# The paper's analysis checked six pairs, each a verdict error at six decimals and its number of stopped chains, and
+# The reference run checked six pairs, each a verdict error at six decimals and its number of stopped chains, and
 # recorded its rows at full precision. Both are copied here as recorded. The notebook uses them for nothing but the
 # comparison below.
 
@@ -190,7 +189,7 @@ RECORDED_FITS = {
 #
 # A row is reproduced when its number of stopped chains equals the recorded number and its verdict error is the same
 # double as the recorded one; a difference is counted in units in the last place of the recorded value. The floor is
-# the check that the paper's analysis made: the same number of stopped chains, and the verdict error equal at six
+# the check that the reference run made: the same number of stopped chains, and the verdict error equal at six
 # decimals. The upper bound, the status, the censored share and the two fits are compared with the recorded row too.
 # For the fits, the largest difference over their coefficients, intercepts and label shares is given in units in the
 # last place, and their row and iteration counts are compared.

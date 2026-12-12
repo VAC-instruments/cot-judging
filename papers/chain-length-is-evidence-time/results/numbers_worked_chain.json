@@ -62,10 +62,8 @@
   "value": 14
  },
  "decided_label": {
-  "at": "and the chain is labelled",
   "value": "correct",
   "label_new": true,
-  "label_v2": true,
   "n_tokens": 234
  },
  "four_scorers": {
@@ -112,7 +110,7 @@
   ]
  },
  "recalibration_overstatement": {
-  "at": "raw summed log-odds overstate calibrated evidence (slopes from calibrate_then_stop.json)",
+  "_in": "calibrated-stop",
   "slope_range_all_scorers": [
    0.07,
    0.18

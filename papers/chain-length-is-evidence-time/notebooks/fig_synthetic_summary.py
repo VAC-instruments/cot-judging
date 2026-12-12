@@ -1,4 +1,6 @@
-"""Appendix summary figure: each theorem's synthetic check, one panel per stage.
+"""Appendix summary figure: the synthetic stages, one panel per stage.
+
+No theorem predicts the coverage in (e) or the realized solved-count regret in (f) and (g).
 
 Data (all in results/synthetic/):
 (a) binary reward model, results/synthetic/synthetic_stages.json, stage d1 (300 chains per gap): mean stopping step against
@@ -17,7 +19,7 @@ Data (all in results/synthetic/):
     allocator against sqrt(N B), one line per budget per problem.
 (g) population shape, the extended file, stage d9 (5 population seeds per shape): regret against sqrt(N B E_N[Delta^-2]), with
     the least-squares line.
-The drift-split stage is Figure 3(a) in the body and is not repeated here.
+The drift stage is panel (a) of the change-point figure, figures/drift_split_dial.pdf, and is not repeated here.
 Output: figures/synthetic_summary.pdf.
 """
 from __future__ import annotations

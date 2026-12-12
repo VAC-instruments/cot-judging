@@ -27,8 +27,9 @@
 # them. The same recursion gives the exact law of the stopping step under the two-sided translation, scored with the
 # realized model.
 #
-# Each value is written with the label of the part of the paper that reports its analysis (`_in`). The output is
-# `../results/numbers_adversarial_and_exploration.json`. It runs on a CPU in a few seconds.
+# Each value is written with the label of the part of the paper that reports its analysis (`_in`). A value the paper
+# prints also has the words just before the number (`at`), so that it is compared only with the number printed there.
+# The output is `../results/numbers_adversarial_and_exploration.json`. It runs on a CPU in a few seconds.
 
 # %% [markdown]
 # Before the first run, install the pinned packages from this directory: `pip install -r ../requirements.txt`.

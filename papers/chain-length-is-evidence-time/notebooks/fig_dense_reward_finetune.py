@@ -6,10 +6,10 @@ the terminal bonus (seed means with min-max bands over three seeds); last panel,
 score under the training scorer and the held-out 7B scorer from the first to the last checkpoint. Pure plotter over
 results/training/dense_reward_reanalysis.json and, for the prefix rate,
 results/training/dense_reward_reanalysis_independent_port.json. Drawn in the house style at the text width, with the
-reward colours and line styles of the study's other figure.
+reward colors and line styles of the study's other figure.
 
 Each panel and its reading: accuracy and accuracy per hundred tokens are scored against the gold answer on the
-chains whose label the answer checker could decide (third label version; undecided chains set aside),
+chains whose label the answer checker could decide (undecided chains set aside),
 ``levels[<arm>|<step>|greedy].acc`` and ``.apt_acc``; tokens per chain need no label, ``.tokens``; the prefix
 evidence rate is read on the 1.5B scorer recalibrated on the first four steps of each policy's chains,
 ``dense.readings.p.K4_Q.levels[<arm>|<step>]`` of the independent port; the cumulative stop is the 1.5B scorer's at

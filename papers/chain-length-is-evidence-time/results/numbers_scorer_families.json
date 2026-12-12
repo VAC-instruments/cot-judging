@@ -26,7 +26,6 @@
    "skywork_7b": 8.3934375
   },
   "censored_share_at_last_level": {
-   "at": "censored shares are",
    "skywork_1_5b": 0.9140625,
    "skywork_7b": 0.85765625
   },
@@ -46,7 +45,6 @@
    "yardstick": 0.4870657408201535
   },
   "residual_larger_scorer_four_step_prefix_at_first_level": {
-   "at": "residual scorer effect is",
    "value": -0.006797443977897499,
    "ci": [
     -0.02352335522100139,
@@ -193,10 +191,7 @@
    "value": -0.01584484375148238
   },
   "kendall_concordance_of_stopping_time_with_prefix_rate": {
-   "at": [
-    "kendall concordance of",
-    "falling to"
-   ],
+   "at": "kendall concordance of",
    "value": 0.36458333333333326,
    "ci": [
     0.31717533686896837,
